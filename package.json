@@ -1,0 +1,25 @@
+{
+  "name": "scotus-archive",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Personal US Supreme Court Case Scheduled Sync Archive (Static Deployable)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "fuse.js": "^7.1.0",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.4",
+    "@vitejs/plugin-react": "^4.4.1",
+    "tailwindcss": "^4.1.4",
+    "vite": "^6.3.5",
+    "wrangler": "^4.173.1"
+  }
+}

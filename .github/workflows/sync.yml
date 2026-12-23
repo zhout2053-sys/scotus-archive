@@ -1,0 +1,162 @@
+name: Daily SCOTUS Archive Sync & Build
+
+on:
+  schedule:
+    # 每天两次自动增量同步：
+    # 1) UTC 16:30 = 北京时间 (UTC+8) 00:30（紧跟美东上午 9:30–10:00 宣判与例行命令发布窗口，兼容夏令时/冬令时）
+    # 2) UTC 06:00 = 北京时间 (UTC+8) 14:00（覆盖美东下午/晚间临时特别命令与 Oyez 结构化条目补全）
+    - cron: '30 16 * * *'
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+    inputs:
+      max_cases_per_term:
+        description: '每个开庭期最多同步判决数（0 表示同步全部）'
+        required: false
+        default: '0'
+      refresh_oyez:
+        description: '是否强制刷新 Oyez 详情（true/false）'
+        required: false
+        default: 'false'
+        type: boolean
+      force_build:
+        description: '即使无新数据也强制重新构建静态站点'
+        required: false
+        default: 'false'
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scotus-archive-sync
+  cancel-in-progress: false
+
+jobs:
+  sync-and-build:
+    name: Sync SCOTUS Data & Build Static Site
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: 'scripts/requirements.txt'
+
+      - name: Install Python dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Run incremental SCOTUS & Oyez sync
+        id: sync
+        run: |
+          ARGS="--max-orders 30 --max-order-pdfs 15"
+          if [ "${{ inputs.max_cases_per_term }}" != "" ] && [ "${{ inputs.max_cases_per_term }}" != "0" ]; then
+            ARGS="$ARGS --max-cases-per-term ${{ inputs.max_cases_per_term }}"
+          fi
+          if [ "${{ inputs.refresh_oyez }}" = "true" ]; then
+            ARGS="$ARGS --refresh-oyez"
+          fi
+          python scripts/sync_scotus.py $ARGS | tee sync.log
+          SYNC_CHANGED=$(grep -E '^SYNC_CHANGED=' sync.log | tail -n 1 | cut -d'=' -f2 || echo "false")
+          echo "changed=${SYNC_CHANGED}" >> "$GITHUB_OUTPUT"
+
+      - name: Optional Chinese AI summarization
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL || vars.LLM_BASE_URL }}
+          LLM_MODEL: ${{ vars.LLM_MODEL || 'gpt-4o-mini' }}
+        run: python scripts/summarize_zh.py --limit 15
+
+      - name: Detect repository data or PDF changes
+        id: changes
+        run: |
+          if [ -n "$(git status --porcelain data/ public/pdfs/)" ]; then
+            echo "has_changes=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_changes=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Set up Node.js 22
+        if: steps.changes.outputs.has_changes == 'true' || steps.sync.outputs.changed == 'true' || inputs.force_build == true
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install frontend dependencies and build static bundle
+        if: steps.changes.outputs.has_changes == 'true' || steps.sync.outputs.changed == 'true' || inputs.force_build == true
+        run: |
+          npm ci
+          npm run build
+
+      - name: Package static dist tarball for domestic server sync
+        if: steps.changes.outputs.has_changes == 'true' || steps.sync.outputs.changed == 'true' || inputs.force_build == true
+        run: tar -czf scotus-archive-dist.tar.gz -C dist .
+
+      - name: Upload static site artifact (dist/)
+        if: steps.changes.outputs.has_changes == 'true' || steps.sync.outputs.changed == 'true' || inputs.force_build == true
+        uses: actions/upload-artifact@v4
+        with:
+          name: scotus-archive-dist
+          path: |
+            dist/
+            scotus-archive-dist.tar.gz
+          retention-days: 14
+
+      - name: Commit updated data and cached PDFs
+        if: steps.changes.outputs.has_changes == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ public/pdfs/
+          if ! git diff --cached --quiet; then
+            TODAY=$(TZ=Asia/Shanghai date +%Y-%m-%d)
+            git commit -m "chore(sync): update SCOTUS archive (${TODAY})"
+            git push
+          fi
+
+      - name: Deploy dist/ to Cloudflare Workers (auto-enabled when Secrets are set)
+        if: steps.changes.outputs.has_changes == 'true' || steps.sync.outputs.changed == 'true' || inputs.force_build == true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "CLOUDFLARE_API_TOKEN secret not configured yet; skipping Cloudflare deploy."
+            exit 0
+          fi
+          npx wrangler deploy
+
+      # -----------------------------------------------------------------------
+      # 其他可选国内部署目标（阿里云 OSS / 轻量服务器 rsync，按需取消注释并配置 Secrets）
+      # -----------------------------------------------------------------------
+      #
+      # [方案 B] 推送到阿里云 OSS：
+      # - name: Deploy dist/ to Alibaba Cloud OSS
+      #   if: steps.changes.outputs.has_changes == 'true' || inputs.force_build == true
+      #   uses: manyuanrong/setup-ossutil@v3.0
+      #   with:
+      #     endpoint: ${{ secrets.OSS_ENDPOINT }}        # 例: oss-cn-hangzhou.aliyuncs.com
+      #     access-key-id: ${{ secrets.OSS_ACCESS_KEY_ID }}
+      #     access-key-secret: ${{ secrets.OSS_ACCESS_KEY_SECRET }}
+      # - name: Sync dist/ to OSS bucket
+      #   if: steps.changes.outputs.has_changes == 'true' || inputs.force_build == true
+      #   run: ossutil sync dist/ oss://${{ secrets.OSS_BUCKET }}/ --delete --force
+      #
+      # [方案 C] 推送到国内轻量服务器 Nginx（SSH + rsync）：
+      # - name: Deploy dist/ via rsync over SSH
+      #   if: steps.changes.outputs.has_changes == 'true' || inputs.force_build == true
+      #   uses: burnett01/rsync-deployments@7.0.2
+      #   with:
+      #     switches: -avz --delete
+      #     path: dist/
+      #     remote_path: /var/www/scotus-archive/
+      #     remote_host: ${{ secrets.SERVER_HOST }}
+      #     remote_user: ${{ secrets.SERVER_USER }}
+      #     remote_key: ${{ secrets.SERVER_SSH_KEY }}
