@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T09:24:34Z",
+    "generated_at": "2026-12-23T17:16:28Z",
     "terms": [
       "2026",
       "2025",
@@ -4701,10 +4701,10 @@
         "source": "oyez"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/25pdf/25-197_new_4g15.pdf",
-        "local_path": "pdfs/opinions/2025_25-197_new_4g15.pdf",
-        "filename": "2025_25-197_new_4g15.pdf",
-        "size_bytes": 355237,
+        "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r49_mlho.pdf",
+        "local_path": "pdfs/opinions/2025_608us2r49_mlho.pdf",
+        "filename": "2025_608us2r49_mlho.pdf",
+        "size_bytes": 364933,
         "downloaded": true
       },
       "sources": {
@@ -4716,8 +4716,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:48:17Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "f0e809c6092428e0"
+      "updated_at": "2026-12-23T17:16:00Z",
+      "fingerprint": "f91af462f7005e6e"
     },
     {
       "id": "2025-24-1234",
@@ -5002,10 +5002,10 @@
         "source": "oyez"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/25pdf/24-1063new_l5gm.pdf",
-        "local_path": "pdfs/opinions/2025_24-1063new_l5gm.pdf",
-        "filename": "2025_24-1063new_l5gm.pdf",
-        "size_bytes": 376253,
+        "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r50_lkgn.pdf",
+        "local_path": "pdfs/opinions/2025_608us2r50_lkgn.pdf",
+        "filename": "2025_608us2r50_lkgn.pdf",
+        "size_bytes": 417623,
         "downloaded": true
       },
       "sources": {
@@ -5017,8 +5017,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:48:16Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "9aea55c2e3e093d9"
+      "updated_at": "2026-12-23T17:15:59Z",
+      "fingerprint": "523174c01e39c2ad"
     },
     {
       "id": "2025-25-6",
@@ -5151,10 +5151,10 @@
         "source": "oyez"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/25pdf/25-6_d1o2.pdf",
-        "local_path": "pdfs/opinions/2025_25-6_d1o2.pdf",
-        "filename": "2025_25-6_d1o2.pdf",
-        "size_bytes": 165585,
+        "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r48_k53m.pdf",
+        "local_path": "pdfs/opinions/2025_608us2r48_k53m.pdf",
+        "filename": "2025_608us2r48_k53m.pdf",
+        "size_bytes": 258112,
         "downloaded": true
       },
       "sources": {
@@ -5166,8 +5166,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:48:17Z",
-      "updated_at": "2026-12-15T08:48:17Z",
-      "fingerprint": "0c1a356742415eae"
+      "updated_at": "2026-12-23T17:16:01Z",
+      "fingerprint": "989205af70ce648b"
     },
     {
       "id": "2025-25-5146",
@@ -5299,10 +5299,10 @@
         "source": "oyez"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/25pdf/25-5146_new_kifl.pdf",
-        "local_path": "pdfs/opinions/2025_25-5146_new_kifl.pdf",
-        "filename": "2025_25-5146_new_kifl.pdf",
-        "size_bytes": 109646,
+        "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r46_2c8f.pdf",
+        "local_path": "pdfs/opinions/2025_608us2r46_2c8f.pdf",
+        "filename": "2025_608us2r46_2c8f.pdf",
+        "size_bytes": 214351,
         "downloaded": true
       },
       "sources": {
@@ -5314,8 +5314,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:48:19Z",
-      "updated_at": "2026-12-15T08:48:19Z",
-      "fingerprint": "57019838eccb54f8"
+      "updated_at": "2026-12-23T17:16:02Z",
+      "fingerprint": "b051408e782dc6a1"
     },
     {
       "id": "2025-24-345",
@@ -5449,10 +5449,10 @@
         "source": "oyez"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/25pdf/24-345_i42k.pdf",
-        "local_path": "pdfs/opinions/2025_24-345_i42k.pdf",
-        "filename": "2025_24-345_i42k.pdf",
-        "size_bytes": 243387,
+        "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r47_m64o.pdf",
+        "local_path": "pdfs/opinions/2025_608us2r47_m64o.pdf",
+        "filename": "2025_608us2r47_m64o.pdf",
+        "size_bytes": 341015,
         "downloaded": true
       },
       "sources": {
@@ -5464,8 +5464,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:48:18Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "a4d4065a89264037"
+      "updated_at": "2026-12-23T17:16:01Z",
+      "fingerprint": "de399555b94c10b2"
     },
     {
       "id": "2025-25-466",
@@ -5597,10 +5597,10 @@
         "source": "oyez"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/25pdf/25-466_5i26.pdf",
-        "local_path": "pdfs/opinions/2025_25-466_5i26.pdf",
-        "filename": "2025_25-466_5i26.pdf",
-        "size_bytes": 170173,
+        "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r44_j42l.pdf",
+        "local_path": "pdfs/opinions/2025_608us2r44_j42l.pdf",
+        "filename": "2025_608us2r44_j42l.pdf",
+        "size_bytes": 271743,
         "downloaded": true
       },
       "sources": {
@@ -5612,8 +5612,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:48:20Z",
-      "updated_at": "2026-12-15T08:48:20Z",
-      "fingerprint": "052abe2a9fa81d75"
+      "updated_at": "2026-12-23T17:16:03Z",
+      "fingerprint": "0bcc86b6e53d800c"
     },
     {
       "id": "2025-25-406",
@@ -5749,10 +5749,10 @@
         "source": "oyez"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/25pdf/25-406_nmip.pdf",
-        "local_path": "pdfs/opinions/2025_25-406_nmip.pdf",
-        "filename": "2025_25-406_nmip.pdf",
-        "size_bytes": 176507,
+        "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r43_m648.pdf",
+        "local_path": "pdfs/opinions/2025_608us2r43_m648.pdf",
+        "filename": "2025_608us2r43_m648.pdf",
+        "size_bytes": 306273,
         "downloaded": true
       },
       "sources": {
@@ -5764,8 +5764,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:48:21Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "f83236fa28935785"
+      "updated_at": "2026-12-23T17:16:04Z",
+      "fingerprint": "05974c95b419622b"
     },
     {
       "id": "2025-24-889",
@@ -5897,10 +5897,10 @@
         "source": "oyez"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/25pdf/24-889_5i36.pdf",
-        "local_path": "pdfs/opinions/2025_24-889_5i36.pdf",
-        "filename": "2025_24-889_5i36.pdf",
-        "size_bytes": 141899,
+        "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r45_i4dk.pdf",
+        "local_path": "pdfs/opinions/2025_608us2r45_i4dk.pdf",
+        "filename": "2025_608us2r45_i4dk.pdf",
+        "size_bytes": 241582,
         "downloaded": true
       },
       "sources": {
@@ -5912,8 +5912,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:48:20Z",
-      "updated_at": "2026-12-15T08:48:20Z",
-      "fingerprint": "026b6f4130bfb33a"
+      "updated_at": "2026-12-23T17:16:03Z",
+      "fingerprint": "3941b666b7760dcd"
     },
     {
       "id": "2025-25A1314",
@@ -5939,10 +5939,10 @@
       "conclusion": "",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/25pdf/25a1314_7m58.pdf",
-        "local_path": "pdfs/opinions/2025_25a1314_7m58.pdf",
-        "filename": "2025_25a1314_7m58.pdf",
-        "size_bytes": 131535,
+        "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r42_q8l1.pdf",
+        "local_path": "pdfs/opinions/2025_608us2r42_q8l1.pdf",
+        "filename": "2025_608us2r42_q8l1.pdf",
+        "size_bytes": 252346,
         "downloaded": true
       },
       "sources": {
@@ -5954,8 +5954,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": null,
-      "updated_at": "2026-12-15T08:48:22Z",
-      "fingerprint": "a73ffe7a9db73e94"
+      "updated_at": "2026-12-23T17:16:05Z",
+      "fingerprint": "d3b6ce4570dd6c70"
     },
     {
       "id": "2025-25-580",
@@ -5981,10 +5981,10 @@
       "conclusion": "",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/25pdf/25-580_08m1.pdf",
-        "local_path": "pdfs/opinions/2025_25-580_08m1.pdf",
-        "filename": "2025_25-580_08m1.pdf",
-        "size_bytes": 133991,
+        "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r41_4gc5.pdf",
+        "local_path": "pdfs/opinions/2025_608us2r41_4gc5.pdf",
+        "filename": "2025_608us2r41_4gc5.pdf",
+        "size_bytes": 237720,
         "downloaded": true
       },
       "sources": {
@@ -5996,8 +5996,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": null,
-      "updated_at": "2026-12-15T08:48:22Z",
-      "fingerprint": "b6a96f8bc311ffc7"
+      "updated_at": "2026-12-23T17:16:05Z",
+      "fingerprint": "140b7733cb8e69c2"
     },
     {
       "id": "2025-24-935",
@@ -6277,10 +6277,10 @@
         "source": "oyez"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/25pdf/24-820_97be.pdf",
-        "local_path": "pdfs/opinions/2025_24-820_97be.pdf",
-        "filename": "2025_24-820_97be.pdf",
-        "size_bytes": 229163,
+        "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r40_o7kq.pdf",
+        "local_path": "pdfs/opinions/2025_608us2r40_o7kq.pdf",
+        "filename": "2025_608us2r40_o7kq.pdf",
+        "size_bytes": 330956,
         "downloaded": true
       },
       "sources": {
@@ -6292,8 +6292,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:48:22Z",
-      "updated_at": "2026-12-15T08:48:23Z",
-      "fingerprint": "2ae17d43eb5017df"
+      "updated_at": "2026-12-23T17:16:06Z",
+      "fingerprint": "699fbe3db6ce3146"
     },
     {
       "id": "2025-24-7351",
@@ -6575,10 +6575,10 @@
         "source": "oyez"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/25pdf/24-556_8m58.pdf",
-        "local_path": "pdfs/opinions/2025_24-556_8m58.pdf",
-        "filename": "2025_24-556_8m58.pdf",
-        "size_bytes": 256143,
+        "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r39_5iek.pdf",
+        "local_path": "pdfs/opinions/2025_608us2r39_5iek.pdf",
+        "filename": "2025_608us2r39_5iek.pdf",
+        "size_bytes": 351470,
         "downloaded": true
       },
       "sources": {
@@ -6590,8 +6590,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:48:23Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "65bef3da07165841"
+      "updated_at": "2026-12-23T17:16:07Z",
+      "fingerprint": "b181261ba8804639"
     },
     {
       "id": "2025-25-767",
@@ -6659,10 +6659,10 @@
       "conclusion": "",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us1r36d_febh.pdf",
-        "local_path": "pdfs/opinions/2025_608us1r36d_febh.pdf",
-        "filename": "2025_608us1r36d_febh.pdf",
-        "size_bytes": 458910,
+        "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us1r36d_21o3.pdf",
+        "local_path": "pdfs/opinions/2025_608us1r36d_21o3.pdf",
+        "filename": "2025_608us1r36d_21o3.pdf",
+        "size_bytes": 459370,
         "downloaded": true
       },
       "sources": {
@@ -6674,8 +6674,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": null,
-      "updated_at": "2026-12-23T09:23:43Z",
-      "fingerprint": "64248911a1cebb69"
+      "updated_at": "2026-12-23T17:16:08Z",
+      "fingerprint": "f9e38da56a2881c2"
     },
     {
       "id": "2025-24-983",
@@ -15975,10 +15975,10 @@
         "alignment_note": "BARRETT, J., delivered the opinion of the Court, in which SOTOMAYOR, KAGAN, GORSUCH, and JACKSON, JJ., joined. JACKSON, J., filed a concurring opinion. THOMAS, J., filed a dissenting opinion. KAVANAUGH, J., filed a dissenting opinion, in which ROBERTS, C. J., and ALITO, J., joined. _________________ _________________ 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-365_6k47.pdf",
-        "local_path": "pdfs/opinions/2024_23-365_6k47.pdf",
-        "filename": "2024_23-365_6k47.pdf",
-        "size_bytes": 306388,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us2r23_6jgm.pdf",
+        "local_path": "pdfs/opinions/2024_604us2r23_6jgm.pdf",
+        "filename": "2024_604us2r23_6jgm.pdf",
+        "size_bytes": 910369,
         "downloaded": true
       },
       "sources": {
@@ -15990,8 +15990,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:49:20Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "f59b41565041b7f8"
+      "updated_at": "2026-12-23T17:16:12Z",
+      "fingerprint": "f0f832918eb0b72e"
     },
     {
       "id": "2024-23-1038",
@@ -16017,10 +16017,10 @@
       "conclusion": "The FDA did not act arbitrarily and capriciously in denying the respondents’ applications to market flavored e-cigarette products under the Family Smoking Prevention and Tobacco Control Act. Justice Samuel Alito authored the unanimous opinion of the Court.\n\nThe FDA’s rejection of the applications complied with its legal authority under the Tobacco Control Act and was consistent with its earlier guidance. The statute allows the FDA to require either “well-controlled investigations” or other “valid scientific evidence” showing a new tobacco product is “appropriate for the protection of the public health.” In its guidance, the FDA did not mandate randomized controlled trials or longitudinal studies but made clear that, in their absence, manufacturers must submit scientifically rigorous and product-specific evidence. The respondents failed to meet that standard.\n\nLikewise, the FDA was justified in requiring proof that flavored products offered cessation benefits greater than tobacco-flavored products—a requirement foreshadowed in prior statements emphasizing the unique appeal of non-tobacco flavors to youth. The FDA’s approach to different e-cigarette device types also remained consistent, as its enforcement guidance never promised non-cartridge-based products immunity from review; the FDA reasonably inferred that youth demand would shift to any flavored product, regardless of format.\n\nAlthough the FDA erred by disregarding the marketing plans that it had previously described as “critical,” the Fifth Circuit incorrectly interpreted the relevant harmless-error standard too narrowly. The Administrative Procedure Act incorporates a civil litigation rule that courts must take “due account” of whether an error caused actual prejudice.\n\nJustice Sonia Sotomayor authored a concurring opinion.",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1038_2d93.pdf",
-        "local_path": "pdfs/opinions/2024_23-1038_2d93.pdf",
-        "filename": "2024_23-1038_2d93.pdf",
-        "size_bytes": 269548,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us2r22_1bo2.pdf",
+        "local_path": "pdfs/opinions/2024_604us2r22_1bo2.pdf",
+        "filename": "2024_604us2r22_1bo2.pdf",
+        "size_bytes": 889993,
         "downloaded": true
       },
       "sources": {
@@ -16032,8 +16032,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-23T09:24:16Z",
-      "updated_at": "2026-12-15T08:49:21Z",
-      "fingerprint": "20208412fdacb405"
+      "updated_at": "2026-12-23T17:16:13Z",
+      "fingerprint": "2093d1c5f326bfef"
     },
     {
       "id": "2024-23-852",
@@ -16166,10 +16166,10 @@
         "alignment_note": "GORSUCH, J., delivered the opinion of the Court, in which ROBERTS, C. J., and SOTOMAYOR, KAGAN, KAVANAUGH, BARRETT, and JACKSON, JJ., joined. SOTOMAYOR, J., KAVANAUGH, J., and JACKSON, J., each filed concurring opinions. THOMAS, J., and ALITO, J., each filed dissenting opinions."
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-852_o7jp.pdf",
-        "local_path": "pdfs/opinions/2024_23-852_o7jp.pdf",
-        "filename": "2024_23-852_o7jp.pdf",
-        "size_bytes": 547172,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us2r20_21p3.pdf",
+        "local_path": "pdfs/opinions/2024_604us2r20_21p3.pdf",
+        "filename": "2024_604us2r20_21p3.pdf",
+        "size_bytes": 1076611,
         "downloaded": true
       },
       "sources": {
@@ -16181,8 +16181,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:49:22Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "0f4defed1f4b98e0"
+      "updated_at": "2026-12-23T17:16:14Z",
+      "fingerprint": "2c7e4d348b6a07d8"
     },
     {
       "id": "2024-23-824",
@@ -16317,10 +16317,10 @@
         "alignment_note": "JACKSON, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, ALITO, SOTOMAYOR, KAGAN, KAVANAUGH, and BARRETT, JJ., joined. GORSUCH, J., filed a dissenting opinion. _________________ _________________ 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-824_2d93.pdf",
-        "local_path": "pdfs/opinions/2024_23-824_2d93.pdf",
-        "filename": "2024_23-824_2d93.pdf",
-        "size_bytes": 161118,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us2r21_d1o2.pdf",
+        "local_path": "pdfs/opinions/2024_604us2r21_d1o2.pdf",
+        "filename": "2024_604us2r21_d1o2.pdf",
+        "size_bytes": 815275,
         "downloaded": true
       },
       "sources": {
@@ -16332,8 +16332,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:49:21Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "ce1d8783baade2a9"
+      "updated_at": "2026-12-23T17:16:13Z",
+      "fingerprint": "7f75c190e2957819"
     },
     {
       "id": "2024-23-825",
@@ -16468,10 +16468,10 @@
         "alignment_note": "THOMAS, J., delivered the opinion of the Court, in which ROBERTS, C. J., and ALITO, SOTOMAYOR, KAGAN, KAVANAUGH, and BARRETT, JJ., joined. GORSUCH, J., filed a dissenting opinion, in which JACKSON, J., joined. _________________ _________________ 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-825_q713.pdf",
-        "local_path": "pdfs/opinions/2024_23-825_q713.pdf",
-        "filename": "2024_23-825_q713.pdf",
-        "size_bytes": 206289,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us2r19_7khn.pdf",
+        "local_path": "pdfs/opinions/2024_604us2r19_7khn.pdf",
+        "filename": "2024_604us2r19_7khn.pdf",
+        "size_bytes": 846513,
         "downloaded": true
       },
       "sources": {
@@ -16483,8 +16483,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:49:24Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "8ee80f6a65b3fc6f"
+      "updated_at": "2026-12-23T17:16:14Z",
+      "fingerprint": "14b200828fbb34d4"
     },
     {
       "id": "2024-23-1095",
@@ -16817,10 +16817,10 @@
         "alignment_note": "ALITO, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS and KAVANAUGH, JJ., joined, in which GORSUCH, J., joined as to all but Part II, and in which SOTOMAYOR, KAGAN, BARRETT, and JACKSON, JJ., joined as to Part II. BARRETT, J., filed an opinion dissenting in part, in which SOTOMAYOR, KAGAN, and JACKSON, JJ., joined. _________________ _________________ 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-753_f2bh.pdf",
-        "local_path": "pdfs/opinions/2024_23-753_f2bh.pdf",
-        "filename": "2024_23-753_f2bh.pdf",
-        "size_bytes": 203403,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r16_077k.pdf",
+        "local_path": "pdfs/opinions/2024_604us1r16_077k.pdf",
+        "filename": "2024_604us1r16_077k.pdf",
+        "size_bytes": 305935,
         "downloaded": true
       },
       "sources": {
@@ -16832,8 +16832,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:49:26Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "adfe992ac73b6f23"
+      "updated_at": "2026-12-23T17:16:15Z",
+      "fingerprint": "19db0fdc9d373495"
     },
     {
       "id": "2024-23-971",
@@ -16859,10 +16859,10 @@
       "conclusion": "A voluntary dismissal without prejudice under Federal Rule of Civil Procedure 41(a) is a “final judgment, order, or proceeding” within the meaning of Rule 60(b), and therefore may be reopened by the district courts. Justice Samuel Alito authored the unanimous opinion of the Court.\n\nThe Court's reasoning focused on interpreting the phrase “final judgment, order, or proceeding” in Rule 60(b). A voluntary dismissal without prejudice qualifies as a “final proceeding” because it terminates the case, making it “conclusive” and the “last” filing on the docket. Although \"final\" in appellate jurisdiction contexts is interpreted narrowly, that would should not be interpreted so narrowly here because Rule 60(b) serves a different purpose. Additionally, the term “proceeding” encompasses all steps taken in an action, including voluntary dismissals. To read “proceeding” as requiring judicial determination would strip the term of independent meaning, since judicial determinations would already be covered by “order.”\n\nHistorical context further supports this interpretation. Rule 60(b) was based on a California provision that had been interpreted to apply to voluntary dismissals. The rule speaks in ascending order of generality—”judgments,” then “orders,” then “proceedings”—suggesting “proceeding” should be broader than the preceding terms. This interpretation prevents voluntary dismissals without prejudice from falling into a procedural “no man’s land,” where they would neither be considered interlocutory nor final, leaving parties without recourse to correct mistakes in dismissal.",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-971_l6gn.pdf",
-        "local_path": "pdfs/opinions/2024_23-971_l6gn.pdf",
-        "filename": "2024_23-971_l6gn.pdf",
-        "size_bytes": 126567,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r14_jokl.pdf",
+        "local_path": "pdfs/opinions/2024_604us1r14_jokl.pdf",
+        "filename": "2024_604us1r14_jokl.pdf",
+        "size_bytes": 224318,
         "downloaded": true
       },
       "sources": {
@@ -16874,8 +16874,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-23T09:24:17Z",
-      "updated_at": "2026-12-15T08:49:28Z",
-      "fingerprint": "e569a08cd4b4797a"
+      "updated_at": "2026-12-23T17:16:16Z",
+      "fingerprint": "e74a9dd245ad69e5"
     },
     {
       "id": "2024-23-900",
@@ -16901,10 +16901,10 @@
       "conclusion": "The Lanham Act limits recovery of profits in trademark infringement cases to those earned by the named defendant, not its separately incorporated affiliates. Justice Elena Kagan authored the unanimous opinion of the Court.\n\nThe text of the Lanham Act authorizes recovery of the “defendant’s profits,” which refers only to profits of parties named in the lawsuit. This interpretation aligns with fundamental corporate law principles that treat separately incorporated organizations as distinct legal entities with separate rights and obligations, even when they share common ownership. While exceptions exist through corporate veil-piercing doctrines, Dewberry Engineers never pursued this legal pathway. Courts may not, as the lower courts here did, disregard corporate separateness and treat a party and its non-party affiliates as “a single corporate entity” when calculating the profit award.\n\nJustice Sonia Sotomayor authored a concurring opinion.",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-900_19m1.pdf",
-        "local_path": "pdfs/opinions/2024_23-900_19m1.pdf",
-        "filename": "2024_23-900_19m1.pdf",
-        "size_bytes": 118797,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r15_bimb.pdf",
+        "local_path": "pdfs/opinions/2024_604us1r15_bimb.pdf",
+        "filename": "2024_604us1r15_bimb.pdf",
+        "size_bytes": 213715,
         "downloaded": true
       },
       "sources": {
@@ -16916,8 +16916,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-23T09:24:17Z",
-      "updated_at": "2026-12-15T08:49:27Z",
-      "fingerprint": "459f074b7e06c451"
+      "updated_at": "2026-12-23T17:16:16Z",
+      "fingerprint": "17f8b460f5fa7c7f"
     },
     {
       "id": "2024-23-621",
@@ -17052,10 +17052,10 @@
         "alignment_note": "ROBERTS, C. J., delivered the opinion of the Court, in which THOMAS, ALITO, KAGAN, GORSUCH, KAVANAUGH, and BARRETT, JJ., joined. JACKSON, J., filed a dissenting opinion, in which SOTOMAYOR, J., joined. _________________ _________________ 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-621_5ifl.pdf",
-        "local_path": "pdfs/opinions/2024_23-621_5ifl.pdf",
-        "filename": "2024_23-621_5ifl.pdf",
-        "size_bytes": 206009,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r12_ipdh.pdf",
+        "local_path": "pdfs/opinions/2024_604us1r12_ipdh.pdf",
+        "filename": "2024_604us1r12_ipdh.pdf",
+        "size_bytes": 299396,
         "downloaded": true
       },
       "sources": {
@@ -17067,8 +17067,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:49:29Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "d5fee3d9cfb32875"
+      "updated_at": "2026-12-23T17:16:18Z",
+      "fingerprint": "4c67555628dafca6"
     },
     {
       "id": "2024-22-7466",
@@ -17201,10 +17201,10 @@
         "source": "oyez"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/22-7466new_6479.pdf",
-        "local_path": "pdfs/opinions/2024_22-7466new_6479.pdf",
-        "filename": "2024_22-7466new_6479.pdf",
-        "size_bytes": 608281,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r13_869c.pdf",
+        "local_path": "pdfs/opinions/2024_604us1r13_869c.pdf",
+        "filename": "2024_604us1r13_869c.pdf",
+        "size_bytes": 549297,
         "downloaded": true
       },
       "sources": {
@@ -17216,8 +17216,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:49:28Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "a5426d2ba83cf1d8"
+      "updated_at": "2026-12-23T17:16:17Z",
+      "fingerprint": "9b4233253f6fb0bf"
     },
     {
       "id": "2024-23-867",
@@ -17349,10 +17349,10 @@
         "source": "oyez"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-867_5h26.pdf",
-        "local_path": "pdfs/opinions/2024_23-867_5h26.pdf",
-        "filename": "2024_23-867_5h26.pdf",
-        "size_bytes": 156552,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r09_8o53.pdf",
+        "local_path": "pdfs/opinions/2024_604us1r09_8o53.pdf",
+        "filename": "2024_604us1r09_8o53.pdf",
+        "size_bytes": 258237,
         "downloaded": true
       },
       "sources": {
@@ -17364,8 +17364,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:49:31Z",
-      "updated_at": "2026-12-15T08:49:32Z",
-      "fingerprint": "626bf691c55b770e"
+      "updated_at": "2026-12-23T17:16:20Z",
+      "fingerprint": "8e3c9850f15012dd"
     },
     {
       "id": "2024-23-191",
@@ -17499,10 +17499,10 @@
         "source": "oyez"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-191_q8l1.pdf",
-        "local_path": "pdfs/opinions/2024_23-191_q8l1.pdf",
-        "filename": "2024_23-191_q8l1.pdf",
-        "size_bytes": 153535,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r11_ahl9.pdf",
+        "local_path": "pdfs/opinions/2024_604us1r11_ahl9.pdf",
+        "filename": "2024_604us1r11_ahl9.pdf",
+        "size_bytes": 257447,
         "downloaded": true
       },
       "sources": {
@@ -17514,8 +17514,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:49:30Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "a9949e6112e6dcb1"
+      "updated_at": "2026-12-23T17:16:18Z",
+      "fingerprint": "ae632395187f4f8d"
     },
     {
       "id": "2024-23-1127",
@@ -17650,10 +17650,10 @@
         "source": "oyez"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1127_k53l.pdf",
-        "local_path": "pdfs/opinions/2024_23-1127_k53l.pdf",
-        "filename": "2024_23-1127_k53l.pdf",
-        "size_bytes": 231629,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r10_cc8k.pdf",
+        "local_path": "pdfs/opinions/2024_604us1r10_cc8k.pdf",
+        "filename": "2024_604us1r10_cc8k.pdf",
+        "size_bytes": 268371,
         "downloaded": true
       },
       "sources": {
@@ -17665,8 +17665,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:49:31Z",
-      "updated_at": "2026-12-15T08:49:31Z",
-      "fingerprint": "5b7ca5afad004274"
+      "updated_at": "2026-12-23T17:16:19Z",
+      "fingerprint": "4291d7e1ab952d3a"
     },
     {
       "id": "2024-23-6573",
@@ -17692,10 +17692,10 @@
       "conclusion": "",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-6573new_e1p3.pdf",
-        "local_path": "pdfs/opinions/2024_23-6573new_e1p3.pdf",
-        "filename": "2024_23-6573new_e1p3.pdf",
-        "size_bytes": 190557,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r08_a8cf.pdf",
+        "local_path": "pdfs/opinions/2024_604us1r08_a8cf.pdf",
+        "filename": "2024_604us1r08_a8cf.pdf",
+        "size_bytes": 276829,
         "downloaded": true
       },
       "sources": {
@@ -17707,8 +17707,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": null,
-      "updated_at": "2026-12-15T08:49:32Z",
-      "fingerprint": "743c5d3fdcad56cf"
+      "updated_at": "2026-12-23T17:16:21Z",
+      "fingerprint": "c181dc40f1f23e89"
     },
     {
       "id": "2024-24-656",
@@ -17826,10 +17826,10 @@
         "source": "oyez"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-656_new_3dq3.pdf",
-        "local_path": "pdfs/opinions/2024_24-656_new_3dq3.pdf",
-        "filename": "2024_24-656_new_3dq3.pdf",
-        "size_bytes": 192875,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r07_6jfm.pdf",
+        "local_path": "pdfs/opinions/2024_604us1r07_6jfm.pdf",
+        "filename": "2024_604us1r07_6jfm.pdf",
+        "size_bytes": 313951,
         "downloaded": true
       },
       "sources": {
@@ -17841,8 +17841,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:49:32Z",
-      "updated_at": "2026-12-15T08:49:33Z",
-      "fingerprint": "c510524f45e031c4"
+      "updated_at": "2026-12-23T17:16:21Z",
+      "fingerprint": "96839e3439401b11"
     },
     {
       "id": "2024-23-677",
@@ -17974,10 +17974,10 @@
         "source": "oyez"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-677_6jgm.pdf",
-        "local_path": "pdfs/opinions/2024_23-677_6jgm.pdf",
-        "filename": "2024_23-677_6jgm.pdf",
-        "size_bytes": 181661,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r05_2034.pdf",
+        "local_path": "pdfs/opinions/2024_604us1r05_2034.pdf",
+        "filename": "2024_604us1r05_2034.pdf",
+        "size_bytes": 255580,
         "downloaded": true
       },
       "sources": {
@@ -17989,8 +17989,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:49:34Z",
-      "updated_at": "2026-12-15T08:49:34Z",
-      "fingerprint": "d480f2258926ec9f"
+      "updated_at": "2026-12-23T17:16:23Z",
+      "fingerprint": "7dd7217668bae389"
     },
     {
       "id": "2024-23-217",
@@ -18123,10 +18123,10 @@
         "source": "oyez"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-217_9o6b.pdf",
-        "local_path": "pdfs/opinions/2024_23-217_9o6b.pdf",
-        "filename": "2024_23-217_9o6b.pdf",
-        "size_bytes": 101878,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r06_553b.pdf",
+        "local_path": "pdfs/opinions/2024_604us1r06_553b.pdf",
+        "filename": "2024_604us1r06_553b.pdf",
+        "size_bytes": 207317,
         "downloaded": true
       },
       "sources": {
@@ -18138,8 +18138,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:49:33Z",
-      "updated_at": "2026-12-15T08:49:33Z",
-      "fingerprint": "ea8a027319a51f4f"
+      "updated_at": "2026-12-23T17:16:22Z",
+      "fingerprint": "3f3ffa476979bc90"
     },
     {
       "id": "2024-23-970",
@@ -18169,10 +18169,10 @@
       "conclusion": "Certiorari dismissed as improvidently granted.",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-970_2dq3.pdf",
-        "local_path": "pdfs/opinions/2024_23-970_2dq3.pdf",
-        "filename": "2024_23-970_2dq3.pdf",
-        "size_bytes": 39781,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r04_k5fm.pdf",
+        "local_path": "pdfs/opinions/2024_604us1r04_k5fm.pdf",
+        "filename": "2024_604us1r04_k5fm.pdf",
+        "size_bytes": 172406,
         "downloaded": true
       },
       "sources": {
@@ -18184,8 +18184,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-23T09:24:18Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "8dd2819122a4685b"
+      "updated_at": "2026-12-23T17:16:23Z",
+      "fingerprint": "d721fe31be5f7663"
     },
     {
       "id": "2024-23-583",
@@ -18317,10 +18317,10 @@
         "source": "oyez"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-583_onjq.pdf",
-        "local_path": "pdfs/opinions/2024_23-583_onjq.pdf",
-        "filename": "2024_23-583_onjq.pdf",
-        "size_bytes": 117965,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r03_1qm2.pdf",
+        "local_path": "pdfs/opinions/2024_604us1r03_1qm2.pdf",
+        "filename": "2024_604us1r03_1qm2.pdf",
+        "size_bytes": 223198,
         "downloaded": true
       },
       "sources": {
@@ -18332,8 +18332,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:49:35Z",
-      "updated_at": "2026-12-15T08:49:35Z",
-      "fingerprint": "07326d28f0fd22d4"
+      "updated_at": "2026-12-23T17:16:24Z",
+      "fingerprint": "0d13e2abff4f62f6"
     },
     {
       "id": "2024-23-980",
@@ -18363,10 +18363,10 @@
       "conclusion": "The Court dismissed the writ of certiorari as improvidently granted.",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-980_4f14.pdf",
-        "local_path": "pdfs/opinions/2024_23-980_4f14.pdf",
-        "filename": "2024_23-980_4f14.pdf",
-        "size_bytes": 48224,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r02_o290.pdf",
+        "local_path": "pdfs/opinions/2024_604us1r02_o290.pdf",
+        "filename": "2024_604us1r02_o290.pdf",
+        "size_bytes": 171625,
         "downloaded": true
       },
       "sources": {
@@ -18378,8 +18378,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-23T09:24:18Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "094addb95c9248a3"
+      "updated_at": "2026-12-23T17:16:25Z",
+      "fingerprint": "34d1d7174f0d5bc2"
     },
     {
       "id": "2024-23-167",
@@ -18405,10 +18405,10 @@
       "conclusion": "",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-167_heim.pdf",
-        "local_path": "pdfs/opinions/2024_23-167_heim.pdf",
-        "filename": "2024_23-167_heim.pdf",
-        "size_bytes": 51860,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r01_5436.pdf",
+        "local_path": "pdfs/opinions/2024_604us1r01_5436.pdf",
+        "filename": "2024_604us1r01_5436.pdf",
+        "size_bytes": 209105,
         "downloaded": true
       },
       "sources": {
@@ -18420,8 +18420,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": null,
-      "updated_at": "2026-12-15T08:49:36Z",
-      "fingerprint": "ff4050b669349bfb"
+      "updated_at": "2026-12-23T17:16:26Z",
+      "fingerprint": "86a451940f70aed2"
     }
   ]
 }
