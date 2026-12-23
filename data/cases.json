@@ -1,23 +1,23 @@
 {
   "meta": {
-    "generated_at": "2026-12-15T08:49:49Z",
+    "generated_at": "2026-12-23T09:24:34Z",
     "terms": [
       "2026",
       "2025",
       "2024"
     ],
-    "total_cases": 170,
+    "total_cases": 186,
     "decided_count": 144,
-    "pending_count": 25,
+    "pending_count": 41,
     "pdf_cached_count": 144,
     "zh_summarized_count": 0,
     "granted_noted_pdfs": [
       {
         "term": "2026",
-        "as_of": "December 11, 2026",
+        "as_of": "December 16, 2026",
         "source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf",
         "local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
-        "size_bytes": 58343
+        "size_bytes": 128453
       },
       {
         "term": "2025",
@@ -37,43 +37,121 @@
   },
   "cases": [
     {
-      "id": "2026-25-966",
+      "id": "2026-25-1131",
       "term": "2026",
-      "docket_number": "25-966",
+      "docket_number": "25-1131",
       "additional_docket_numbers": [],
-      "name": "Department of Labor v. Sun Valley Orchards, LLC ",
+      "name": "Missionaries of Saint John the Baptist, Inc. v. Frederic",
       "status": "pending",
-      "case_code": "CFX",
+      "case_code": "CSX",
       "case_code_labels": {
         "jurisdiction": "Certiorari",
-        "court_type": "U.S. Court of Appeals",
+        "court_type": "State Court",
         "nature": "Civil"
       },
-      "lower_court": "United States Court of Appeals for the Third Circuit",
+      "lower_court": "Kentucky Supreme Court",
       "citation": "",
       "release_number": null,
       "author_code": null,
       "author": null,
-      "granted_date": "2026-10-13",
-      "argued_date": "2027-01-13",
+      "granted_date": "2026-10-01",
+      "argued_date": "2027-01-20",
       "decided_date": null,
       "holding_summary": "",
-      "description": "A case in which the Court will decide whether the Department of Labor can legally use its own administrative proceedings to collect money from employers who violate worker contracts or if the Constitution requires such cases to be decided by a federal court.",
-      "facts": "Sun Valley Orchards, a New Jersey farm, hires seasonal workers through the H-2A visa program. Under this program, the farm must provide certain benefits, such as safe housing and transportation, which it outlines in a “job order” that serves as a work contract. After an investigation into the 2015 growing season, the Department of Labor alleged that Sun Valley breached this contract by providing infested housing, failing to provide required kitchen access, and firing workers before their contracts ended.\n\nThe Department of Labor used its own administrative law judges to order Sun Valley to pay over $550,000 in civil penalties and back wages. Sun Valley sued the government, arguing that Article III of the Constitution requires a federal court—rather than an executive agency—to decide cases involving monetary remedies for contract violations. The farm also contended that the specific federal law governing the H-2A program, 8 U.S.C. §1188(g)(2), does not grant the Department of Labor the power to conduct these types of in-house trials for money damages.\n\nAfter a federal district court dismissed Sun Valley’s lawsuit challenging the agency’s authority, the farm appealed to the U.S. Court of Appeals for the Third Circuit. The Third Circuit reversed the lower court’s decision, holding that the Department of Labor cannot adjudicate these private contractual disputes in an internal administrative forum.",
-      "question": "May the Department of Labor legally use its own administrative proceedings to collect money from employers who violate worker contracts, or does the Constitution require such cases to be decided by a federal court?",
+      "description": "A case in which the Court will decide whether a zoning ordinance that bars a religious organization from building a shrine on property it owns and selected for that purpose imposes a burden on religious practice significant enough to trigger protections under federal land-use law.",
+      "facts": "Missionaries of Saint John the Baptist, Inc. is a nonprofit Roman Catholic organization that owns a church in Park Hills, Kentucky, a suburb of Cincinnati. The church was built in 1930 and sits in a residential zone, where it operates as a grandfathered nonconforming use. The organization sought to build a grotto honoring the Virgin Mary on a lot it acquired adjacent to the church. The proposed grotto — approximately 16 feet by 39 feet — would include a shrine, a plaza, a walking path, and a retaining wall built into the hillside. The organization holds that its faith requires the shrine to stand next to the church, grounded in the reported apparition at Lourdes, France in 1858, in which the Virgin Mary instructed that a chapel be built beside the grotto.\n\nThe Park Hills zoning ordinance allows churches to obtain a conditional-use permit only if they sit on an arterial street — a main road that carries major traffic flows through the community. Neither the church nor the adjacent lot sits on an arterial street. The ordinance does not impose the same condition on many other property uses, including publicly owned parks, golf courses, country clubs, nursery schools, and libraries. The organization applied to the Park Hills Board of Adjustment for a conditional-use permit and setback variances to build the grotto on the adjacent lot. The Board granted the application over the objections of neighboring residents Joel and Elizabeth Frederic, who raised concerns about traffic.\n\nThe Frederics challenged the Board’s decision in the Kenton County Circuit Court, which ruled in the organization’s favor on state-law grounds. The Court of Appeals of Kentucky reversed, finding the permit unlawful under the arterial-street requirement and rejecting the organization’s argument under federal land-use law. The Supreme Court of Kentucky affirmed.",
+      "question": "Does a zoning ordinance that prevents a religious organization from building a religious shrine on its own chosen property impose a burden on religious practice significant enough to trigger federal land-use protections?",
       "conclusion": "",
       "decision": null,
       "pdf": null,
       "sources": {
         "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
-        "oyez_url": "https://www.oyez.org/cases/2026/25-966",
-        "oyez_api_url": "https://api.oyez.org/cases/2026/25-966",
-        "justia_url": "https://supreme.justia.com/cases/federal/us/2026/25-966/",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-1131",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-1131",
+        "justia_url": null,
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "updated_at": "2026-12-15T08:49:41Z",
-      "fingerprint": "9575f1041adbb709"
+      "updated_at": "2026-12-23T09:24:22Z",
+      "fingerprint": "da7eb937a201f60d"
+    },
+    {
+      "id": "2026-25-1349",
+      "term": "2026",
+      "docket_number": "25-1349",
+      "additional_docket_numbers": [],
+      "name": "Marschner v. Marschner ",
+      "status": "pending",
+      "case_code": "CSX",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "State Court",
+        "nature": "Civil"
+      },
+      "lower_court": "North Dakota Supreme Court",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-10-01",
+      "argued_date": "2027-01-19",
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether a federal law governing the division of military retirement pay in divorce bars state courts from enforcing a settlement in which a veteran voluntarily agreed to compensate his ex-spouse if his later receipt of disability benefits reduced her share of his retirement pay.",
+      "facts": "The Uniformed Services Former Spouses’ Protection Act permits state courts to divide a veteran’s length-of-service retirement pay in a divorce, but it excludes two categories of payments from division: retirement pay that a veteran waives in order to receive tax-free disability compensation, and retirement pay received because of a disability-related military discharge. Veterans often make that waiver because disability pay is not taxable. The Defense Finance and Accounting Service, which administers military pay, will not process state court orders dividing those excluded amounts.\n\nRichard and Roxane Marschner divorced in 2016 after Richard completed twenty years of service in the North Dakota Army National Guard. Their settlement agreement awarded Roxane approximately 27.907% of Richard’s military retirement pay. Because the parties anticipated that Richard might later receive disability benefits, their agreement included a provision requiring him to pay Roxane directly if his disability benefits reduced her share, and it defined military retirement broadly to include disability-based pay and any amounts Richard waived to receive disability compensation. In exchange for these terms, Roxane paid Richard over $140,000 up front to equalize the property division. In 2021, Richard was medically discharged with a 60% disability rating and began receiving disability-based retirement pay, most of which he waived to collect Veterans Administration disability compensation. When Roxane applied to the Defense Finance and Accounting Service for her share, she was denied because all of Richard’s pay was disability-based and thus excluded under federal law. Richard also made no direct payments to Roxane.\n\nRoxane moved the district court to enforce the indemnification provisions of the divorce decree. The district court ruled in her favor, ordered Richard to pay $51,232 in back payments, and required ongoing monthly payments going forward. Richard appealed to the North Dakota Supreme Court, which reversed.",
+      "question": "Does federal law bar state courts from enforcing a divorce settlement in which a veteran agreed to compensate his ex-spouse when his later disability benefits reduce her share of his retirement pay?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-1349",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-1349",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": null,
+      "updated_at": "2026-12-23T09:24:26Z",
+      "fingerprint": "c54e1f9253044a49"
+    },
+    {
+      "id": "2026-25-6623",
+      "term": "2026",
+      "docket_number": "25-6623",
+      "additional_docket_numbers": [],
+      "name": "Kian v. Florida",
+      "status": "pending",
+      "case_code": "CSY",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "State Court",
+        "nature": "Criminal"
+      },
+      "lower_court": "State appellate court",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-06-15",
+      "argued_date": "2027-01-13",
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether the Sixth and Fourteenth Amendments guarantee a defendant charged with a serious felony the right to a 12-person jury trial.",
+      "facts": "Florida charged Hamed Kian with five counts of practicing chiropractic medicine with a suspended license—a serious felony under Florida law. Under Florida statute, only capital cases require a 12-person jury; all other criminal cases require just six jurors. Consistent with that law, a six-person jury tried Kian and convicted him on all five counts. The trial court sentenced him to a year and a day in prison on three counts, to run concurrently, followed by five years of probation on the remaining two counts, to run consecutively to each other. Kian argued that trying him before a six-person jury violated his Sixth Amendment right to a 12-person jury for a serious criminal charge.\n\nKian appealed to the Fourth District Court of Appeal of Florida, which affirmed his convictions and sentences without a written opinion on October 16, 2025. Because the Florida Supreme Court lacks jurisdiction to review district court decisions issued without a written opinion, Kian petitioned the U.S. Supreme Court directly.",
+      "question": "Do the Sixth and Fourteenth Amendments guarantee a defendant charged with a serious felony the right to a 12-person jury trial?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-6623",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-6623",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": null,
+      "updated_at": "2026-12-23T09:24:28Z",
+      "fingerprint": "e2dc510712a5d7d9"
     },
     {
       "id": "2026-24-1016",
@@ -113,6 +191,162 @@
       "summary_zh": null,
       "updated_at": "2026-12-06T06:49:51Z",
       "fingerprint": "7ea095cc7d3a5814"
+    },
+    {
+      "id": "2026-25-1311",
+      "term": "2026",
+      "docket_number": "25-1311",
+      "additional_docket_numbers": [],
+      "name": "Apple Inc. v. Epic Games, Inc.",
+      "status": "pending",
+      "case_code": "CFX",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Civil"
+      },
+      "lower_court": "United States Court of Appeals for the Ninth Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-06-30",
+      "argued_date": "2027-01-11",
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether a court may hold a party in civil contempt based on a violation of an injunction’s “spirit” when the injunction does not explicitly address the conduct at issue, or whether a court must base a contempt finding on an order that clearly and unambiguously prohibits the specific conduct in question.",
+      "facts": "Apple created the iPhone, iOS, and the App Store—a two-sided marketplace connecting millions of app developers with consumers worldwide. To compensate Apple for its platform, Apple charges developers a commission of 15–30% on digital goods purchased through its In-App Purchase (IAP) system. Apple also maintained anti-steering provisions that blocked developers from directing users to cheaper purchasing options outside the App Store. Epic Games, one of the world’s largest mobile game developers and distributor of its own competing app marketplace, challenged these rules. In 2020, Epic filed suit alleging Apple's anti-steering provisions violated California’s Unfair Competition Law (UCL) by preventing consumers from learning about lower-priced alternatives. After a bench trial, the district court agreed on the UCL claim and issued a 75-word permanent injunction barring Apple from prohibiting developers from including buttons, external links, or other calls to action directing users to alternative purchasing mechanisms. The injunction said nothing about commissions.\n\nAfter the Supreme Court declined to hear Apple’s appeal in January 2024, Apple implemented what it called a compliance program. Rather than simply allowing unfettered link-outs, Apple imposed a 27% commission on all external link-out purchases—a rate Apple’s own internal analysis showed would make link-outs economically unviable for virtually every developer—and paired that commission with a set of restrictions designed to maximize user friction: invisible “plain button” styles, five rigid link templates, a full-screen “scare screen” warning users they were leaving the App Store, static URLs that required users to manually log in, and a ban on placing external links anywhere near the purchase flow. Internal documents revealed Apple deliberately modeled the precise amount of friction needed to ensure developers would abandon link-outs entirely, and that Apple chose the most anticompetitive options available at every decision point. Epic moved to enforce the injunction through a civil contempt proceeding, arguing Apple had violated the injunction's goals even though the injunction’s text never addressed commissions.\n\nAfter multi-day evidentiary hearings, the district court held Apple in civil contempt, finding Apple had violated the “spirit” of the injunction by imposing a prohibitive commission and friction-inducing restrictions. Apple appealed, and the U.S. Court of Appeals for the Ninth Circuit affirmed the contempt finding, holding under circuit precedent that “parties may be held in contempt for violating the spirit of an injunction” even where the injunction’s text does not address the conduct at issue; the Ninth Circuit denied rehearing en banc.",
+      "question": "May a court hold a party in civil contempt for violating the “spirit” of an injunction that does not explicitly address the conduct at issue, or must a contempt finding rest on an order that clearly and unambiguously prohibits the precise conduct in question?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-1311",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-1311",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": null,
+      "updated_at": "2026-12-23T09:24:24Z",
+      "fingerprint": "f1b11ea49f4ae84f"
+    },
+    {
+      "id": "2026-25-1223",
+      "term": "2026",
+      "docket_number": "25-1223",
+      "additional_docket_numbers": [],
+      "name": "Montoya Palacios v. Liggins",
+      "status": "pending",
+      "case_code": "CFH",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Habeas Corpus"
+      },
+      "lower_court": "United States Court of Appeals for the Fourth Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-06-29",
+      "argued_date": "2027-01-11",
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether the government must give a noncitizen who has been protected from removal to their home country a meaningful opportunity to raise fears of harm in a third country before deporting them there.",
+      "facts": "Kevin Isaac Montoya Palacios, a citizen of El Salvador, entered the United States in April 2016 and was placed in removal proceedings. On September 11, 2023, an immigration judge ordered him removed to El Salvador but simultaneously granted him protection barring his removal to El Salvador under the Convention Against Torture. Following that order, Montoya Palacios was released from custody and placed under government supervision, which he says he complied with for years by reporting regularly to immigration authorities.\n\nOn December 8, 2025, Montoya Palacios attended a scheduled check-in with Immigration and Customs Enforcement in Baltimore. Officers revoked his supervised release and served him with notice of their intent to remove him to Mexico rather than El Salvador. Officers conducted an informal interview that day, but Montoya Palacios declined to make a statement. He was transferred to a detention facility in Hopkinsville, Kentucky. Montoya Palacios argues that the procedures ICE followed gave him no real chance to raise fears about conditions in Mexico before the government sought to deport him there; the government argues that it provided all legally required process.\n\nMontoya Palacios filed a habeas corpus petition in the U.S. District Court for the District of Maryland. The district court dismissed his third-country removal claim without prejudice, and the U.S. Court of Appeals for the Fourth Circuit affirmed.",
+      "question": "Before removing a noncitizen to a third country, must the government give that person a chance to raise fears of persecution or harm in that country?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-1223",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-1223",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": null,
+      "updated_at": "2026-12-23T09:24:23Z",
+      "fingerprint": "fc2bcf0856cb9b94"
+    },
+    {
+      "id": "2026-26-452",
+      "term": "2026",
+      "docket_number": "26-452",
+      "additional_docket_numbers": [],
+      "name": "Davenport v. Association of New Jersey Rifle & Pistol Clubs, Inc.",
+      "status": "pending",
+      "case_code": "CFX",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Civil"
+      },
+      "lower_court": "United States Court of Appeals for the Third Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-12-16",
+      "argued_date": null,
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether the Constitution’s right to keep and bear arms bars New Jersey from prohibiting people from owning ammunition magazines that hold more than 10 rounds.",
+      "facts": "In 1990, after a mass shooting at a California elementary school, New Jersey passed a law that restricted certain firearms and set a maximum size for ammunition magazines. The law defined a prohibited “large capacity” magazine as one that holds more than 15 rounds. In 2018, citing a growing threat of mass shootings, New Jersey lowered the limit to 10 rounds.\n\nThe 2018 law limits the size of each magazine but does not limit how many magazines or how much ammunition a person may own. It gave owners 180 days to surrender their larger magazines, transfer them to someone legally allowed to own them, make them inoperable, or permanently modify them to hold 10 rounds or fewer. The law also exempted certain firearms bought before the change, if their magazines could not be modified to hold 10 rounds or fewer, as long as owners registered them with the state.\n\nThe Association of New Jersey Rifle and Pistol Clubs and several of its members sued New Jersey officials in federal district court the day the governor signed the 2018 law. They argued that the magazine limit violates the Second Amendment. After earlier rounds of appeals and a Supreme Court order sending the case back in light of a 2022 decision on gun rights, the district court consolidated the case with two other lawsuits challenging New Jersey’s assault firearms law and ruled on the magazine limit in July 2024. The U.S. Court of Appeals for the Third Circuit heard the appeals first before a three-judge panel and then before the full court, and it issued its decision on July 17, 2026.",
+      "question": "Does the Constitution’s right to keep and bear arms bar a state from prohibiting people from owning ammunition magazines that hold more than 10 rounds?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/26-452",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/26-452",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": null,
+      "updated_at": "2026-12-23T09:24:31Z",
+      "fingerprint": "2155da7900d49e51"
+    },
+    {
+      "id": "2026-26-12",
+      "term": "2026",
+      "docket_number": "26-12",
+      "additional_docket_numbers": [],
+      "name": "Association for Education Fairness v. Montgomery County Board of Education",
+      "status": "pending",
+      "case_code": "CFX",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Civil"
+      },
+      "lower_court": "United States Court of Appeals for the Fourth Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-12-16",
+      "argued_date": null,
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether parents who claim a school district designed its admissions rules to discriminate by race must show that the rules lowered the targeted group’s share of admitted students below its share of applicants.",
+      "facts": "Montgomery County Public Schools in Maryland runs four competitive magnet middle school programs, two in math, science, and technology and two in humanities, split between the northern and southern parts of the county. For years, the district admitted students based on grades, a cognitive abilities test score, and teacher recommendations. By 2013-14, Asian-American students made up nearly half of the enrollment in the four programs. In 2016, a consulting firm hired by the district reported racial and economic gaps in enrollment and acceptance rates and recommended changing the admissions criteria. During the district’s discussions, some school board members said they wanted the programs to better reflect the county’s student population.\n\nThe district then tested new admissions criteria. One change made it harder for students at high-performing elementary schools to gain admission, and another compared students’ test scores mainly to those of students at similar schools. Asian-American students’ share of invitations dropped at several programs. During the COVID-19 pandemic, the district replaced these criteria with a lottery open to students who scored in the 85th percentile or higher on a test whose percentile cutoffs also varied by school. The Association for Education Fairness, a group of county parents, sued the school board. The group alleges the district adopted these admissions changes to reduce Asian-American students’ chances of admission.\n\nThe U.S. District Court for the District of Maryland first denied the board’s request to dismiss the challenge to the earlier criteria. After the association amended its complaint to challenge the lottery, the district court dismissed the case. The U.S. Court of Appeals for the Fourth Circuit affirmed.",
+      "question": "Must parents who claim a school district designed its admissions rules to discriminate by race show that the targeted group’s share of admitted students fell below its share of applicants?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/26-12",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/26-12",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": null,
+      "updated_at": "2026-12-15T08:49:42Z",
+      "fingerprint": "6a3b8a493be35427"
     },
     {
       "id": "2026-26-348",
@@ -157,7 +391,9 @@
       "id": "2026-26-304",
       "term": "2026",
       "docket_number": "26-304",
-      "additional_docket_numbers": [],
+      "additional_docket_numbers": [
+        "26-348"
+      ],
       "name": "United States v. Jackson",
       "status": "pending",
       "case_code": "CFY",
@@ -166,7 +402,7 @@
         "court_type": "U.S. Court of Appeals",
         "nature": "Criminal"
       },
-      "lower_court": "1USCA-9; 2USCA-2",
+      "lower_court": "United States Court of Appeals for the Ninth Circuit",
       "citation": "",
       "release_number": null,
       "author_code": null,
@@ -175,35 +411,35 @@
       "argued_date": null,
       "decided_date": null,
       "holding_summary": "",
-      "description": "",
-      "facts": "",
-      "question": "",
+      "description": "A case in which the Court will decide whether federal law lets the Attorney General put a person in charge of a vacant U.S. Attorney’s office by naming her first assistant after the vacancy began, or by giving her all of the office’s delegable powers.",
+      "facts": "In January 2025, the Senate-confirmed U.S. Attorney for the District of Nevada resigned. In March 2025, the Attorney General appointed Sigal Chattah as interim U.S. Attorney for a 120-day term. Chattah resigned on July 28, 2025, shortly before that term ended. The same day, the Attorney General named her First Assistant U.S. Attorney for Nevada and also appointed her a Special Attorney with authority to conduct any legal proceeding that U.S. Attorneys may conduct. The government treated Chattah as Acting U.S. Attorney under the Federal Vacancies Reform Act, which lets a first assistant temporarily perform a vacant office’s duties. Alternatively, the government argued that the Attorney General’s delegation of authority let her supervise the office. The Senate had not confirmed a new U.S. Attorney for Nevada.\n\nAfter Chattah took this role, Assistant U.S. Attorneys in Nevada obtained indictments against Devonte Devon Jackson, Giann Icob Salazar Del Real, Jorge Enriquez, Jr., and Shamar Tyrell Garcia on felony charges, including robbery, drug and firearm offenses, and vehicular assault. Each indictment listed Chattah as Acting U.S. Attorney. The defendants asked the court to dismiss the indictments or disqualify Chattah from supervising their cases, arguing her service violated the Act.\n\nThe district court refused to dismiss the indictments but disqualified Chattah from supervising the prosecutions. The U.S. Court of Appeals for the Ninth Circuit affirmed the disqualification orders and dismissed the defendants’ cross-appeals of the denied motions to dismiss for lack of jurisdiction.",
+      "question": "Does federal vacancy law allow the Attorney General to lead a vacant U.S. Attorney’s office through someone named first assistant after the vacancy began, or through a delegation of all the office’s transferable powers?",
       "conclusion": "",
       "decision": null,
       "pdf": null,
       "sources": {
         "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
-        "oyez_url": null,
-        "oyez_api_url": null,
+        "oyez_url": "https://www.oyez.org/cases/2026/26-304",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/26-304",
         "justia_url": null,
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "updated_at": "2026-12-15T08:49:43Z",
-      "fingerprint": "ff5570b448cd01d9"
+      "updated_at": "2026-12-23T09:24:30Z",
+      "fingerprint": "083ba1c77f23df32"
     },
     {
-      "id": "2026-26-104",
+      "id": "2026-26-142",
       "term": "2026",
-      "docket_number": "26-104",
+      "docket_number": "26-142",
       "additional_docket_numbers": [],
-      "name": "Rhoney v. Barbosa da Cunha",
+      "name": "United States v. Carroll",
       "status": "pending",
-      "case_code": "CFH",
+      "case_code": "CFX",
       "case_code_labels": {
         "jurisdiction": "Certiorari",
         "court_type": "U.S. Court of Appeals",
-        "nature": "Habeas Corpus"
+        "nature": "Civil"
       },
       "lower_court": "United States Court of Appeals for the Second Circuit",
       "citation": "",
@@ -214,22 +450,22 @@
       "argued_date": null,
       "decided_date": null,
       "holding_summary": "",
-      "description": "A case in which the Court will decide whether a federal law requiring mandatory detention without a bond hearing for noncitizens who are “seeking admission” applies to people who entered the United States unlawfully years ago and have lived here ever since without ever being formally admitted.",
-      "facts": "Ricardo Aparecido Barbosa Da Cunha, a Brazilian national, entered the United States without authorization more than two decades ago and has lived here ever since, never having been formally admitted by immigration officials. Federal immigration law establishes two different frameworks for detaining noncitizens during removal proceedings. One provision, 8 U.S.C. § 1225(b)(2)(A), mandates detention without any opportunity for a bond hearing for noncitizens who are “applicants for admission” and are “seeking admission” to the United States. A separate provision, 8 U.S.C. § 1226, allows detention with an opportunity for a bond hearing for noncitizens already present in the country. A third provision, § 1225(a)(1), directs that any noncitizen present in the United States who has not been formally admitted “shall be deemed” an applicant for admission for purposes of the immigration laws.\n\nWhen immigration authorities detained Barbosa Da Cunha and began removal proceedings against him, he requested a bond hearing. An immigration judge denied that request.\n\nBarbosa Da Cunha then filed a petition for a writ of habeas corpus in the U.S. District Court for the Western District of New York, which granted the petition and ordered the government to conduct a bond hearing within ten days or release him. The U.S. Court of Appeals for the Second Circuit affirmed, and the full court denied rehearing en banc.",
-      "question": "Does the federal law requiring mandatory detention for noncitizens “seeking admission” apply to people who entered the United States illegally years ago and have remained here without formal admission?",
+      "description": "A case in which the Court will decide whether a federal law that lets the government take over the defense of a federal employee’s lawsuit allows the government to do so after trial, when it seeks to step in for President Trump in a defamation suit over his 2019 statements about E. Jean Carroll.",
+      "facts": "In 2019, E. Jean Carroll publicly accused Donald Trump of assaulting her in a Manhattan department store in the mid-1990s. Trump, then serving his first term as President, denied the accusation in a White House press office statement and again the next day in remarks to reporters on the White House lawn. In November 2019, Carroll sued Trump in New York state court for defamation.\n\nUnder the Westfall Act, the Attorney General may certify that a federal employee acted within the scope of his office when the conduct at issue occurred. If a court accepts that certification, the United States replaces the employee as defendant. Federal law does not allow defamation claims against the United States, so the suit would end. In September 2020, the Attorney General certified that Trump’s statements fell within the scope of his office as President and removed the case to federal court. The district court rejected the government’s request to substitute the United States. After appeals and a question sent to the D.C. Court of Appeals about D.C. law, the case returned to the district court in 2023. The government then withdrew its certification, and the case went to trial. In early 2024, a jury awarded Carroll $83.3 million. While Trump’s appeal was pending, he won re-election. In April 2025, the Attorney General issued a new certification, and the government asked to substitute the United States as the defendant.\n\nThe district court first denied substitution. After Trump appealed the jury verdict, the U.S. Court of Appeals for the Second Circuit denied the new motion to substitute in June 2025 and explained its reasons in an August 2025 opinion. The Second Circuit concluded that the statute required the request before trial, that the government and Trump had given up the right to make it, and that fairness weighed against allowing it. In April 2026, the Second Circuit denied requests for rehearing, over dissents from several judges.",
+      "question": "Does the federal law that lets the government replace a federal employee as the defendant allow the Attorney General to seek that change after trial in Carroll’s defamation suit against President Trump?",
       "conclusion": "",
       "decision": null,
       "pdf": null,
       "sources": {
         "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
-        "oyez_url": "https://www.oyez.org/cases/2026/26-104",
-        "oyez_api_url": "https://api.oyez.org/cases/2026/26-104",
+        "oyez_url": "https://www.oyez.org/cases/2026/26-142",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/26-142",
         "justia_url": null,
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "updated_at": "2026-12-15T08:49:42Z",
-      "fingerprint": "b1f43208981dff49"
+      "updated_at": "2026-12-23T09:24:30Z",
+      "fingerprint": "d2189feb5633129f"
     },
     {
       "id": "2026-26-426",
@@ -329,11 +565,117 @@
       "argued_date": "2026-10-14",
       "decided_date": "2026-12-09",
       "holding_summary": "An individual qualifies as a “consumer” under the Video Privacy Protection Act of 1988 if he rents, purchases, or subscribes to any good or service from a video tape service provider; the statute does not require that the good or service be a video good or service.",
-      "description": "A case in which the Court will decide whether the phrase “goods or services from a video tape service provider,” as used in the Video Privacy Protection Act’s definition of “consumer,” refers to all of a video tape service provider’s goods or services or only to its audiovisual goods or services.",
+      "description": "A case in which the Court held that the Video Privacy Protection Act protects anyone who rents, buys, or subscribes to any good or service from a video streaming company, not only those who subscribe to its video content.",
       "facts": "Michael Salazar subscribed to an online newsletter from 247Sports.com in 2022, a website owned by Paramount Global that covers college sports recruiting. While logged into his Facebook account, Salazar watched videos on the 247Sports.com website. Paramount had installed Facebook’s tracking Pixel on the website, which collected and transmitted to Facebook information about Salazar’s video-viewing activity, including the video content name, its URL, and Salazar's Facebook ID. This disclosure allegedly occurred without Salazar’s knowledge or consent.\n\nIn September 2022, Salazar filed a class action lawsuit against Paramount Global in the U.S. District Court for the Middle District of Tennessee, claiming violations of the Video Privacy Protection Act (VPPA). The district court denied Paramount’s motion to dismiss for lack of standing but granted its motion to dismiss for failure to state a claim, holding that Salazar was not a “consumer” under the VPPA because his newsletter subscription did not qualify as subscribing to audiovisual goods or services. The U.S. Court of Appeals for the Sixth Circuit affirmed the dismissal.",
       "question": "Does the phrase “goods or services from a video tape service provider,” as used in the Video Privacy Protection Act’s definition of “consumer,” refer to all of a video tape service provider’s goods or services or only to its audiovisual goods or services?",
-      "conclusion": "",
-      "decision": null,
+      "conclusion": "A person qualifies as a “consumer” under the Video Privacy Protection Act if he rents, purchases, or subscribes to any good or service from a video tape service provider, and the good or service does not need to be a video. Justice Neil Gorsuch authored the unanimous 9-0 majority opinion.\n\nCourts give statutory words their ordinary public meaning at the time Congress passed the law, unless the words carry a specialized legal meaning (a “term of art”) or Congress defined them in an unusual way. “Goods or services” is neither. In everyday speech, those words cover a broad range of economic offerings, and almost no one would hear them as limited to videos. Context confirms this reading. In the same section, Congress defined “personally identifiable information” as information showing that a person requested or obtained specific “video materials or services.” Congress limited that phrase to video but left the limit out of the definition of “consumer.” Courts presume that different words in the same statute carry different meanings. The phrase “from a video tape service provider” does not change the result. In ordinary speech, “from” names the source of something, not its nature, just as a person can buy sushi “from a gas station.” The words “renter, purchaser, or subscriber” likewise apply to all kinds of things, and the statute names those things as “goods or services” without further limits. The Act’s title and headings mention “video,” but titles and headings cannot narrow text that is otherwise clear.\n\nThis broad reading does not create an absurd result. Consumer status alone does not protect every purchase. The Act protects only information showing that a person requested or obtained specific video materials, so a candy purchase stays outside the Act. A broad definition also serves a sensible purpose. A shopper who asks a video store for an unavailable movie and buys only candy has still generated protected information, and Congress could have wanted to stop the store from sharing it. Congress also could have required a purchase, rental, or subscription for several reasons. A transaction gives the provider a chance to ask for consent, makes preset “liquidated” damages fairer because the provider received something of value, and helps tie the interaction to interstate commerce, which Congress may regulate. Courts do not rewrite a statute to make it broader or narrower than its words. This holding decides only who counts as a consumer. The Act’s other requirements still apply.\n\nJustice Amy Coney Barrett concurred, arguing that the Court should have explained why the plaintiff has standing (a real, concrete harm that allows a lawsuit in federal court), and that his claimed harm resembles the traditional wrong of intrusion upon seclusion but not publicity given to private life.",
+      "decision": {
+        "decision_type": "majority opinion",
+        "majority_vote": 9,
+        "minority_vote": 0,
+        "vote_ratio": "9-0",
+        "winning_party": "Salazar",
+        "votes": [
+          {
+            "name": "John G. Roberts, Jr.",
+            "last_name": "Roberts",
+            "vote": "majority",
+            "opinion_type": "none",
+            "joining": [
+              "Gorsuch"
+            ],
+            "seniority": 1,
+            "ideology": 0
+          },
+          {
+            "name": "Clarence Thomas",
+            "last_name": "Thomas",
+            "vote": "majority",
+            "opinion_type": "none",
+            "joining": [
+              "Gorsuch"
+            ],
+            "seniority": 2,
+            "ideology": 0
+          },
+          {
+            "name": "Samuel A. Alito, Jr.",
+            "last_name": "Alito",
+            "vote": "majority",
+            "opinion_type": "none",
+            "joining": [
+              "Gorsuch"
+            ],
+            "seniority": 3,
+            "ideology": 0
+          },
+          {
+            "name": "Sonia Sotomayor",
+            "last_name": "Sotomayor",
+            "vote": "majority",
+            "opinion_type": "none",
+            "joining": [
+              "Gorsuch"
+            ],
+            "seniority": 4,
+            "ideology": 0
+          },
+          {
+            "name": "Elena Kagan",
+            "last_name": "Kagan",
+            "vote": "majority",
+            "opinion_type": "none",
+            "joining": [
+              "Gorsuch"
+            ],
+            "seniority": 5,
+            "ideology": 0
+          },
+          {
+            "name": "Neil Gorsuch",
+            "last_name": "Gorsuch",
+            "vote": "majority",
+            "opinion_type": "majority",
+            "joining": [],
+            "seniority": 6,
+            "ideology": 0
+          },
+          {
+            "name": "Brett M. Kavanaugh",
+            "last_name": "Kavanaugh",
+            "vote": "majority",
+            "opinion_type": "none",
+            "joining": [
+              "Gorsuch"
+            ],
+            "seniority": 7,
+            "ideology": 0
+          },
+          {
+            "name": "Amy Coney Barrett",
+            "last_name": "Barrett",
+            "vote": "majority",
+            "opinion_type": "concurrence",
+            "joining": [
+              "Gorsuch"
+            ],
+            "seniority": 8,
+            "ideology": 0
+          },
+          {
+            "name": "Ketanji Brown Jackson",
+            "last_name": "Jackson",
+            "vote": "majority",
+            "opinion_type": "none",
+            "joining": [
+              "Gorsuch"
+            ],
+            "seniority": 9,
+            "ideology": 0
+          }
+        ],
+        "source": "oyez"
+      },
       "pdf": {
         "source_url": "https://www.supremecourt.gov/opinions/26pdf/25-459_new_o7jp.pdf",
         "local_path": "pdfs/opinions/2026_25-459_new_o7jp.pdf",
@@ -349,9 +691,48 @@
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "oyez_checked_at": "2026-12-15T08:47:59Z",
-      "updated_at": "2026-12-15T08:48:00Z",
-      "fingerprint": "028568378600f5bf"
+      "oyez_checked_at": "2026-12-23T09:23:41Z",
+      "updated_at": "2026-12-23T09:23:41Z",
+      "fingerprint": "4e12b24b98492f29"
+    },
+    {
+      "id": "2026-25-1017",
+      "term": "2026",
+      "docket_number": "25-1017",
+      "additional_docket_numbers": [],
+      "name": "Republican National Committee v. Mi Familia Vota",
+      "status": "pending",
+      "case_code": "CFX",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Civil"
+      },
+      "lower_court": "United States Court of Appeals for the Ninth Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-06-29",
+      "argued_date": "2026-12-08",
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether the National Voter Registration Act or a federal consent decree prohibits Arizona from requiring voter-registration applicants to provide documentary proof of U.S. citizenship, and whether the National Voter Registration Act prohibits Arizona from canceling the registrations of non-citizens within 90 days of a federal election.",
+      "facts": "Arizona has required U.S. citizenship as a qualification to vote since statehood in 1912. In 2004, Arizona voters passed Proposition 200, which required voter-registration applicants to provide satisfactory documentary proof of citizenship. That requirement reached the Supreme Court in Arizona v. Inter Tribal Council of Arizona (2013), where the Court held the National Voter Registration Act (NVRA) preempted Arizona’s demand that proof of citizenship accompany the federal voter-registration form, but the Court simultaneously recognized that state-developed registration forms may require information the federal form does not, including proof of citizenship.\n\nSeizing on that opening, Arizona’s legislature enacted H.B. 2492 and H.B. 2243 in 2022, which required applicants using the state registration form to submit documentary proof of citizenship (such as a birth certificate, passport, or driver’s license) and directed county recorders to reject state forms lacking that documentation. The 2022 laws also required county recorders to periodically cross-check citizenship databases and cancel the registrations of any individuals confirmed to be non-citizens. A separate wrinkle arose from a 2018 consent decree (the LULAC decree) in which a prior Arizona Secretary of State and the Maricopa County Recorder had agreed, without any finding of a federal violation, to register state-form applicants lacking proof of citizenship as either full-ballot or federal-only voters depending on whether citizenship could be confirmed through motor vehicle records.\n\nThe district court retained jurisdiction over the LULAC decree only until December 31, 2020, and the decree bound only those two officials. Eight groups of plaintiffs—including the Democratic National Committee, the Arizona Democratic Party, the federal government, and several nonprofit organizations—filed consolidated pre-enforcement challenges to Arizona’s 2022 laws in the U.S. District Court for the District of Arizona, arguing the laws violated the NVRA, the LULAC consent decree, the Civil Rights Act, and the Equal Protection Clause; the Republican National Committee intervened as a defendant. The district court ruled largely for plaintiffs, enjoining Arizona’s proof-of-citizenship requirement for state-form applicants (relying on the LULAC consent decree) and holding that the NVRA’s 90-day quiet period barred Arizona from systematically canceling noncitizen registrations within 90 days of a federal election.\n\nThe RNC and Arizona legislative leaders appealed to the U.S. Court of Appeals for the Ninth Circuit, which affirmed the district court’s injunction in a divided panel opinion issued February 25, 2025, and denied rehearing en banc on September 22, 2025; the Supreme Court had previously granted a partial emergency stay allowing Arizona to enforce its proof-of-citizenship requirement for state-form applicants during the pendency of the litigation.",
+      "question": "Does the National Voter Registration Act or a federal consent decree prohibit Arizona from requiring voter-registration applicants to provide documentary proof of U.S. citizenship, and does the National Voter Registration Act prohibit Arizona from canceling the registrations of non-citizens within 90 days of a federal election?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-1017",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-1017",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": null,
+      "updated_at": "2026-12-23T09:24:21Z",
+      "fingerprint": "8953660dc1d7723e"
     },
     {
       "id": "2026-25-840",
@@ -393,6 +774,45 @@
       "fingerprint": "c751cef8d3635e64"
     },
     {
+      "id": "2026-25-1236",
+      "term": "2026",
+      "docket_number": "25-1236",
+      "additional_docket_numbers": [],
+      "name": "Abrams v. United States",
+      "status": "pending",
+      "case_code": "CFY",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Criminal"
+      },
+      "lower_court": "United States Court of Appeals for the Third Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-12-04",
+      "argued_date": null,
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether a defendant who simply asks the trial judge to acquit because the evidence was too weak gets a full appeal on that point, or must have explained each specific weakness to the judge.",
+      "facts": "James Abrams ran EthosGen, a clean energy startup. In 2017 and 2018, prosecutors say, he gave potential investors forged and altered documents that overstated the company’s finances, customers, and contracts. Investors then put about $900,000 into EthosGen, and a university-linked incubator later added another $200,000. Prosecutors say Abrams moved much of that money through accounts he controlled and used about $800,000 to buy a house in South Carolina. He later told the incubator he had met conditions for further funding when he had not.\n\nA federal grand jury in the Middle District of Pennsylvania indicted Abrams on 48 counts, including wire fraud and aggravated identity theft. At his nine-day jury trial, after the government finished presenting its evidence, Abrams’s lawyer moved for a judgment of acquittal under Federal Rule of Criminal Procedure 29, which asks the judge to end the case because the evidence cannot support a conviction. The lawyer said only: “I move for judgment of acquittal on rule 29(a). I waive argument.” The district court denied the motion, and the jury convicted Abrams on all counts.\n\nThe district court sentenced Abrams to 72 months in prison and ordered restitution. Abrams appealed and argued that the evidence did not support his fraud and identity theft convictions. The U.S. Court of Appeals for the Third Circuit applied plain-error review, a harder standard for defendants than review from scratch, because his motion at trial gave no specific reasons. It affirmed the convictions and sentence, but it vacated the portion of the restitution order that covered the investors’ attorneys’ fees.",
+      "question": "If a defendant asks the trial judge to acquit without explaining why the evidence is weak, can the defendant fully challenge the evidence on appeal?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-1236",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-1236",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": null,
+      "updated_at": "2026-12-23T09:24:23Z",
+      "fingerprint": "3c768632357c0e82"
+    },
+    {
       "id": "2026-25-566",
       "term": "2026",
       "docket_number": "25-566",
@@ -410,8 +830,8 @@
       "release_number": null,
       "author_code": null,
       "author": null,
-      "granted_date": "2026-07-20",
-      "argued_date": "2026-12-01",
+      "granted_date": "2026-06-30",
+      "argued_date": "2026-12-02",
       "decided_date": null,
       "holding_summary": "",
       "description": "",
@@ -428,8 +848,49 @@
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "updated_at": "2026-12-15T08:49:37Z",
-      "fingerprint": "4748c065870ad9ce"
+      "updated_at": "2026-12-23T09:24:20Z",
+      "fingerprint": "797e255409ddf989"
+    },
+    {
+      "id": "2026-25-238",
+      "term": "2026",
+      "docket_number": "25-238",
+      "additional_docket_numbers": [
+        "25-566"
+      ],
+      "name": "Khaya v. Cook County",
+      "status": "pending",
+      "case_code": "CFX",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Civil"
+      },
+      "lower_court": "1USCA-7; 2USCA-2",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-06-30",
+      "argued_date": "2026-12-02",
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether the Second Amendment protects an individual’s right to own AR-15-style and similar semiautomatic rifles.",
+      "facts": "Cook County, Illinois, enacted a law banning the possession, sale, and transfer of what it labels assault weapons. The ban covers more than 100 specifically named semiautomatic rifles, including AR-15 and AK-47 platform rifles, as well as any semiautomatic rifle that can accept a magazine holding more than ten rounds of ammunition and has at least one of several listed physical features, such as a folding stock, a pistol grip, or a barrel shroud. Anyone who possesses a banned rifle faces criminal penalties including up to six months in jail and a minimum $5,000 fine for a first offense. The AR-15 rifle has been sold to civilians since the 1960s and remains legal in the vast majority of states.\n\nCutberto Viramontes and Christopher Khaya are Cook County residents who want to acquire semiautomatic rifles covered by the ban—Viramontes wants an AR-15-style rifle for self-defense, and Khaya wants an IMI Galil semiautomatic rifle. Because the law bars them from doing so, they joined with two gun-rights organizations, Firearms Policy Coalition, Inc. and Second Amendment Foundation, and sued Cook County, arguing that the ban violates the Second and Fourteenth Amendments.\n\nViramontes and Khaya filed suit in the U.S. District Court for the Northern District of Illinois in August 2021. After the district court granted summary judgment to Cook County in March 2024, petitioners appealed to the U.S. Court of Appeals for the Seventh Circuit, which affirmed in a summary order in June 2025. The Supreme Court then granted certiorari and consolidated this case with a related case for one hour of oral argument.",
+      "question": "Does the Second Amendment protect an individual’s right to own AR-15-style and similar semiautomatic rifles?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-238",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-238",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": null,
+      "updated_at": "2026-12-23T09:24:20Z",
+      "fingerprint": "10f76d63e8695369"
     },
     {
       "id": "2026-25-246",
@@ -469,47 +930,6 @@
       "summary_zh": null,
       "updated_at": "2026-12-06T06:49:38Z",
       "fingerprint": "6a9f6750f71f28e0"
-    },
-    {
-      "id": "2026-25-238",
-      "term": "2026",
-      "docket_number": "25-238",
-      "additional_docket_numbers": [
-        "25-566"
-      ],
-      "name": "Khaya v. Cook County",
-      "status": "pending",
-      "case_code": "CFX",
-      "case_code_labels": {
-        "jurisdiction": "Certiorari",
-        "court_type": "U.S. Court of Appeals",
-        "nature": "Civil"
-      },
-      "lower_court": "1USCA-7; 2USCA-2",
-      "citation": "",
-      "release_number": null,
-      "author_code": null,
-      "author": null,
-      "granted_date": "2026-07-20",
-      "argued_date": "2026-12-01",
-      "decided_date": null,
-      "holding_summary": "",
-      "description": "A case in which the Court will decide whether the Second Amendment protects an individual’s right to own AR-15-style and similar semiautomatic rifles.",
-      "facts": "Cook County, Illinois, enacted a law banning the possession, sale, and transfer of what it labels assault weapons. The ban covers more than 100 specifically named semiautomatic rifles, including AR-15 and AK-47 platform rifles, as well as any semiautomatic rifle that can accept a magazine holding more than ten rounds of ammunition and has at least one of several listed physical features, such as a folding stock, a pistol grip, or a barrel shroud. Anyone who possesses a banned rifle faces criminal penalties including up to six months in jail and a minimum $5,000 fine for a first offense. The AR-15 rifle has been sold to civilians since the 1960s and remains legal in the vast majority of states.\n\nCutberto Viramontes and Christopher Khaya are Cook County residents who want to acquire semiautomatic rifles covered by the ban—Viramontes wants an AR-15-style rifle for self-defense, and Khaya wants an IMI Galil semiautomatic rifle. Because the law bars them from doing so, they joined with two gun-rights organizations, Firearms Policy Coalition, Inc. and Second Amendment Foundation, and sued Cook County, arguing that the ban violates the Second and Fourteenth Amendments.\n\nViramontes and Khaya filed suit in the U.S. District Court for the Northern District of Illinois in August 2021. After the district court granted summary judgment to Cook County in March 2024, petitioners appealed to the U.S. Court of Appeals for the Seventh Circuit, which affirmed in a summary order in June 2025. The Supreme Court then granted certiorari and consolidated this case with a related case for one hour of oral argument.",
-      "question": "Does the Second Amendment protect an individual’s right to own AR-15-style and similar semiautomatic rifles?",
-      "conclusion": "",
-      "decision": null,
-      "pdf": null,
-      "sources": {
-        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
-        "oyez_url": "https://www.oyez.org/cases/2026/25-238",
-        "oyez_api_url": "https://api.oyez.org/cases/2026/25-238",
-        "justia_url": null,
-        "courtlistener_url": null
-      },
-      "summary_zh": null,
-      "updated_at": "2026-12-15T08:49:37Z",
-      "fingerprint": "a89a258a18b51b32"
     },
     {
       "id": "2026-25-842",
@@ -668,6 +1088,45 @@
       "fingerprint": "c7123cf95b5c23c3"
     },
     {
+      "id": "2026-25-966",
+      "term": "2026",
+      "docket_number": "25-966",
+      "additional_docket_numbers": [],
+      "name": "Department of Labor v. Sun Valley Orchards, LLC ",
+      "status": "pending",
+      "case_code": "CFX",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Civil"
+      },
+      "lower_court": "United States Court of Appeals for the Third Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-04-27",
+      "argued_date": "2026-11-10",
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether the Department of Labor can legally use its own administrative proceedings to collect money from employers who violate worker contracts or if the Constitution requires such cases to be decided by a federal court.",
+      "facts": "Sun Valley Orchards, a New Jersey farm, hires seasonal workers through the H-2A visa program. Under this program, the farm must provide certain benefits, such as safe housing and transportation, which it outlines in a “job order” that serves as a work contract. After an investigation into the 2015 growing season, the Department of Labor alleged that Sun Valley breached this contract by providing infested housing, failing to provide required kitchen access, and firing workers before their contracts ended.\n\nThe Department of Labor used its own administrative law judges to order Sun Valley to pay over $550,000 in civil penalties and back wages. Sun Valley sued the government, arguing that Article III of the Constitution requires a federal court—rather than an executive agency—to decide cases involving monetary remedies for contract violations. The farm also contended that the specific federal law governing the H-2A program, 8 U.S.C. §1188(g)(2), does not grant the Department of Labor the power to conduct these types of in-house trials for money damages.\n\nAfter a federal district court dismissed Sun Valley’s lawsuit challenging the agency’s authority, the farm appealed to the U.S. Court of Appeals for the Third Circuit. The Third Circuit reversed the lower court’s decision, holding that the Department of Labor cannot adjudicate these private contractual disputes in an internal administrative forum.",
+      "question": "May the Department of Labor legally use its own administrative proceedings to collect money from employers who violate worker contracts, or does the Constitution require such cases to be decided by a federal court?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-966",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-966",
+        "justia_url": "https://supreme.justia.com/cases/federal/us/2026/25-966/",
+        "courtlistener_url": null
+      },
+      "summary_zh": null,
+      "updated_at": "2026-12-23T09:24:20Z",
+      "fingerprint": "81e7bbff4d6edfb1"
+    },
+    {
       "id": "2026-26A560",
       "term": "2026",
       "docket_number": "26A560",
@@ -710,6 +1169,123 @@
       "fingerprint": "4fa29bf2107be719"
     },
     {
+      "id": "2026-25-159",
+      "term": "2026",
+      "docket_number": "25-159",
+      "additional_docket_numbers": [],
+      "name": "Hoffmann v. WBI Energy Transmission, Inc.",
+      "status": "pending",
+      "case_code": "CFX",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Civil"
+      },
+      "lower_court": "USCA-8",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-06-29",
+      "argued_date": "2026-11-09",
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether state law governs how much compensation landowners receive when private companies take their property under the Natural Gas Act, or whether those companies owe only the minimum amount required by the Fifth Amendment.",
+      "facts": "WBI Energy Transmission, Inc. is a private natural gas company that holds a federal certificate authorizing it to use eminent domain to build and operate a natural gas pipeline. WBI used that authority to condemn an easement across ranchland in McKenzie County, North Dakota, owned by Leonard Hoffmann, Margaret Hoffmann, Denae Hoffmann, Rocky & Jonilla Farms, LLP, and Randall Stevenson. After roughly three years of litigation over the value of the taken property, the parties settled that question but expressly reserved the issue of whether the landowners could recover their attorney’s fees and litigation costs. The landowners argued that North Dakota law governed compensation and that state law entitles condemnees to recover those costs. WBI argued that federal law controlled and capped compensation at the constitutional minimum set by the Fifth Amendment, which does not include attorney’s fees.\n\nThe district court agreed with the landowners, applied a federal choice-of-law framework, concluded that North Dakota law governed, and ordered WBI to reimburse the landowners $383,375.76 in fees and litigation expenses. WBI appealed, and the U.S. Court of Appeals for the Eighth Circuit reversed, holding that private companies exercising eminent domain power under the Natural Gas Act stand in the federal government’s shoes and owe only the constitutional minimum of just compensation under the Fifth Amendment, expressly splitting with the Third, Fifth, Sixth, and Eleventh Circuits.",
+      "question": "When a private company uses the Natural Gas Act to seize someone’s land for natural gas infrastructure, does state law determine how much compensation the landowner receives?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-159",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-159",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": null,
+      "updated_at": "2026-12-23T09:24:20Z",
+      "fingerprint": "6aade1df300e43ec"
+    },
+    {
+      "id": "2026-25-1408",
+      "term": "2026",
+      "docket_number": "25-1408",
+      "additional_docket_numbers": [],
+      "name": "Goldman Sachs Bank USA v. Brown",
+      "status": "pending",
+      "case_code": "CFX",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Civil"
+      },
+      "lower_court": "United States Court of Appeals for the Fourth Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-11-06",
+      "argued_date": null,
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether a bankruptcy court may refuse to send a debtor’s lawsuit against a creditor for illegally collecting debt during bankruptcy to arbitration, despite a valid arbitration agreement.",
+      "facts": "Goldman Sachs Bank USA issues Apple Card credit card accounts. In late 2020, Rhea Ann Brown and Gregory Kevin Maze each opened an Apple Card account and agreed to a customer agreement that required individual arbitration of any claim arising from their relationship with the bank. The parties agree that both signed this arbitration provision validly and that it covers the claims in this case.\n\nBrown filed for Chapter 13 bankruptcy in June 2023, and Maze filed for Chapter 7 bankruptcy in November 2023. Both listed their Apple Card debts. When a person files for bankruptcy, a federal law called the automatic stay generally bars creditors from trying to collect old debts. Brown and Maze alleged that Goldman Sachs deliberately kept sending them payment demands and making collection calls for several months after they filed. By the time they sued, a bankruptcy court had approved Brown’s repayment plan, which did not count on any money from a lawsuit, and Maze’s case had ended with his debts discharged and the case closed.\n\nIn March 2024, Brown and Maze filed a lawsuit against Goldman Sachs in the U.S. Bankruptcy Court for the Western District of Virginia. They sought money damages and attorney’s fees under a provision of the Bankruptcy Code that lets people recover for willful violations of the stay, and they sought to represent a class of other consumer debtors. Goldman Sachs asked the bankruptcy court to send the claims to arbitration and pause the lawsuit. The bankruptcy court denied the request, and the U.S. District Court for the Western District of Virginia affirmed. The U.S. Court of Appeals for the Fourth Circuit also affirmed in a divided decision on March 18, 2026, with one judge dissenting.",
+      "question": "Can a bankruptcy court refuse to enforce a valid arbitration agreement when a debtor sues a creditor for collecting debt in violation of the bankruptcy stay?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-1408",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-1408",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": null,
+      "updated_at": "2026-12-23T09:24:26Z",
+      "fingerprint": "51653427046f2d4e"
+    },
+    {
+      "id": "2026-25-1003",
+      "term": "2026",
+      "docket_number": "25-1003",
+      "additional_docket_numbers": [],
+      "name": "Guerrero v. Johnson",
+      "status": "pending",
+      "case_code": "CFH",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Habeas Corpus"
+      },
+      "lower_court": "United States Court of Appeals for the Fifth Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-06-15",
+      "argued_date": "2026-11-04",
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether a prisoner’s claim based on a new constitutional rule counts as “previously unavailable”—which would allow the prisoner to file a second habeas petition—when the prisoner could have raised that claim in an earlier petition even if it would not have succeeded at that time.",
+      "facts": "Dexter Johnson kidnapped, raped, and murdered Maria Aparece in June 2006, years after the Supreme Court decided Atkins v. Virginia, 536 U.S. 304 (2002), which held the Eighth Amendment prohibits executing intellectually disabled people. At trial, Johnson’s own defense expert tested his IQ between 74 and 88, concluded he showed no obvious adaptive deficits, and opined that he was not intellectually disabled. Johnson was convicted of capital murder and sentenced to death in June 2007. Johnson did not raise an Atkins claim in his initial state habeas application or his initial federal habeas petition filed in 2011. Instead, he argued that the Atkins principles should extend to the mentally ill. In May 2013, the American Psychiatric Association published the DSM-5, which substantially revised intellectual disability diagnosis by de-emphasizing IQ score cutoffs and recognizing that individuals with scores above 70 could still qualify. Johnson's federal habeas petition was denied in August 2013—just months after the DSM-5’s publication. Johnson’s counsel, aware of the DSM-5, chose not to develop an Atkins claim, citing concerns about unfavorable Texas state court standards and his strategic focus on other claims. With an execution date set for 2019, Johnson obtained new expert evaluations under the DSM-5 standards; those experts diagnosed him as intellectually disabled. Johnson then sought authorization to file a successive federal habeas petition, arguing that the DSM-5 had made his Atkins claim newly viable and therefore “previously unavailable” during his earlier habeas proceedings.\n\nAfter the U.S. Court of Appeals for the Fifth Circuit authorized the successive petition in 2019, the district court denied the State's motion to dismiss and found Johnson’s Atkins claim was previously unavailable under the Fifth Circuit’s “futility exception” from In re Cathey. The district court certified that ruling for interlocutory appeal, the Fifth Circuit accepted, and a panel affirmed in July 2025, reaffirming Cathey’s holding that a claim is not “previously available” unless it had “some possibility of merit” at the time of the earlier petition. The Fifth Circuit denied rehearing en banc by a 9-7 vote in January 2026.",
+      "question": "Does a claim rely on a “previously unavailable” new rule of constitutional law, permitting a successive habeas petition, when the prisoner could have raised a claim based on that rule in an earlier petition?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-1003",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-1003",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": null,
+      "updated_at": "2026-12-23T09:24:20Z",
+      "fingerprint": "a0ff29b47ca82d53"
+    },
+    {
       "id": "2026-25-581",
       "term": "2026",
       "docket_number": "25-581",
@@ -747,6 +1323,45 @@
       "summary_zh": null,
       "updated_at": "2026-12-15T08:49:38Z",
       "fingerprint": "7950e7d1c6d83e9f"
+    },
+    {
+      "id": "2026-25-5930",
+      "term": "2026",
+      "docket_number": "25-5930",
+      "additional_docket_numbers": [],
+      "name": "Maxwell v. Dinis",
+      "status": "pending",
+      "case_code": "CFH",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Habeas Corpus"
+      },
+      "lower_court": "United States Court of Appeals for the Fifth Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-06-01",
+      "argued_date": "2026-11-02",
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether a federal prisoner can use a habeas corpus petition to challenge the government's calculation of time credits earned under the First Step Act when seeking early transfer to a halfway house or home confinement.",
+      "facts": "William Maxwell is a federal prisoner housed at FCI Beaumont Low in Texas. In 2020, Maxwell asked prison officials to transfer him to a halfway house or home confinement, invoking several laws including the First Step Act's earned time credit provisions, which require the Bureau of Prisons (BOP) to apply credits prisoners earn through participation in rehabilitation programs toward earlier placement in prerelease custody. The BOP responded only to Maxwell's request under the separate CARES Act and denied it, ignoring his First Step Act arguments entirely. After Maxwell pushed through the BOP's administrative grievance process — a process he contends the BOP actively obstructed by losing filings, failing to respond, and submitting a false declaration claiming he never raised First Step Act claims — he filed a federal habeas corpus petition under 28 U.S.C. § 2241 seeking transfer to a halfway house or home confinement based on his earned First Step Act time credits.\n\nThe district court dismissed Maxwell's petition, ruling he had failed to exhaust his administrative remedies on his First Step Act claims. Maxwell appealed to the U.S. Court of Appeals for the Fifth Circuit, which sua sponte affirmed dismissal on a different ground — holding under its own bright-line rule that because a favorable ruling would not automatically accelerate Maxwell's release from prison, a civil rights lawsuit, not a habeas petition, was the only proper vehicle for his claims.",
+      "question": "Can a federal prisoner use a habeas corpus petition to challenge the government's calculation of First Step Act time credits in order to seek an earlier transfer to a halfway house or home confinement?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-5930",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-5930",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": null,
+      "updated_at": "2026-12-23T09:24:28Z",
+      "fingerprint": "fbdcd209f150bba5"
     },
     {
       "id": "2026-25-352",
@@ -825,45 +1440,6 @@
       "summary_zh": null,
       "updated_at": "2026-12-15T08:49:43Z",
       "fingerprint": "4671401eac100c5e"
-    },
-    {
-      "id": "2026-26-12",
-      "term": "2026",
-      "docket_number": "26-12",
-      "additional_docket_numbers": [],
-      "name": "Association for Education Fairness v. Montgomery County Board of Education",
-      "status": "pending",
-      "case_code": "CFX",
-      "case_code_labels": {
-        "jurisdiction": "Certiorari",
-        "court_type": "U.S. Court of Appeals",
-        "nature": "Civil"
-      },
-      "lower_court": "United States Court of Appeals for the Fourth Circuit",
-      "citation": "",
-      "release_number": null,
-      "author_code": null,
-      "author": null,
-      "granted_date": "2026-10-19",
-      "argued_date": null,
-      "decided_date": null,
-      "holding_summary": "",
-      "description": "A case in which the Court will decide whether parents who claim a school district designed its admissions rules to discriminate by race must show that the rules lowered the targeted group’s share of admitted students below its share of applicants.",
-      "facts": "Montgomery County Public Schools in Maryland runs four competitive magnet middle school programs, two in math, science, and technology and two in humanities, split between the northern and southern parts of the county. For years, the district admitted students based on grades, a cognitive abilities test score, and teacher recommendations. By 2013-14, Asian-American students made up nearly half of the enrollment in the four programs. In 2016, a consulting firm hired by the district reported racial and economic gaps in enrollment and acceptance rates and recommended changing the admissions criteria. During the district’s discussions, some school board members said they wanted the programs to better reflect the county’s student population.\n\nThe district then tested new admissions criteria. One change made it harder for students at high-performing elementary schools to gain admission, and another compared students’ test scores mainly to those of students at similar schools. Asian-American students’ share of invitations dropped at several programs. During the COVID-19 pandemic, the district replaced these criteria with a lottery open to students who scored in the 85th percentile or higher on a test whose percentile cutoffs also varied by school. The Association for Education Fairness, a group of county parents, sued the school board. The group alleges the district adopted these admissions changes to reduce Asian-American students’ chances of admission.\n\nThe U.S. District Court for the District of Maryland first denied the board’s request to dismiss the challenge to the earlier criteria. After the association amended its complaint to challenge the lottery, the district court dismissed the case. The U.S. Court of Appeals for the Fourth Circuit affirmed.",
-      "question": "Must parents who claim a school district designed its admissions rules to discriminate by race show that the targeted group’s share of admitted students fell below its share of applicants?",
-      "conclusion": "",
-      "decision": null,
-      "pdf": null,
-      "sources": {
-        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
-        "oyez_url": "https://www.oyez.org/cases/2026/26-12",
-        "oyez_api_url": "https://api.oyez.org/cases/2026/26-12",
-        "justia_url": null,
-        "courtlistener_url": null
-      },
-      "summary_zh": null,
-      "updated_at": "2026-12-15T08:49:42Z",
-      "fingerprint": "6a3b8a493be35427"
     },
     {
       "id": "2026-26A476",
@@ -984,6 +1560,162 @@
       "summary_zh": null,
       "updated_at": "2026-12-15T08:49:44Z",
       "fingerprint": "919a18bbd70595ef"
+    },
+    {
+      "id": "2026-25-7026",
+      "term": "2026",
+      "docket_number": "25-7026",
+      "additional_docket_numbers": [],
+      "name": "Berry v. United States",
+      "status": "pending",
+      "case_code": "CFH",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Habeas Corpus"
+      },
+      "lower_court": "United States Court of Appeals for the Eleventh Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-10-13",
+      "argued_date": null,
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether a prisoner must be granted permission to appeal a denied habeas petition when the legal issue they want to raise is settled against them by their own circuit’s precedent but has been decided in their favor by courts in other circuits.",
+      "facts": "In 2013, a federal grand jury in the Southern District of Florida charged Corey Duran Berry with attempted carjacking, completed carjacking, and related firearm offenses. He pleaded guilty to three counts and received a total sentence of 218 months in prison, including a mandatory consecutive 84 months for brandishing a firearm during a crime of violence.\n\nYears later, after the Supreme Court issued decisions that cast doubt on whether his offense could support the firearm conviction, Berry obtained authorization to file a second motion in federal district court challenging that conviction. The district court denied the motion, applying Eleventh Circuit precedent that required Berry to prove it was more likely than not that his conviction rested solely on a legal theory the Supreme Court had since struck down as unconstitutional. Courts in several other circuits apply a less demanding standard to the same type of claim. Berry then sought permission from the U.S. Court of Appeals for the Eleventh Circuit to appeal the denial, arguing that the disagreement among circuits showed his claim was genuinely open to debate. Federal law requires prisoners to obtain that permission — called a certificate of appealability — before they can appeal a denied habeas petition. The Eleventh Circuit has its own precedent holding that it will not grant such permission when a claim is barred by the circuit’s binding prior rulings, even if courts in other circuits have ruled differently on the same issue.\n\nThe district court denied Berry’s motion and declined to grant him permission to appeal, and a single judge of the Eleventh Circuit also denied permission to appeal; that court’s local rules barred Berry from seeking full-court reconsideration of that denial.",
+      "question": "When a federal appeals court’s own prior rulings foreclose a prisoner’s argument but courts in other circuits have sided with the prisoner on that same legal issue, must the appeals court grant the prisoner permission to appeal?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-7026",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-7026",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": null,
+      "updated_at": "2026-12-23T09:24:29Z",
+      "fingerprint": "88b17396c76a57c6"
+    },
+    {
+      "id": "2026-25-5343",
+      "term": "2026",
+      "docket_number": "25-5343",
+      "additional_docket_numbers": [],
+      "name": "Beaird v. United States",
+      "status": "pending",
+      "case_code": "CFY",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Criminal"
+      },
+      "lower_court": "United States Court of Appeals for the Fifth Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-04-20",
+      "argued_date": "2026-10-13",
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether Stinson v. United States still correctly states the rule for deference that courts must give the Commentary of the Federal Sentencing Guidelines.",
+      "facts": "Kendrick Jarrell Beaird pleaded guilty to possessing a firearm as a convicted felon. During sentencing, the district court applied a penalty enhancement under the Federal Sentencing Guidelines because Beaird possessed a “large capacity magazine.” While the text of the Guidelines does not define that term, the accompanying official Commentary specifies that any magazine capable of holding more than 15 rounds triggers the increased penalty.\n\nBeaird possessed a magazine that held 17 rounds. He argued that the district court erred by relying on the Commentary to define a term missing from the actual Guidelines. This challenge focuses on the level of deference courts must grant to supplemental Commentary, especially when that Commentary expands the scope of sentencing enhancements beyond the written text of the Guidelines.\n\nThe district court sentenced Beaird to 72 months in prison and three years of supervised release. The U.S. Court of Appeals for the Fifth Circuit affirmed the sentence, holding that prior circuit precedent foreclosed Beaird’s challenge to the court’s reliance on the Guidelines commentary.",
+      "question": "Does Stinson v. United States still correctly state the rule for deference that courts must give the Commentary of the Federal Sentencing Guidelines?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-5343",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-5343",
+        "justia_url": "https://supreme.justia.com/cases/federal/us/2026/25-5343/",
+        "courtlistener_url": null
+      },
+      "summary_zh": null,
+      "updated_at": "2026-12-23T09:24:27Z",
+      "fingerprint": "04c7fbaaa3c14931"
+    },
+    {
+      "id": "2026-25-1343",
+      "term": "2026",
+      "docket_number": "25-1343",
+      "additional_docket_numbers": [],
+      "name": "Blanche v. Ozurumba",
+      "status": "pending",
+      "case_code": "CFX",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Civil"
+      },
+      "lower_court": "United States Court of Appeals for the Fourth Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-10-13",
+      "argued_date": null,
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether cooking meals for the leaders of a terrorist organization constitutes material support to that organization under federal immigration law, which bars people who provide such support from receiving asylum.",
+      "facts": "Izuchukwu Ozurumba is a citizen of Nigeria who was struggling financially in 2022. An acquaintance told him about a cooking job at a rural camp but gave him no details about the employer. When Ozurumba arrived, armed guards patrolled the gates. The camp’s leaders hired him to cook three meals a day for the 15 to 17 bosses of the camp. Ozurumba testified that he could not leave because guards controlled the gates. He eventually learned that the camp belonged to a group called the Unknown Gunmen, which an immigration judge later determined was a terrorist organization. Ozurumba cooked for the camp’s leaders for approximately six months, the last three without pay, before escaping during a supervised errand to town.\n\nAfter escaping, Unknown Gunmen members called Ozurumba daily with death threats. In Lagos, four men beat him with sticks and knives and attempted to abduct him. On two other occasions, Unknown Gunmen appeared at his residence or followed him in the street. Fearing he could not survive in Nigeria, Ozurumba used money from the sale of family land to flee, first to Venezuela and then to the United States. He entered at the southern border in July 2023, surrendered to Border Patrol, and applied for asylum.\n\nAn immigration judge found Ozurumba removable and denied his applications for asylum and withholding of removal on the ground that his cooking for the camp’s leaders constituted material support to a terrorist organization. The Board of Immigration Appeals affirmed. The U.S. Court of Appeals for the Fourth Circuit granted Ozurumba’s petition for review, vacated the removal order, and remanded for further proceedings.",
+      "question": "Does cooking meals for the leaders of a terrorist organization constitute material support to that organization under federal immigration law’s bar on asylum eligibility?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-1343",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-1343",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": null,
+      "updated_at": "2026-12-23T09:24:25Z",
+      "fingerprint": "26c60711e4dd40a3"
+    },
+    {
+      "id": "2026-25-1103",
+      "term": "2026",
+      "docket_number": "25-1103",
+      "additional_docket_numbers": [],
+      "name": "U.S. DOGE Service v. United States District Court for the District of Columbia",
+      "status": "pending",
+      "case_code": "CFX",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Civil"
+      },
+      "lower_court": "United States Court of Appeals for the District of Columbia Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-10-13",
+      "argued_date": null,
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether separation-of-powers principles permit courts to order extensive discovery against a presidential advisory body within the Executive Office of the President to determine whether that body must comply with the Freedom of Information Act.",
+      "facts": "The President created the U.S. DOGE Service (USDS) by executive order on January 20, 2025, placing it within the Executive Office of the President. USDS is led by an Administrator who reports to the White House Chief of Staff, and the President’s executive orders task USDS with advising the President and consulting with federal agencies on modernizing federal technology and improving government efficiency. USDS has no authorizing statute; executive orders alone define its responsibilities. The same founding order also directed each federal agency to establish internal DOGE Teams composed of agency employees who report to their own agency leadership, not to USDS, as part of the broader government efficiency initiative.\n\nFour days after USDS was established, Citizens for Responsibility and Ethics in Washington (CREW) submitted a Freedom of Information Act (FOIA) request to USDS seeking broad categories of records, including all communications between the USDS Administrator and USDS staff and all communications with any federal agency. CREW then filed suit. The district court initially ruled that USDS was likely subject to FOIA as a covered agency, and after USDS moved for summary judgment on that threshold question, CREW sought expedited pre-judgment discovery. CREW’s requests included internal directives, detailed information about all USDS and agency DOGE team employees, records of any plans to access classified databases, and a deposition of the USDS Administrator. The district court granted most of those requests, reasoning that information about USDS’s practical influence over federal agencies was relevant to whether USDS exercised authority beyond merely advising the President.\n\nThe district court granted the discovery requests in April 2025, and the government sought emergency relief from the U.S. Court of Appeals for the District of Columbia Circuit (D.C. Circuit), which denied it; the Supreme Court then vacated that denial and remanded with instructions to narrow the discovery order in light of separation-of-powers concerns. After CREW withdrew some requests on remand, the D.C. Circuit again denied the government relief without fresh analysis of the remaining discovery.",
+      "question": "May a court order broad discovery against a presidential advisory body within the Executive Office of the President to decide whether that body is required to comply with the Freedom of Information Act?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-1103",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-1103",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": null,
+      "updated_at": "2026-12-23T09:24:21Z",
+      "fingerprint": "6840acc01863f19d"
     },
     {
       "id": "2026-25-579",
@@ -1142,43 +1874,43 @@
       "fingerprint": "b01615202b31e3b2"
     },
     {
-      "id": "2026-25-159",
+      "id": "2026-26-104",
       "term": "2026",
-      "docket_number": "25-159",
+      "docket_number": "26-104",
       "additional_docket_numbers": [],
-      "name": "Hoffmann v. WBI Energy Transmission, Inc.",
+      "name": "Rhoney v. Barbosa da Cunha",
       "status": "pending",
-      "case_code": "CFX",
+      "case_code": "CFH",
       "case_code_labels": {
         "jurisdiction": "Certiorari",
         "court_type": "U.S. Court of Appeals",
-        "nature": "Civil"
+        "nature": "Habeas Corpus"
       },
-      "lower_court": "USCA-8",
+      "lower_court": "United States Court of Appeals for the Second Circuit",
       "citation": "",
       "release_number": null,
       "author_code": null,
       "author": null,
-      "granted_date": "2026-02-23",
-      "argued_date": "2026-10-05",
+      "granted_date": "2026-10-01",
+      "argued_date": null,
       "decided_date": null,
       "holding_summary": "",
-      "description": "A case in which the Court will decide whether state law governs how much compensation landowners receive when private companies take their property under the Natural Gas Act, or whether those companies owe only the minimum amount required by the Fifth Amendment.",
-      "facts": "WBI Energy Transmission, Inc. is a private natural gas company that holds a federal certificate authorizing it to use eminent domain to build and operate a natural gas pipeline. WBI used that authority to condemn an easement across ranchland in McKenzie County, North Dakota, owned by Leonard Hoffmann, Margaret Hoffmann, Denae Hoffmann, Rocky & Jonilla Farms, LLP, and Randall Stevenson. After roughly three years of litigation over the value of the taken property, the parties settled that question but expressly reserved the issue of whether the landowners could recover their attorney’s fees and litigation costs. The landowners argued that North Dakota law governed compensation and that state law entitles condemnees to recover those costs. WBI argued that federal law controlled and capped compensation at the constitutional minimum set by the Fifth Amendment, which does not include attorney’s fees.\n\nThe district court agreed with the landowners, applied a federal choice-of-law framework, concluded that North Dakota law governed, and ordered WBI to reimburse the landowners $383,375.76 in fees and litigation expenses. WBI appealed, and the U.S. Court of Appeals for the Eighth Circuit reversed, holding that private companies exercising eminent domain power under the Natural Gas Act stand in the federal government’s shoes and owe only the constitutional minimum of just compensation under the Fifth Amendment, expressly splitting with the Third, Fifth, Sixth, and Eleventh Circuits.",
-      "question": "When a private company uses the Natural Gas Act to seize someone’s land for natural gas infrastructure, does state law determine how much compensation the landowner receives?",
+      "description": "A case in which the Court will decide whether a federal law requiring mandatory detention without a bond hearing for noncitizens who are “seeking admission” applies to people who entered the United States unlawfully years ago and have lived here ever since without ever being formally admitted.",
+      "facts": "Ricardo Aparecido Barbosa Da Cunha, a Brazilian national, entered the United States without authorization more than two decades ago and has lived here ever since, never having been formally admitted by immigration officials. Federal immigration law establishes two different frameworks for detaining noncitizens during removal proceedings. One provision, 8 U.S.C. § 1225(b)(2)(A), mandates detention without any opportunity for a bond hearing for noncitizens who are “applicants for admission” and are “seeking admission” to the United States. A separate provision, 8 U.S.C. § 1226, allows detention with an opportunity for a bond hearing for noncitizens already present in the country. A third provision, § 1225(a)(1), directs that any noncitizen present in the United States who has not been formally admitted “shall be deemed” an applicant for admission for purposes of the immigration laws.\n\nWhen immigration authorities detained Barbosa Da Cunha and began removal proceedings against him, he requested a bond hearing. An immigration judge denied that request.\n\nBarbosa Da Cunha then filed a petition for a writ of habeas corpus in the U.S. District Court for the Western District of New York, which granted the petition and ordered the government to conduct a bond hearing within ten days or release him. The U.S. Court of Appeals for the Second Circuit affirmed, and the full court denied rehearing en banc.",
+      "question": "Does the federal law requiring mandatory detention for noncitizens “seeking admission” apply to people who entered the United States illegally years ago and have remained here without formal admission?",
       "conclusion": "",
       "decision": null,
       "pdf": null,
       "sources": {
         "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
-        "oyez_url": "https://www.oyez.org/cases/2026/25-159",
-        "oyez_api_url": "https://api.oyez.org/cases/2026/25-159",
+        "oyez_url": "https://www.oyez.org/cases/2026/26-104",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/26-104",
         "justia_url": null,
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "updated_at": "2026-12-15T08:49:37Z",
-      "fingerprint": "b9db551fd8c748d5"
+      "updated_at": "2026-12-15T08:49:42Z",
+      "fingerprint": "b1f43208981dff49"
     },
     {
       "id": "2025-26A388",
@@ -5927,10 +6659,10 @@
       "conclusion": "",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us1r36d_21o3.pdf",
-        "local_path": "pdfs/opinions/2025_608us1r36d_21o3.pdf",
-        "filename": "2025_608us1r36d_21o3.pdf",
-        "size_bytes": 459370,
+        "source_url": "https://www.supremecourt.gov/opinions/25pdf/608us1r36d_febh.pdf",
+        "local_path": "pdfs/opinions/2025_608us1r36d_febh.pdf",
+        "filename": "2025_608us1r36d_febh.pdf",
+        "size_bytes": 458910,
         "downloaded": true
       },
       "sources": {
@@ -5942,8 +6674,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": null,
-      "updated_at": "2026-12-15T08:48:26Z",
-      "fingerprint": "f9e38da56a2881c2"
+      "updated_at": "2026-12-23T09:23:43Z",
+      "fingerprint": "64248911a1cebb69"
     },
     {
       "id": "2025-24-983",
@@ -6399,7 +7131,7 @@
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "oyez_checked_at": "2026-12-15T08:48:28Z",
+      "oyez_checked_at": "2026-12-23T09:23:43Z",
       "updated_at": "2026-12-15T08:48:29Z",
       "fingerprint": "90f16a6ac2360703"
     },
@@ -9085,7 +9817,7 @@
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "oyez_checked_at": "2026-12-15T08:48:42Z",
+      "oyez_checked_at": "2026-12-23T09:23:44Z",
       "updated_at": "2026-12-15T08:48:42Z",
       "fingerprint": "c424e12950ff48ca"
     },
@@ -10166,7 +10898,7 @@
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "oyez_checked_at": "2026-12-15T08:48:48Z",
+      "oyez_checked_at": "2026-12-23T09:23:45Z",
       "updated_at": "2026-12-15T08:48:48Z",
       "fingerprint": "b677b50d1b9e120f"
     },
@@ -10278,10 +11010,10 @@
       "conclusion": "",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-809_9o6b.pdf",
-        "local_path": "pdfs/opinions/2024_24-809_9o6b.pdf",
-        "filename": "2024_24-809_9o6b.pdf",
-        "size_bytes": 57626,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/606us2r67_8nka.pdf",
+        "local_path": "pdfs/opinions/2024_606us2r67_8nka.pdf",
+        "filename": "2024_606us2r67_8nka.pdf",
+        "size_bytes": 181292,
         "downloaded": true
       },
       "sources": {
@@ -10293,8 +11025,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": null,
-      "updated_at": "2026-12-06T06:49:26Z",
-      "fingerprint": "f054a9db97a5162b"
+      "updated_at": "2026-12-23T09:23:46Z",
+      "fingerprint": "55b8552ccd4bafd6"
     },
     {
       "id": "2024-24A884",
@@ -10430,10 +11162,10 @@
         "alignment_note": "BARRETT, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, ALITO, GORSUCH, and KAVANAUGH, JJ., joined. THOMAS, J., filed a concurring opinion, in which GORSUCH, J., joined. ALITO, J., filed a concurring opinion, in which THOMAS, J., joined. KAVANAUGH, J., filed a concurring opinion. SOTOMAYOR, J., filed a dissenting opinion, in which KAGAN and JACKSON, JJ., joined. JACKSON, J., filed a dissenting opinion. _________________ _________________ _________________ _________________ 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/24a884_new2_0pl1.pdf",
-        "local_path": "pdfs/opinions/2024_24a884_new2_0pl1.pdf",
-        "filename": "2024_24a884_new2_0pl1.pdf",
-        "size_bytes": 649993,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/606us2r66_j426.pdf",
+        "local_path": "pdfs/opinions/2024_606us2r66_j426.pdf",
+        "filename": "2024_606us2r66_j426.pdf",
+        "size_bytes": 651186,
         "downloaded": true
       },
       "sources": {
@@ -10445,8 +11177,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-06T06:49:26Z",
-      "updated_at": "2026-12-06T06:52:06Z",
-      "fingerprint": "e41595b65b201a05"
+      "updated_at": "2026-12-23T09:23:46Z",
+      "fingerprint": "9ca5718c3320b8ae"
     },
     {
       "id": "2024-24-354",
@@ -10577,10 +11309,10 @@
         "alignment_note": "KAGAN, J., delivered the opinion of the Court, in which ROBERTS, C. J., and SOTOMAYOR, KAVANAUGH, BARRETT, and JACKSON, JJ., joined. KAVANAUGH, J., and JACKSON, J., filed concurring opinions. GORSUCH, J., filed a dissenting opinion, in which THOMAS and ALITO, JJ., joined. _________________ _________________ 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-354_0861.pdf",
-        "local_path": "pdfs/opinions/2024_24-354_0861.pdf",
-        "filename": "2024_24-354_0861.pdf",
-        "size_bytes": 462276,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/606us2r64_8nj9.pdf",
+        "local_path": "pdfs/opinions/2024_606us2r64_8nj9.pdf",
+        "filename": "2024_606us2r64_8nj9.pdf",
+        "size_bytes": 1152421,
         "downloaded": true
       },
       "sources": {
@@ -10592,8 +11324,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-06T06:49:29Z",
-      "updated_at": "2026-12-06T06:52:07Z",
-      "fingerprint": "642fe150ed303d23"
+      "updated_at": "2026-12-23T09:23:48Z",
+      "fingerprint": "2ff9017555996481"
     },
     {
       "id": "2024-24-316",
@@ -10728,10 +11460,10 @@
         "alignment_note": "KAVANAUGH, J., delivered the opinion of the Court, in which ROBERTS, C. J., and SOTOMAYOR, KAGAN, BARRETT, and JACKSON, JJ., joined. THOMAS, J., filed a dissenting opinion, in which ALITO and GORSUCH, JJ., joined. _________________ _________________ 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-316_869d.pdf",
-        "local_path": "pdfs/opinions/2024_24-316_869d.pdf",
-        "filename": "2024_24-316_869d.pdf",
-        "size_bytes": 376688,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/606us2r65_3314.pdf",
+        "local_path": "pdfs/opinions/2024_606us2r65_3314.pdf",
+        "filename": "2024_606us2r65_3314.pdf",
+        "size_bytes": 1096679,
         "downloaded": true
       },
       "sources": {
@@ -10743,8 +11475,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-06T06:49:28Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "de9e644b651d6681"
+      "updated_at": "2026-12-23T09:23:47Z",
+      "fingerprint": "f98b4df1d83a348c"
     },
     {
       "id": "2024-24-297",
@@ -10879,10 +11611,10 @@
         "alignment_note": "ALITO, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, GORSUCH, KAVANAUGH, and BARRETT, JJ., joined. THOMAS, J., filed a concurring opinion. SOTOMAYOR, J., filed a dissenting opinion, in which KAGAN and JACKSON, JJ., joined. _________________ _________________ 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-297_4f14.pdf",
-        "local_path": "pdfs/opinions/2024_24-297_4f14.pdf",
-        "filename": "2024_24-297_4f14.pdf",
-        "size_bytes": 8667067,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/606us2r63_n648.pdf",
+        "local_path": "pdfs/opinions/2024_606us2r63_n648.pdf",
+        "filename": "2024_606us2r63_n648.pdf",
+        "size_bytes": 4771326,
         "downloaded": true
       },
       "sources": {
@@ -10894,8 +11626,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-06T06:49:32Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "18a1ac7cc41f0ae6"
+      "updated_at": "2026-12-23T09:23:48Z",
+      "fingerprint": "1ca5685563a45b3b"
     },
     {
       "id": "2024-23-1122",
@@ -11181,10 +11913,10 @@
         "alignment_note": "SOTOMAYOR, J., delivered the opinion of the Court, in which ROBERTS, C. J., and KAGAN, KAVANAUGH, and JACKSON, JJ., joined, and in which BARRETT, J., joined as to all but Part II.B.2. BARRETT, J., filed an opinion concurring in part and concurring in the judgment. THOMAS, J., filed a dissenting opinion. ALITO, J., filed a dissenting opinion, in which THOMAS and GORSUCH, JJ., joined."
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-7809_3e04.pdf",
-        "local_path": "pdfs/opinions/2024_23-7809_3e04.pdf",
-        "filename": "2024_23-7809_3e04.pdf",
-        "size_bytes": 276187,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/606us1r59_g31h.pdf",
+        "local_path": "pdfs/opinions/2024_606us1r59_g31h.pdf",
+        "filename": "2024_606us1r59_g31h.pdf",
+        "size_bytes": 941557,
         "downloaded": true
       },
       "sources": {
@@ -11196,8 +11928,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:48:51Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "0e61ee267fb70ac6"
+      "updated_at": "2026-12-23T09:23:50Z",
+      "fingerprint": "fafc37f97f98716c"
     },
     {
       "id": "2024-23-1275",
@@ -11332,10 +12064,10 @@
         "alignment_note": "GORSUCH, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, ALITO, KAVANAUGH, and BARRETT, JJ., joined. THOMAS, J., filed a concurring opinion. JACKSON, J., filed a dissenting opinion, in which SOTOMAYOR and KAGAN, JJ., joined. _________________ _________________ 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1275_e2pg.pdf",
-        "local_path": "pdfs/opinions/2024_23-1275_e2pg.pdf",
-        "filename": "2024_23-1275_e2pg.pdf",
-        "size_bytes": 361681,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/606us1r60_h3ci.pdf",
+        "local_path": "pdfs/opinions/2024_606us1r60_h3ci.pdf",
+        "filename": "2024_606us1r60_h3ci.pdf",
+        "size_bytes": 484181,
         "downloaded": true
       },
       "sources": {
@@ -11347,8 +12079,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:48:51Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "1bb8a7955106a1d5"
+      "updated_at": "2026-12-23T09:23:50Z",
+      "fingerprint": "2c213ab1e4c4042c"
     },
     {
       "id": "2024-23-1270",
@@ -11488,10 +12220,10 @@
         "alignment_note": "ALITO, J., delivered the opinion of the Court, in which ROBERTS, C. J., THOMAS, KAVANAUGH, and BARRETT, JJ., joined in full, and in which SOTOMAYOR, KAGAN, GORSUCH, and JACKSON, JJ., joined only as to Part II–B. THOMAS, J., filed a concurring opinion. SOTOMAYOR, J., filed an opinion dissenting in part, in which KAGAN and JACKSON, JJ., joined in full, and in which GORSUCH, J., joined except as to Part IV. _________________ _________________ 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1270_new_3dq3.pdf",
-        "local_path": "pdfs/opinions/2024_23-1270_new_3dq3.pdf",
-        "filename": "2024_23-1270_new_3dq3.pdf",
-        "size_bytes": 249961,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/606us1r58_5h25.pdf",
+        "local_path": "pdfs/opinions/2024_606us1r58_5h25.pdf",
+        "filename": "2024_606us1r58_5h25.pdf",
+        "size_bytes": 354424,
         "downloaded": true
       },
       "sources": {
@@ -11503,8 +12235,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:48:52Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "59ac236b8cbf4bcb"
+      "updated_at": "2026-12-23T09:23:51Z",
+      "fingerprint": "fa189116bae432fa"
     },
     {
       "id": "2024-23-1002",
@@ -11637,10 +12369,10 @@
         "alignment_note": "JACKSON, J., delivered the opinion of the Court with respect to Parts I, II, and III, in which ROBERTS, C. J., and SOTOMAYOR, KAGAN, and GORSUCH, JJ., joined, and an opinion with respect to Parts IV and V, in which SOTOMAYOR and KAGAN, JJ., joined. ALITO, J., filed a dissenting opinion, in which THOMAS, KAVANAUGH, and BARRETT, JJ., joined. 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1002_1p24.pdf",
-        "local_path": "pdfs/opinions/2024_23-1002_1p24.pdf",
-        "filename": "2024_23-1002_1p24.pdf",
-        "size_bytes": 252760,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/606us1r61_2dp3.pdf",
+        "local_path": "pdfs/opinions/2024_606us1r61_2dp3.pdf",
+        "filename": "2024_606us1r61_2dp3.pdf",
+        "size_bytes": 384904,
         "downloaded": true
       },
       "sources": {
@@ -11652,8 +12384,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:48:50Z",
-      "updated_at": "2026-12-15T08:48:50Z",
-      "fingerprint": "85bdae2d062c176c"
+      "updated_at": "2026-12-23T09:23:49Z",
+      "fingerprint": "3518682e6dc09e1c"
     },
     {
       "id": "2024-24-7",
@@ -11785,10 +12517,10 @@
         "source": "oyez"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-7_8m58.pdf",
-        "local_path": "pdfs/opinions/2024_24-7_8m58.pdf",
-        "filename": "2024_24-7_8m58.pdf",
-        "size_bytes": 244981,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/606us1r54_j4ek.pdf",
+        "local_path": "pdfs/opinions/2024_606us1r54_j4ek.pdf",
+        "filename": "2024_606us1r54_j4ek.pdf",
+        "size_bytes": 366349,
         "downloaded": true
       },
       "sources": {
@@ -11800,8 +12532,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:48:55Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "4cd8cf7ea3a3d1fd"
+      "updated_at": "2026-12-23T09:23:54Z",
+      "fingerprint": "2c13ff1e34636339"
     },
     {
       "id": "2024-24-20",
@@ -11933,10 +12665,10 @@
         "source": "oyez"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-20_f2bh.pdf",
-        "local_path": "pdfs/opinions/2024_24-20_f2bh.pdf",
-        "filename": "2024_24-20_f2bh.pdf",
-        "size_bytes": 249395,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/606us1r52_3eah.pdf",
+        "local_path": "pdfs/opinions/2024_606us1r52_3eah.pdf",
+        "filename": "2024_606us1r52_3eah.pdf",
+        "size_bytes": 394404,
         "downloaded": true
       },
       "sources": {
@@ -11948,8 +12680,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:48:56Z",
-      "updated_at": "2026-12-15T08:48:57Z",
-      "fingerprint": "cf905b28f2d0171f"
+      "updated_at": "2026-12-23T09:23:56Z",
+      "fingerprint": "406021613c6359ad"
     },
     {
       "id": "2024-23-997",
@@ -12085,10 +12817,10 @@
         "source": "oyez"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-997_6579.pdf",
-        "local_path": "pdfs/opinions/2024_23-997_6579.pdf",
-        "filename": "2024_23-997_6579.pdf",
-        "size_bytes": 294876,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/606us1r53_5i36.pdf",
+        "local_path": "pdfs/opinions/2024_606us1r53_5i36.pdf",
+        "filename": "2024_606us1r53_5i36.pdf",
+        "size_bytes": 398155,
         "downloaded": true
       },
       "sources": {
@@ -12100,8 +12832,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:48:55Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "f8500634ac1af287"
+      "updated_at": "2026-12-23T09:23:55Z",
+      "fingerprint": "27932ccb087e7139"
     },
     {
       "id": "2024-23-7483",
@@ -12233,10 +12965,10 @@
         "source": "oyez"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-7483_6k4c.pdf",
-        "local_path": "pdfs/opinions/2024_23-7483_6k4c.pdf",
-        "filename": "2024_23-7483_6k4c.pdf",
-        "size_bytes": 250731,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/606us1r56_bq7d.pdf",
+        "local_path": "pdfs/opinions/2024_606us1r56_bq7d.pdf",
+        "filename": "2024_606us1r56_bq7d.pdf",
+        "size_bytes": 920811,
         "downloaded": true
       },
       "sources": {
@@ -12248,8 +12980,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:48:54Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "ad68b4560bd46bc0"
+      "updated_at": "2026-12-23T09:23:53Z",
+      "fingerprint": "032d9f8b6ad5c426"
     },
     {
       "id": "2024-23-1226",
@@ -12383,10 +13115,10 @@
         "source": "oyez"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1226_1a72.pdf",
-        "local_path": "pdfs/opinions/2024_23-1226_1a72.pdf",
-        "filename": "2024_23-1226_1a72.pdf",
-        "size_bytes": 226462,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/606us1r55_3d9g.pdf",
+        "local_path": "pdfs/opinions/2024_606us1r55_3d9g.pdf",
+        "filename": "2024_606us1r55_3d9g.pdf",
+        "size_bytes": 333685,
         "downloaded": true
       },
       "sources": {
@@ -12398,8 +13130,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:48:54Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "4776761e684a04a6"
+      "updated_at": "2026-12-23T09:23:53Z",
+      "fingerprint": "33c49724ce51eaae"
     },
     {
       "id": "2024-23-1187",
@@ -12533,10 +13265,10 @@
         "source": "oyez"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1187_olp1.pdf",
-        "local_path": "pdfs/opinions/2024_23-1187_olp1.pdf",
-        "filename": "2024_23-1187_olp1.pdf",
-        "size_bytes": 211317,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/606us1r57_n6io.pdf",
+        "local_path": "pdfs/opinions/2024_606us1r57_n6io.pdf",
+        "filename": "2024_606us1r57_n6io.pdf",
+        "size_bytes": 890877,
         "downloaded": true
       },
       "sources": {
@@ -12548,8 +13280,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:48:53Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "ca9f52e10b867fce"
+      "updated_at": "2026-12-23T09:23:52Z",
+      "fingerprint": "8cdbe59d72251f33"
     },
     {
       "id": "2024-23-477",
@@ -12685,10 +13417,10 @@
         "alignment_note": "ROBERTS, C. J., delivered the opinion of the Court, in which THOMAS, GORSUCH, KAVANAUGH, and BARRETT, JJ., joined, and in which ALITO, J., joined as to Parts I and II–B. THOMAS, J., filed a concurring opinion. BARRETT, J., filed a concurring opinion, in which THOMAS, J., joined. ALITO, J., filed an opinion concurring in part and concurring in the judgment. SOTOMAYOR, J., filed a dissenting opinion, in which JACKSON, J., joined in full, and in which KAGAN, J., joined as to Parts I–IV. KAGAN, J., filed a dissenting opinion. _________________ _________________ 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-477_2cp3.pdf",
-        "local_path": "pdfs/opinions/2024_23-477_2cp3.pdf",
-        "filename": "2024_23-477_2cp3.pdf",
-        "size_bytes": 558300,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/605us2r48_m648.pdf",
+        "local_path": "pdfs/opinions/2024_605us2r48_m648.pdf",
+        "filename": "2024_605us2r48_m648.pdf",
+        "size_bytes": 629064,
         "downloaded": true
       },
       "sources": {
@@ -12700,8 +13432,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:49:01Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "c89f8342c3daaaa8"
+      "updated_at": "2026-12-23T09:23:58Z",
+      "fingerprint": "8ee09ae5edaebdfb"
     },
     {
       "id": "2024-23-1324",
@@ -12836,10 +13568,10 @@
         "alignment_note": "ROBERTS, C. J., delivered the opinion of the Court, in which SOTOMAYOR, KAGAN, GORSUCH, and JACKSON, JJ., joined. BARRETT, J., filed a dissenting opinion, in which THOMAS, ALITO, and KAVANAUGH, JJ., joined. _________________ _________________ 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1324_2c83.pdf",
-        "local_path": "pdfs/opinions/2024_23-1324_2c83.pdf",
-        "filename": "2024_23-1324_2c83.pdf",
-        "size_bytes": 219674,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/605us2r47_bqm2.pdf",
+        "local_path": "pdfs/opinions/2024_605us2r47_bqm2.pdf",
+        "filename": "2024_605us2r47_bqm2.pdf",
+        "size_bytes": 303657,
         "downloaded": true
       },
       "sources": {
@@ -12851,8 +13583,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:49:02Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "126115dc71ea7331"
+      "updated_at": "2026-12-23T09:24:00Z",
+      "fingerprint": "8f28b0aeeeebc54c"
     },
     {
       "id": "2024-23-1300",
@@ -12985,10 +13717,10 @@
         "alignment_note": "KAVANAUGH, J., delivered the opinion of the Court, in which ROBERTS, C. J., and SOTOMAYOR, KAGAN, BARRETT, and JACKSON, JJ., joined. GORSUCH, J., filed a dissenting opinion, in which THOMAS and ALITO, JJ., joined. _________________ _________________ 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1300_b97c.pdf",
-        "local_path": "pdfs/opinions/2024_23-1300_b97c.pdf",
-        "filename": "2024_23-1300_b97c.pdf",
-        "size_bytes": 246993,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/605us2r51_4f57.pdf",
+        "local_path": "pdfs/opinions/2024_605us2r51_4f57.pdf",
+        "filename": "2024_605us2r51_4f57.pdf",
+        "size_bytes": 366323,
         "downloaded": true
       },
       "sources": {
@@ -13000,8 +13732,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:48:57Z",
-      "updated_at": "2026-12-15T08:48:57Z",
-      "fingerprint": "cfbc2900338fe22a"
+      "updated_at": "2026-12-23T09:23:56Z",
+      "fingerprint": "7df7b5823cb1b5f6"
     },
     {
       "id": "2024-23-1229",
@@ -13136,10 +13868,10 @@
         "alignment_note": "THOMAS, J., delivered the opinion of the Court, in which ALITO, SOTOMAYOR, KAGAN, KAVANAUGH, BARRETT, and JACKSON, JJ., joined. GORSUCH, J., filed a dissenting opinion, in which ROBERTS, C. J., joined. _________________ _________________ 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1229_c0ne.pdf",
-        "local_path": "pdfs/opinions/2024_23-1229_c0ne.pdf",
-        "filename": "2024_23-1229_c0ne.pdf",
-        "size_bytes": 217879,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/605us2r50_g2hk.pdf",
+        "local_path": "pdfs/opinions/2024_605us2r50_g2hk.pdf",
+        "filename": "2024_605us2r50_g2hk.pdf",
+        "size_bytes": 323048,
         "downloaded": true
       },
       "sources": {
@@ -13151,8 +13883,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:48:58Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "31b38d5db9a25515"
+      "updated_at": "2026-12-23T09:23:57Z",
+      "fingerprint": "2befceb3499e9877"
     },
     {
       "id": "2024-23-1067",
@@ -13274,10 +14006,10 @@
         "alignment_note": "THOMAS, J., delivered the opinion of the Court, in which SOTOMAYOR, KAGAN, KAVANAUGH, BARRETT, and JACKSON, JJ., joined. GORSUCH, J., filed an opinion concurring in the judgment, in which ROBERTS, C. J., joined. ALITO, J., took no part in the consideration or decision of the case. _________________ _________________ 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1067_6j36.pdf",
-        "local_path": "pdfs/opinions/2024_23-1067_6j36.pdf",
-        "filename": "2024_23-1067_6j36.pdf",
-        "size_bytes": 133016,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/605us2r49_pok0.pdf",
+        "local_path": "pdfs/opinions/2024_605us2r49_pok0.pdf",
+        "filename": "2024_605us2r49_pok0.pdf",
+        "size_bytes": 235349,
         "downloaded": true
       },
       "sources": {
@@ -13289,8 +14021,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:48:58Z",
-      "updated_at": "2026-12-15T08:48:59Z",
-      "fingerprint": "8b02f5879d57dee0"
+      "updated_at": "2026-12-23T09:23:57Z",
+      "fingerprint": "4221ecfb477a2049"
     },
     {
       "id": "2024-24-416",
@@ -13425,10 +14157,10 @@
         "alignment_note": "BARRETT, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, ALITO, SOTOMAYOR, KAGAN, KAVANAUGH, and JACKSON, JJ., joined. GORSUCH, J., filed a dissenting opinion. _________________ _________________ 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-416_l5gm.pdf",
-        "local_path": "pdfs/opinions/2024_24-416_l5gm.pdf",
-        "filename": "2024_24-416_l5gm.pdf",
-        "size_bytes": 152559,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/605us2r45_3f14.pdf",
+        "local_path": "pdfs/opinions/2024_605us2r45_3f14.pdf",
+        "filename": "2024_605us2r45_3f14.pdf",
+        "size_bytes": 244674,
         "downloaded": true
       },
       "sources": {
@@ -13440,8 +14172,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:49:04Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "5397f63f3e753968"
+      "updated_at": "2026-12-23T09:24:01Z",
+      "fingerprint": "af9d6a43449e1351"
     },
     {
       "id": "2024-24-362",
@@ -13467,10 +14199,10 @@
       "conclusion": "The Supremacy Clause does not afford the United States a defense in a suit against it under the Federal Tort Claims Act, 28 U.S.C. § 2671 et seq., and the law enforcement proviso in §2680(h) of the FTCA overrides only the intentional-tort exception in that subsection, not the discretionary-function exception or other exceptions throughout § 2680. Justice Neil Gorsuch authored the unanimous opinion of the Court.\n\nThe proviso’s placement within subsection (h) demonstrates its limited scope. Section 2680 contains 13 discrete exceptions to the Federal Tort Claims Act's sovereign immunity waiver, each forming a separate sentence when combined with the lead-in clause. The law enforcement proviso appears within the same subsection and sentence as the intentional-tort exception, addressing the same subject matter—intentional torts—while other exceptions cover entirely different topics like lost mail, combat injuries, and quarantine impositions. The proviso’s definitional sentence expressly limits the definition of “investigative or law enforcement officer” to “this subsection,” even though the phrase “law enforcement officer” appears elsewhere in §2680. Congress’s choice to embed the proviso within subsection (h) rather than place it at the end of all exceptions confirms its application to subsection (h) alone.\n\nFurthermore, the Supremacy Clause does not afford the United States a defense in FTCA suits. The FTCA serves as the supreme federal law governing the United States’ tort liability and makes the government liable under state law on the same terms as a private individual. Because the FTCA incorporates state law as the liability standard, there is typically no conflict between federal and state law for the Supremacy Clause to resolve. While federal law may sometimes displace state law where constitutional text or federal statute supplies controlling liability rules, the Eleventh Circuit identified no such provision displacing Georgia tort law. The court’s reliance on In re Neagle was misplaced, as that 19th-century decision involved federal officer immunity from state criminal prosecution, not the federal government's liability under a statute that expressly subjects it to state tort law.\n\nJustice Sonia Sotomayor authored a concurring opinion, joined by Justice Ketanji Brown Jackson, emphasizing that the Eleventh Circuit’s test for the discretionary-function exception deviates from controlling precedent and highlighting that the exception may not shield careless conduct like that alleged in the mistaken raid at issue.",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-362_mjn0.pdf",
-        "local_path": "pdfs/opinions/2024_24-362_mjn0.pdf",
-        "filename": "2024_24-362_mjn0.pdf",
-        "size_bytes": 168988,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/605us2r44_4f57.pdf",
+        "local_path": "pdfs/opinions/2024_605us2r44_4f57.pdf",
+        "filename": "2024_605us2r44_4f57.pdf",
+        "size_bytes": 279273,
         "downloaded": true
       },
       "sources": {
@@ -13481,9 +14213,9 @@
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "oyez_checked_at": "2026-12-15T08:49:05Z",
-      "updated_at": "2026-12-15T08:49:05Z",
-      "fingerprint": "e09171cdf6ffcc97"
+      "oyez_checked_at": "2026-12-23T09:24:01Z",
+      "updated_at": "2026-12-23T09:24:02Z",
+      "fingerprint": "3247c12411b6842c"
     },
     {
       "id": "2024-24-320",
@@ -13509,10 +14241,10 @@
       "conclusion": "The statute that provides combat-related special compensation (CRSC) to disabled veterans establishes its own settlement process for claims, which supersedes the Barring Act’s default six-year statute of limitations for most claims against the federal government. Justice Clarence Thomas authored the unanimous opinion of the Court.\n\nIn the context of government claims, “settling” a claim means determining whether the claim is valid and, if so, computing the amount the claimant is owed. Congress does not need to use explicit wording such as the term “settle” to establish this authority; it is enough if, taken as a whole, the statute authorizes an agency to decide both whether a person is entitled to payment and how much payment is due. The CRSC statute gives the relevant military secretary the power to determine eligibility and the exact compensation owed based on statutory formulas. By establishing a comprehensive, self-contained scheme that charges the secretary with both validating claims and setting the payment amount, the statute creates a separate claim-settling process.\n\nBecause the CRSC statute authorizes the relevant officials to determine both entitlement and the amount of CRSC payments, the law functions as “another law” with its own settlement mechanism under the Barring Act. As a result, the default 6-year limitation period of the Barring Act does not apply to CRSC claims, regardless of whether the CRSC statute contains its own explicit time restriction. This ruling clarifies that Congress can displace default government claim procedures—including limitations periods—when it provides a comprehensive statutory process for resolving specific claims, as it did for CRSC benefits.",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-320_m648.pdf",
-        "local_path": "pdfs/opinions/2024_24-320_m648.pdf",
-        "filename": "2024_24-320_m648.pdf",
-        "size_bytes": 124944,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/605us2r42_k5fl.pdf",
+        "local_path": "pdfs/opinions/2024_605us2r42_k5fl.pdf",
+        "filename": "2024_605us2r42_k5fl.pdf",
+        "size_bytes": 227184,
         "downloaded": true
       },
       "sources": {
@@ -13523,9 +14255,9 @@
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "oyez_checked_at": "2026-12-15T08:49:06Z",
-      "updated_at": "2026-12-15T08:49:07Z",
-      "fingerprint": "077045bfc65b24e7"
+      "oyez_checked_at": "2026-12-23T09:24:03Z",
+      "updated_at": "2026-12-23T09:24:03Z",
+      "fingerprint": "f5b82ae052b86ee4"
     },
     {
       "id": "2024-24-275",
@@ -13658,10 +14390,10 @@
         "alignment_note": "SOTOMAYOR, J., delivered the opinion of the Court, in which ROBERTS, C. J., and ALITO, KAGAN, KAVANAUGH, and BARRETT, JJ., joined. JACKSON, J., filed an opinion concurring in the judgment, in which THOMAS, J., joined. GORSUCH, J., filed a dissenting opinion. _________________ _________________ 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-275_k6gc.pdf",
-        "local_path": "pdfs/opinions/2024_24-275_k6gc.pdf",
-        "filename": "2024_24-275_k6gc.pdf",
-        "size_bytes": 142624,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/605us2r43_e29g.pdf",
+        "local_path": "pdfs/opinions/2024_605us2r43_e29g.pdf",
+        "filename": "2024_605us2r43_e29g.pdf",
+        "size_bytes": 238289,
         "downloaded": true
       },
       "sources": {
@@ -13673,8 +14405,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:49:06Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "2a65eab26e645b34"
+      "updated_at": "2026-12-23T09:24:02Z",
+      "fingerprint": "a56fb0b0266476c2"
     },
     {
       "id": "2024-24-249",
@@ -13700,10 +14432,10 @@
       "conclusion": "Schoolchildren bringing claims related to their education under either Title II of the Americans with Disabilities Act or Section 504 of the Rehabilitation Act are not required to make a heightened showing of “bad faith or gross misjudgment” but instead are subject to the same standards that apply in other disability discrimination contexts. Chief Justice John Roberts authored the unanimous opinion of the Court.\n\nWhen the Individuals with Disabilities Education Act (IDEA) was amended in 1986, Congress explicitly declared that nothing in the IDEA “shall be construed to restrict or limit the rights, procedures, and remedies available under” the Americans with Disabilities Act (ADA), the Rehabilitation Act, or other federal laws protecting disabled children's rights. This provision directly repudiates judicial attempts to create special barriers for educational discrimination claims. The Eighth Circuit’s rule requiring schoolchildren to prove “bad faith or gross misjudgment”—rather than the standard deliberate indifference required in other disability contexts—artificially limits disabled students’ ability to vindicate their rights under the ADA and Rehabilitation Act. Neither statute’s text suggests that educational services claims deserve different treatment than other disability discrimination claims. Both laws use expansive language applying protections to “any person” alleging discrimination, without distinction based on the type of claim.\n\nThe heightened standard originated in 1982 when the Eighth Circuit attempted to “harmonize” the IDEA with the Rehabilitation Act, reasoning that courts should defer to educators unless they departed grossly from professional standards. This Court made a similar harmonization attempt in 1984, holding the IDEA was the exclusive remedy for educational claims, but Congress swiftly overturned that decision. The Eighth Circuit’s continued application of its heightened standard conflicts with Congress’s clear directive that the IDEA does not limit other federal antidiscrimination laws. By imposing a higher burden of proof for educational claims compared to other disability discrimination contexts, courts effectively read the IDEA as restricting the independent rights and remedies that Title II and Section 504 provide to disabled children.\n\nJustice Clarence Thomas authored a concurring opinion, joined by Justice Brett Kavanaugh, suggesting the Court should consider in a future case whether intent to discriminate must be proven for all ADA and Rehabilitation Act claims, not just educational ones.\n\nJustice Sonia Sotomayor authored a concurring opinion, joined by Justice Ketanji Brown Jackson, emphasizing that the ADA and Rehabilitation Act require no showing of improper purpose or animus because discrimination against people with disabilities often results from thoughtlessness rather than malice.",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-249_a86c.pdf",
-        "local_path": "pdfs/opinions/2024_24-249_a86c.pdf",
-        "filename": "2024_24-249_a86c.pdf",
-        "size_bytes": 189514,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/605us2r41_bp7c.pdf",
+        "local_path": "pdfs/opinions/2024_605us2r41_bp7c.pdf",
+        "filename": "2024_605us2r41_bp7c.pdf",
+        "size_bytes": 277004,
         "downloaded": true
       },
       "sources": {
@@ -13714,9 +14446,9 @@
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "oyez_checked_at": "2026-12-15T08:49:07Z",
-      "updated_at": "2026-12-15T08:49:07Z",
-      "fingerprint": "4f535ef71dae9560"
+      "oyez_checked_at": "2026-12-23T09:24:04Z",
+      "updated_at": "2026-12-23T09:24:04Z",
+      "fingerprint": "ee925983764b2004"
     },
     {
       "id": "2024-23-1345",
@@ -13742,10 +14474,10 @@
       "conclusion": "When a district court enters judgment on a first federal habeas petition, any subsequent habeas filing qualifies as a “second or successive application” subject to the strict requirements of §2244(b), regardless of whether the first petition is pending on appeal. Justice Ketanji Brown Jackson authored the unanimous opinion of the Court.\n\nThe Antiterrorism and Effective Death Penalty Act (AEDPA) establishes significant procedural barriers for second or successive habeas applications. These restrictions prohibit relitigating previously denied claims and permit new claims only when they rely on new retroactive constitutional law or present previously undiscoverable facts establishing innocence. Additionally, petitioners cannot file successive applications directly with the district court but must first obtain authorization from the court of appeals after making a prima facie showing that their petition satisfies one of §2244(b)(2)’s narrow exceptions. The phrase “second or successive application” constitutes a term of art that applies to filings seeking adjudication of federal claims on the merits, not merely to all filings made second in time.\n\nThe entry of final judgment, not the pendency of appeal, marks the dividing line between first and second or successive habeas applications. While amended petitions filed before judgment do not trigger §2244(b), and Rule 59(e) motions represent a limited continuation of the original proceeding that merges into the final judgment, new habeas filings submitted after judgment constitute second or successive applications even during appeal. This rule advances AEDPA’s purposes of conserving judicial resources, reducing piecemeal litigation, and lending finality to state court judgments. Allowing petitioners to file unlimited new applications during appellate review would encourage inefficiency and make it difficult to produce a single final judgment for appeal. Historical habeas doctrine before AEDPA provides no clear guidance, as courts inconsistently treated new filings during pending appeals.",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1345_g3bh.pdf",
-        "local_path": "pdfs/opinions/2024_23-1345_g3bh.pdf",
-        "filename": "2024_23-1345_g3bh.pdf",
-        "size_bytes": 133480,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/605us2r46_kjfm.pdf",
+        "local_path": "pdfs/opinions/2024_605us2r46_kjfm.pdf",
+        "filename": "2024_605us2r46_kjfm.pdf",
+        "size_bytes": 242824,
         "downloaded": true
       },
       "sources": {
@@ -13756,9 +14488,9 @@
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "oyez_checked_at": "2026-12-15T08:49:03Z",
-      "updated_at": "2026-12-15T08:49:04Z",
-      "fingerprint": "cae35c7f80b32355"
+      "oyez_checked_at": "2026-12-23T09:24:00Z",
+      "updated_at": "2026-12-23T09:24:00Z",
+      "fingerprint": "421629dd723c83d9"
     },
     {
       "id": "2024-24-304",
@@ -13788,10 +14520,10 @@
       "conclusion": "The writ of certiorari was dismissed as improvidently granted.",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-304_3e04.pdf",
-        "local_path": "pdfs/opinions/2024_24-304_3e04.pdf",
-        "filename": "2024_24-304_3e04.pdf",
-        "size_bytes": 78648,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r40_el8d.pdf",
+        "local_path": "pdfs/opinions/2024_605us1r40_el8d.pdf",
+        "filename": "2024_605us1r40_el8d.pdf",
+        "size_bytes": 193326,
         "downloaded": true
       },
       "sources": {
@@ -13802,9 +14534,9 @@
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "oyez_checked_at": "2026-12-15T08:49:08Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "9af6bff4d85810fd"
+      "oyez_checked_at": "2026-12-23T09:24:04Z",
+      "updated_at": "2026-12-23T09:24:04Z",
+      "fingerprint": "5dedf5804e322c80"
     },
     {
       "id": "2024-24-154",
@@ -13830,10 +14562,10 @@
       "conclusion": "A state law that exempts nonprofit organizations from unemployment taxes for being “operated primarily for religious purposes” may not condition that exemption on particular theological practices such as proselytizing or serving only fellow believers. Justice Sonia Sotomayor authored the opinion for the unanimous Court.\n\nThe First Amendment prohibits government favoritism or discrimination between religions, particularly when based on theological differences. Wisconsin’s interpretation of the exemption statute at issue favored religious groups that proselytize or limit services to members of their own faith and penalized groups that do not adopt these religious practices. This amounted to an unconstitutional denominational preference because it relied on inherently religious criteria. The Court rejected the State’s argument that the exemption could be conditioned on religious motivation or on activities that “express and inculcate” doctrine, emphasizing that all such standards require impermissible theological line-drawing and thus fail strict scrutiny.\n\nThe exemption in Wisconsin law as enforced against Catholic Charities Bureau and its affiliates cannot survive strict scrutiny; it was not narrowly tailored to serve a compelling government interest. The State’s stated goals—ensuring unemployment coverage and avoiding religious entanglement—could not justify its selective exemption based on religious practice. For example, petitioners already offered equivalent unemployment benefits through their own system, and Wisconsin’s regime was both underinclusive and overinclusive: it exempted some similarly situated religious providers while denying the exemption to petitioners. The law thus failed to achieve its aims without intruding on religious neutrality.\n\nJustice Clarence Thomas authored a concurring opinion emphasizing that the organizational structure of Catholic Charities should be viewed as integrated with the Diocese for First Amendment purposes, not as separate legal corporations.\n\nJustice Ketanji Brown Jackson authored a concurring opinion focusing on how the statute should be interpreted as a matter of textual and legislative meaning, arguing that “religious purposes” refers to the religious function an organization performs, not to its motivations or doctrinal methods.",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-154new2_4gdj.pdf",
-        "local_path": "pdfs/opinions/2024_24-154new2_4gdj.pdf",
-        "filename": "2024_24-154new2_4gdj.pdf",
-        "size_bytes": 237959,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r37_d29l.pdf",
+        "local_path": "pdfs/opinions/2024_605us1r37_d29l.pdf",
+        "filename": "2024_605us1r37_d29l.pdf",
+        "size_bytes": 326055,
         "downloaded": true
       },
       "sources": {
@@ -13844,9 +14576,9 @@
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "oyez_checked_at": "2026-12-15T08:49:10Z",
-      "updated_at": "2026-12-15T08:49:10Z",
-      "fingerprint": "767aa83655ecd890"
+      "oyez_checked_at": "2026-12-23T09:24:06Z",
+      "updated_at": "2026-12-23T09:24:07Z",
+      "fingerprint": "d9b9ca9a915f4234"
     },
     {
       "id": "2024-23-1259",
@@ -13979,10 +14711,10 @@
         "alignment_note": "THOMAS, J., delivered the opinion of the Court, in which ROBERTS, C. J., and ALITO, SOTOMAYOR, KAGAN, GORSUCH, KAVANAUGH, and BARRETT, JJ., joined, and in which JACKSON, J., joined as to all but Part III. JACKSON, J., filed an opinion concurring in part and concurring in the judgment. _________________ _________________ 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1259_9p6b.pdf",
-        "local_path": "pdfs/opinions/2024_23-1259_9p6b.pdf",
-        "filename": "2024_23-1259_9p6b.pdf",
-        "size_bytes": 157299,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r35_m648.pdf",
+        "local_path": "pdfs/opinions/2024_605us1r35_m648.pdf",
+        "filename": "2024_605us1r35_m648.pdf",
+        "size_bytes": 237965,
         "downloaded": true
       },
       "sources": {
@@ -13994,8 +14726,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:49:11Z",
-      "updated_at": "2026-12-15T08:49:12Z",
-      "fingerprint": "aff88a5e389ef8a1"
+      "updated_at": "2026-12-23T09:24:08Z",
+      "fingerprint": "873bb6a0b3a19d9e"
     },
     {
       "id": "2024-23-1201",
@@ -14021,10 +14753,10 @@
       "conclusion": "Personal jurisdiction exists under the Foreign Sovereign Immunities Act (FSIA) when a statutory immunity exception applies and the foreign defendant has been properly served; the statute does not impose an additional requirement of showing \"minimum contacts\" under the Due Process Clause. Justice Samuel Alito authored the unanimous opinion of the Court.\n\nThe FSIA provides that a federal court has personal jurisdiction over a foreign state if two express conditions are met: the court has subject-matter jurisdiction through one of the FSIA’s exceptions to immunity, and the foreign sovereign has been served in accordance with the statute’s rules. These two requirements are sufficient and exhaustive: once both are satisfied, personal jurisdiction “shall exist.” The statute does not mention “minimum contacts,” a test developed in general personal jurisdiction doctrine. Reading an unwritten minimum-contacts requirement into the jurisdictional provision would contradict the statutory text and undermine the structure of the FSIA, which was designed to be a comprehensive and predictable framework for assessing when foreign sovereigns can be sued in U.S. courts.\n\nMinimum contacts are not needed apart from the contacts already built into the FSIA’s immunity exceptions themselves. Some exceptions, such as for commercial activity with effects in the United States, inherently require significant U.S.-related conduct and may by themselves satisfy due process standards. But that satisfaction arises from the statutory design, not because §1330(b) of the FSIA incorporates constitutional due process standards.",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1201_8759.pdf",
-        "local_path": "pdfs/opinions/2024_23-1201_8759.pdf",
-        "filename": "2024_23-1201_8759.pdf",
-        "size_bytes": 126199,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r36_n2im.pdf",
+        "local_path": "pdfs/opinions/2024_605us1r36_n2im.pdf",
+        "filename": "2024_605us1r36_n2im.pdf",
+        "size_bytes": 224031,
         "downloaded": true
       },
       "sources": {
@@ -14035,9 +14767,9 @@
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "oyez_checked_at": "2026-12-15T08:49:11Z",
-      "updated_at": "2026-12-15T08:49:11Z",
-      "fingerprint": "d1d338766e082ba4"
+      "oyez_checked_at": "2026-12-23T09:24:07Z",
+      "updated_at": "2026-12-23T09:24:07Z",
+      "fingerprint": "9c1a94186d38059f"
     },
     {
       "id": "2024-23-1141",
@@ -14063,10 +14795,10 @@
       "conclusion": "Because Mexico’s complaint does not plausibly allege that the defendant gun manufacturers aided and abetted gun dealers’ unlawful sales of firearms to Mexican traffickers, the Protection of Lawful Commerce in Arms Act (PLCAA), 15 U.S.C. § 7901(a)(3), bars the lawsuit. Justice Elena Kagan authored the unanimous opinion of the Court.\n\nPLCAA broadly protects gun manufacturers and sellers from lawsuits arising from crimes committed with their products. However, it allows lawsuits to proceed under the “predicate exception” if the defendant knowingly violated a relevant law and that violation caused the claimed harm. A plaintiff can invoke this exception by alleging that the manufacturer aided and abetted a violation of federal gun laws. Under federal aiding and abetting law, a defendant must have taken specific action intending to help commit the illegal act. Mere knowledge of wrongdoing is not enough—there must be intentional participation in the crime, not just passive failure to prevent it.\n\nMexico’s claims against seven U.S. gun manufacturers centered on allegations that they enabled arms trafficking to Mexican cartels through negligent sales practices, poor distribution controls, and marketing choices. But the Court held that Mexico failed to plausibly allege the kind of affirmative, intentional assistance required for aiding and abetting. The manufacturers do not directly sell to dealers, and Mexico did not name specific dealers or transactions. Instead, the allegations amounted to indifference or failure to take preventative steps, which is not aiding and abetting under the law. Accepting Mexico’s theory would undermine PLCAA’s core protection of manufacturers from liability for third-party criminal misuse.\n\nJustice Clarence Thomas wrote a concurring opinion suggesting that in future cases, courts should consider whether allegations alone are sufficient under the predicate exception or whether a prior adjudication of legal violation is required.\n\nJustice Ketanji Brown Jackson wrote a concurring opinion stating that Mexico’s failure to identify any statutory violations is fatal to its claim, and allowing such lawsuits would contradict Congress’s intent to preserve legislative—not judicial—control over gun regulation.",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1141_lkgn.pdf",
-        "local_path": "pdfs/opinions/2024_23-1141_lkgn.pdf",
-        "filename": "2024_23-1141_lkgn.pdf",
-        "size_bytes": 162069,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r38_7m4d.pdf",
+        "local_path": "pdfs/opinions/2024_605us1r38_7m4d.pdf",
+        "filename": "2024_605us1r38_7m4d.pdf",
+        "size_bytes": 256788,
         "downloaded": true
       },
       "sources": {
@@ -14077,9 +14809,9 @@
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "oyez_checked_at": "2026-12-15T08:49:09Z",
-      "updated_at": "2026-12-15T08:49:10Z",
-      "fingerprint": "8eece2ce2583d67b"
+      "oyez_checked_at": "2026-12-23T09:24:06Z",
+      "updated_at": "2026-12-23T09:24:06Z",
+      "fingerprint": "f9754fc8ab7c0a14"
     },
     {
       "id": "2024-23-1039",
@@ -14105,10 +14837,10 @@
       "conclusion": "Employers violate Title VII of the Civil Rights Act when they intentionally discriminate against any individual—regardless of that person’s membership in a majority or minority group—on the basis of protected characteristics such as race, color, religion, sex, or national origin. The statute does not impose a higher evidentiary burden on plaintiffs who belong to majority groups. Justice Ketanji Brown Jackson authored the unanimous opinion of the Court.\n\nTitle VII’s plain text prohibits discrimination against “any individual” because of a protected characteristic and does not authorize different standards for plaintiffs based on whether they are members of majority or minority groups. The Sixth Circuit’s “background circumstances” rule, which required a plaintiff who is in a majority group to show evidence that the employer is the unusual kind that discriminates against the majority, imposed an additional burden inconsistent with the statute. Title VII’s protection is focused on individuals, and nothing in its language supports a rule that applies only to majority-group plaintiffs. The Court’s prior decisions have emphasized this principle, noting that Title VII bars discriminatory preferences for any group and that minority and majority plaintiffs must be treated alike.\n\nIn addition to lacking a textual basis, the background circumstances requirement undermines the flexible evidentiary standard established in the McDonnell Douglas framework used in Title VII cases that rely on indirect evidence of discrimination. This framework was never meant to be rigid or mechanically applied. The Sixth Circuit’s approach ignored this guidance by requiring all majority-group plaintiffs to present specific types of evidence—such as statistical data or information about the decisionmaker’s identity—in order to proceed. That kind of blanket requirement contradicts the principle that factual contexts vary and that prima facie cases should be evaluated flexibly.\n\nJustice Clarence Thomas authored a concurring opinion, joined by Justice Neil Gorsuch, arguing that judge-made doctrines like the “background circumstances” rule—and even the McDonnell Douglas framework itself—lack support in Title VII’s text and need to be reconsidered in a future case.",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1039_c0n2.pdf",
-        "local_path": "pdfs/opinions/2024_23-1039_c0n2.pdf",
-        "filename": "2024_23-1039_c0n2.pdf",
-        "size_bytes": 154364,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r39_82o9.pdf",
+        "local_path": "pdfs/opinions/2024_605us1r39_82o9.pdf",
+        "filename": "2024_605us1r39_82o9.pdf",
+        "size_bytes": 261624,
         "downloaded": true
       },
       "sources": {
@@ -14119,9 +14851,9 @@
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "oyez_checked_at": "2026-12-15T08:49:08Z",
-      "updated_at": "2026-12-15T08:49:09Z",
-      "fingerprint": "e658fea28cc9eb13"
+      "oyez_checked_at": "2026-12-23T09:24:05Z",
+      "updated_at": "2026-12-23T09:24:05Z",
+      "fingerprint": "8aa9ecc517fde111"
     },
     {
       "id": "2024-23-975",
@@ -14241,10 +14973,10 @@
         "alignment_note": "KAVANAUGH, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, ALITO, and BARRETT, JJ., joined. SOTOMAYOR, J., filed an opinion concurring in the judgment, in which KAGAN and JACKSON, JJ., joined. GORSUCH, J., took no part in the consideration or decision of the case. _________________ _________________ 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-975_m648.pdf",
-        "local_path": "pdfs/opinions/2024_23-975_m648.pdf",
-        "filename": "2024_23-975_m648.pdf",
-        "size_bytes": 199452,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r34_b8cf.pdf",
+        "local_path": "pdfs/opinions/2024_605us1r34_b8cf.pdf",
+        "filename": "2024_605us1r34_b8cf.pdf",
+        "size_bytes": 303981,
         "downloaded": true
       },
       "sources": {
@@ -14256,8 +14988,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:49:12Z",
-      "updated_at": "2026-12-15T08:49:13Z",
-      "fingerprint": "9130d2305285906c"
+      "updated_at": "2026-12-23T09:24:08Z",
+      "fingerprint": "1f5a3e6c04e3fa74"
     },
     {
       "id": "2024-24-394",
@@ -14285,10 +15017,10 @@
       "conclusion": "The judgment of the Supreme Court of Oklahoma was affirmed by an equally divided Court.",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/24-394_9p6b.pdf",
-        "local_path": "pdfs/opinions/2024_24-394_9p6b.pdf",
-        "filename": "2024_24-394_9p6b.pdf",
-        "size_bytes": 40938,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r33_gnbf.pdf",
+        "local_path": "pdfs/opinions/2024_605us1r33_gnbf.pdf",
+        "filename": "2024_605us1r33_gnbf.pdf",
+        "size_bytes": 179424,
         "downloaded": true
       },
       "sources": {
@@ -14299,9 +15031,9 @@
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "oyez_checked_at": "2026-12-15T08:49:13Z",
-      "updated_at": "2026-12-15T08:49:13Z",
-      "fingerprint": "598515004557f535"
+      "oyez_checked_at": "2026-12-23T09:24:09Z",
+      "updated_at": "2026-12-23T09:24:09Z",
+      "fingerprint": "5461e4267e56a3a7"
     },
     {
       "id": "2024-23-909",
@@ -14430,10 +15162,10 @@
         "alignment_note": "BARRETT, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, ALITO, KAGAN, KAVANAUGH, and JACKSON, JJ., joined. THOMAS, J., filed a concurring opinion. GORSUCH, J., filed an opinion concurring in part and concurring in the judgment. SOTOMAYOR, J., filed an opinion concurring in the judgment. _________________ _________________ 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-909_f2q3.pdf",
-        "local_path": "pdfs/opinions/2024_23-909_f2q3.pdf",
-        "filename": "2024_23-909_f2q3.pdf",
-        "size_bytes": 303945,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r32_21o3.pdf",
+        "local_path": "pdfs/opinions/2024_605us1r32_21o3.pdf",
+        "filename": "2024_605us1r32_21o3.pdf",
+        "size_bytes": 367743,
         "downloaded": true
       },
       "sources": {
@@ -14445,8 +15177,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:49:14Z",
-      "updated_at": "2026-12-15T08:49:14Z",
-      "fingerprint": "44c1203c69da5bb3"
+      "updated_at": "2026-12-23T09:24:10Z",
+      "fingerprint": "8dcc0b96353e056a"
     },
     {
       "id": "2024-24A1007",
@@ -14472,10 +15204,10 @@
       "conclusion": "",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/24a1007_g2bh.pdf",
-        "local_path": "pdfs/opinions/2024_24a1007_g2bh.pdf",
-        "filename": "2024_24a1007_g2bh.pdf",
-        "size_bytes": 151003,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r31_3146.pdf",
+        "local_path": "pdfs/opinions/2024_605us1r31_3146.pdf",
+        "filename": "2024_605us1r31_3146.pdf",
+        "size_bytes": 250552,
         "downloaded": true
       },
       "sources": {
@@ -14487,8 +15219,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": null,
-      "updated_at": "2026-12-15T08:49:15Z",
-      "fingerprint": "635514a6c63c2070"
+      "updated_at": "2026-12-23T09:24:11Z",
+      "fingerprint": "14b350c688efd920"
     },
     {
       "id": "2024-23-1239",
@@ -14514,10 +15246,10 @@
       "conclusion": "An excessive force claim under the Fourth Amendment must be evaluated based on the totality of the circumstances, not solely the moment an officer perceives a threat. Justice Elena Kagan authored the unanimous opinion of the Court, which vacated and remanded the Fifth Circuit’s ruling that had applied a narrower “moment-of-threat” analysis.\n\nThe Fourth Amendment’s objective reasonableness standard requires a fact-specific, contextual examination of all relevant circumstances leading up to a law enforcement officer’s use of force. While the moment the officer fires a weapon may often carry significant weight, events occurring before that instant, such as the initiation of a stop or earlier conduct by the parties, may affect how a reasonable officer would have perceived the situation. Prior actions by either the officer or suspect may clarify ambiguous behaviors or shift how threatening a situation reasonably appeared, making a strict focus on only the climactic moment inconsistent with established Fourth Amendment jurisprudence.\n\nThe Fifth Circuit’s “moment-of-threat” rule improperly limited the inquiry to a narrow timeframe—here, the two seconds when the officer was on the vehicle’s doorsill—and excluded consideration of preceding facts. That limitation prevents courts from viewing the officer’s conduct in full context, which the Fourth Amendment demands. No time-based rule can lawfully override the “totality of the circumstances” approach; other questions, such as whether an officer’s own conduct created the danger that led to the shooting, are questions for the lower courts to address on remand.",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1239_onjq.pdf",
-        "local_path": "pdfs/opinions/2024_23-1239_onjq.pdf",
-        "filename": "2024_23-1239_onjq.pdf",
-        "size_bytes": 130073,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r30_09m1.pdf",
+        "local_path": "pdfs/opinions/2024_605us1r30_09m1.pdf",
+        "filename": "2024_605us1r30_09m1.pdf",
+        "size_bytes": 234100,
         "downloaded": true
       },
       "sources": {
@@ -14528,9 +15260,9 @@
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "oyez_checked_at": "2026-12-15T08:49:15Z",
-      "updated_at": "2026-12-15T08:49:15Z",
-      "fingerprint": "97aa9930223a2f21"
+      "oyez_checked_at": "2026-12-23T09:24:11Z",
+      "updated_at": "2026-12-23T09:24:11Z",
+      "fingerprint": "0380d5dfb2790bcd"
     },
     {
       "id": "2024-23-861",
@@ -14665,10 +15397,10 @@
         "alignment_note": "GORSUCH, J., delivered the opinion of the Court, in which ROBERTS, C. J., and SOTOMAYOR, KAVANAUGH, and BARRETT, JJ., joined. THOMAS, J., filed a dissenting opinion, in which ALITO, KAGAN, and JACKSON, JJ., joined. _________________ _________________ 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-861_7lh8.pdf",
-        "local_path": "pdfs/opinions/2024_23-861_7lh8.pdf",
-        "filename": "2024_23-861_7lh8.pdf",
-        "size_bytes": 224757,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r29_1co5.pdf",
+        "local_path": "pdfs/opinions/2024_605us1r29_1co5.pdf",
+        "filename": "2024_605us1r29_1co5.pdf",
+        "size_bytes": 301671,
         "downloaded": true
       },
       "sources": {
@@ -14680,8 +15412,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:49:16Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "906a1012645f2d5a"
+      "updated_at": "2026-12-23T09:24:12Z",
+      "fingerprint": "ee2024e7284c5276"
     },
     {
       "id": "2024-23-715",
@@ -14816,10 +15548,10 @@
         "alignment_note": "BARRETT, J., delivered the opinion of the Court, in which ROBERTS, C. J., and THOMAS, ALITO, KAGAN, GORSUCH, and KAVANAUGH, JJ., joined. JACKSON, J., filed a dissenting opinion, in which SOTOMAYOR, J., joined. _________________ _________________ 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-715_5426.pdf",
-        "local_path": "pdfs/opinions/2024_23-715_5426.pdf",
-        "filename": "2024_23-715_5426.pdf",
-        "size_bytes": 213854,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r28_4256.pdf",
+        "local_path": "pdfs/opinions/2024_605us1r28_4256.pdf",
+        "filename": "2024_605us1r28_4256.pdf",
+        "size_bytes": 340791,
         "downloaded": true
       },
       "sources": {
@@ -14831,8 +15563,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:49:17Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "e230eaa136e196d2"
+      "updated_at": "2026-12-23T09:24:13Z",
+      "fingerprint": "8141178b01569b8c"
     },
     {
       "id": "2024-23-929",
@@ -14968,10 +15700,10 @@
         "alignment_note": "GORSUCH, J., delivered the opinion of the Court, in which ROBERTS, C. J., and SOTOMAYOR, KAGAN, and JACKSON, JJ., joined. THOMAS, J., filed a dissenting opinion, in which ALITO, J., joined, and in which KAVANAUGH and BARRETT, JJ., joined as to Parts I and II. ALITO, J., and BARRETT, J., filed dissenting opinions, in which KAVANAUGH, J., joined. _________________ _________________ 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-929_h3ci.pdf",
-        "local_path": "pdfs/opinions/2024_23-929_h3ci.pdf",
-        "filename": "2024_23-929_h3ci.pdf",
-        "size_bytes": 285066,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us2r27_7lho.pdf",
+        "local_path": "pdfs/opinions/2024_604us2r27_7lho.pdf",
+        "filename": "2024_604us2r27_7lho.pdf",
+        "size_bytes": 882650,
         "downloaded": true
       },
       "sources": {
@@ -14983,8 +15715,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:49:17Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "9df34886cb7479b4"
+      "updated_at": "2026-12-23T09:24:13Z",
+      "fingerprint": "11b7495f8d100876"
     },
     {
       "id": "2024-23-1007",
@@ -15010,10 +15742,10 @@
       "conclusion": "To state a claim under Section 1106(a)(1)(C) of ERISA, a plaintiff need only plausibly allege the elements listed in that provision itself: that a plan fiduciary knowingly caused the plan to engage in a transaction involving goods, services, or facilities with a party in interest. The plaintiff is not required to plead that the transaction does not qualify for an exemption under Section 1108. Justice Sonia Sotomayor authored the unanimous opinion of the Court.\n\nSection 1106(a)(1)(C) establishes a clear, categorical prohibition on certain transactions between a pension plan and a party in interest. ERISA’s structure places relevant exemptions, including those for reasonable and necessary services under Section 1108(b)(2)(A), in a separate statutory provision. Because those exemptions are laid out apart from the prohibitions and refer back to conduct already defined as unlawful, they function as affirmative defenses. As a result, plan fiduciaries who wish to invoke an exemption bear the burden of pleading and proving it. Plaintiffs, on the other hand, are not obliged to anticipate and refute every possible statutory or regulatory exemption.\n\nReading exemptions as affirmative defenses also aligns with longstanding legal principles and avoids unworkable results. Requiring plaintiffs to negate all exemptions—especially when ERISA includes 21 statutory and hundreds of regulatory exemptions—would be impractical and unfair, particularly because the relevant facts are often in the defendant’s possession. Procedural safeguards such as pleading requirements, discovery limits, and Rule 11 sanctions enable federal courts to deter and manage meritless litigation without shifting the pleading burden to plaintiffs. Consequently, only the elements in Section 1106(a)(1)(C) must be pleaded to survive a motion to dismiss.\n\nJustice Samuel Alito joined the majority opinion in full and authored a concurrence, in which Justices Clarence Thomas and Brett Kavanaugh joined.",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1007_h3ci.pdf",
-        "local_path": "pdfs/opinions/2024_23-1007_h3ci.pdf",
-        "filename": "2024_23-1007_h3ci.pdf",
-        "size_bytes": 143902,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us2r26_9p6h.pdf",
+        "local_path": "pdfs/opinions/2024_604us2r26_9p6h.pdf",
+        "filename": "2024_604us2r26_9p6h.pdf",
+        "size_bytes": 801744,
         "downloaded": true
       },
       "sources": {
@@ -15024,9 +15756,9 @@
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "oyez_checked_at": "2026-12-15T08:49:18Z",
-      "updated_at": "2026-12-15T08:49:18Z",
-      "fingerprint": "5badaec6ee70a7c3"
+      "oyez_checked_at": "2026-12-23T09:24:14Z",
+      "updated_at": "2026-12-23T09:24:14Z",
+      "fingerprint": "e5295dbc7aade491"
     },
     {
       "id": "2024-24A931",
@@ -15052,10 +15784,10 @@
       "conclusion": "",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/24a931_2c83.pdf",
-        "local_path": "pdfs/opinions/2024_24a931_2c83.pdf",
-        "filename": "2024_24a931_2c83.pdf",
-        "size_bytes": 154007,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us2r25_e29g.pdf",
+        "local_path": "pdfs/opinions/2024_604us2r25_e29g.pdf",
+        "filename": "2024_604us2r25_e29g.pdf",
+        "size_bytes": 809349,
         "downloaded": true
       },
       "sources": {
@@ -15067,8 +15799,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": null,
-      "updated_at": "2026-12-15T08:49:19Z",
-      "fingerprint": "98d91cd09601312e"
+      "updated_at": "2026-12-23T09:24:15Z",
+      "fingerprint": "2ada25f4c681b91f"
     },
     {
       "id": "2024-24A910",
@@ -15094,10 +15826,10 @@
       "conclusion": "",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/24a910_f2bh.pdf",
-        "local_path": "pdfs/opinions/2024_24a910_f2bh.pdf",
-        "filename": "2024_24a910_f2bh.pdf",
-        "size_bytes": 175696,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us2r24_f2qg.pdf",
+        "local_path": "pdfs/opinions/2024_604us2r24_f2qg.pdf",
+        "filename": "2024_604us2r24_f2qg.pdf",
+        "size_bytes": 802139,
         "downloaded": true
       },
       "sources": {
@@ -15109,8 +15841,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": null,
-      "updated_at": "2026-12-15T08:49:19Z",
-      "fingerprint": "33eb306a49aaf9f4"
+      "updated_at": "2026-12-23T09:24:16Z",
+      "fingerprint": "d8a3a5fc6b347f94"
     },
     {
       "id": "2024-23-365",
@@ -15299,7 +16031,7 @@
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "oyez_checked_at": "2026-12-15T08:49:20Z",
+      "oyez_checked_at": "2026-12-23T09:24:16Z",
       "updated_at": "2026-12-15T08:49:21Z",
       "fingerprint": "20208412fdacb405"
     },
@@ -15778,10 +16510,10 @@
       "conclusion": "Title 18 U.S.C. § 1014, which prohibits “knowingly mak[ing] any false statement,” does not criminalize statements that are misleading but not false. Chief Justice John Roberts authored the unanimous opinion of the Court.\n\nThe term “false” in § 1014 means “not true,” excluding statements that are misleading but factually accurate. The statute does not use the word “misleading,” even though Congress has included that term in other statutes when intending to criminalize deceptive but true statements. Because misleading statements are sometimes true, they do not fit within § 1014’s prohibition on “false statements.” The statutory context confirms this interpretation, as a broad reading that includes misleading statements would render other statutes’ use of both “false” and “misleading” redundant.\n\nPrecedent further supports this distinction. The Court in United States v. Wells concluded that § 1014 does not have an unwritten materiality requirement because Congress did not include that term in the statute. Similarly, § 1014 does not encompass misleading statements simply because they might deceive. The Court rejected the government’s reliance on Kay v. United States, explaining that Kay primarily discussed false statements made with intent to mislead, not statements that were misleading but true. Because neither the district court nor the Seventh Circuit determined whether Thompson’s statements were false, the Court remanded for further proceedings on that issue.",
       "decision": null,
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1095_8mjp.pdf",
-        "local_path": "pdfs/opinions/2024_23-1095_8mjp.pdf",
-        "filename": "2024_23-1095_8mjp.pdf",
-        "size_bytes": 130093,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us2r18_4425.pdf",
+        "local_path": "pdfs/opinions/2024_604us2r18_4425.pdf",
+        "filename": "2024_604us2r18_4425.pdf",
+        "size_bytes": 787251,
         "downloaded": true
       },
       "sources": {
@@ -15792,9 +16524,9 @@
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "oyez_checked_at": "2026-12-15T08:49:24Z",
-      "updated_at": "2026-12-15T08:49:25Z",
-      "fingerprint": "5df93ca628c84148"
+      "oyez_checked_at": "2026-12-23T09:24:16Z",
+      "updated_at": "2026-12-23T09:24:17Z",
+      "fingerprint": "caec6cabd210786a"
     },
     {
       "id": "2024-23-713",
@@ -15929,10 +16661,10 @@
         "alignment_note": "THOMAS, J., delivered the opinion of the Court, in which ROBERTS, C. J., and ALITO, SOTOMAYOR, KAGAN, KAVANAUGH, and BARRETT, JJ., joined. JACKSON, J., filed a dissenting opinion, in which GORSUCH, J., joined. _________________ _________________ 1"
       },
       "pdf": {
-        "source_url": "https://www.supremecourt.gov/opinions/24pdf/23-713_jifl.pdf",
-        "local_path": "pdfs/opinions/2024_23-713_jifl.pdf",
-        "filename": "2024_23-713_jifl.pdf",
-        "size_bytes": 220669,
+        "source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r17_1co6.pdf",
+        "local_path": "pdfs/opinions/2024_604us1r17_1co6.pdf",
+        "filename": "2024_604us1r17_1co6.pdf",
+        "size_bytes": 315986,
         "downloaded": true
       },
       "sources": {
@@ -15944,8 +16676,8 @@
       },
       "summary_zh": null,
       "oyez_checked_at": "2026-12-15T08:49:25Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "fe5b802632086e36"
+      "updated_at": "2026-12-23T09:24:17Z",
+      "fingerprint": "7f763035432469dc"
     },
     {
       "id": "2024-23-753",
@@ -16141,7 +16873,7 @@
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "oyez_checked_at": "2026-12-15T08:49:28Z",
+      "oyez_checked_at": "2026-12-23T09:24:17Z",
       "updated_at": "2026-12-15T08:49:28Z",
       "fingerprint": "e569a08cd4b4797a"
     },
@@ -16183,7 +16915,7 @@
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "oyez_checked_at": "2026-12-15T08:49:27Z",
+      "oyez_checked_at": "2026-12-23T09:24:17Z",
       "updated_at": "2026-12-15T08:49:27Z",
       "fingerprint": "459f074b7e06c451"
     },
@@ -17451,7 +18183,7 @@
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "oyez_checked_at": "2026-12-15T08:49:34Z",
+      "oyez_checked_at": "2026-12-23T09:24:18Z",
       "updated_at": "2026-12-15T08:49:46Z",
       "fingerprint": "8dd2819122a4685b"
     },
@@ -17645,7 +18377,7 @@
         "courtlistener_url": null
       },
       "summary_zh": null,
-      "oyez_checked_at": "2026-12-15T08:49:36Z",
+      "oyez_checked_at": "2026-12-23T09:24:18Z",
       "updated_at": "2026-12-15T08:49:46Z",
       "fingerprint": "094addb95c9248a3"
     },
