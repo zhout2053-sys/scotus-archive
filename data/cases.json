@@ -489,6 +489,214 @@
       "issue_area": "第十四修正案 · 平等保护与公民权"
     },
     {
+      "id": "2026-25-1311",
+      "term": "2026",
+      "docket_number": "25-1311",
+      "additional_docket_numbers": [],
+      "name": "Apple Inc. v. Epic Games, Inc.",
+      "status": "pending",
+      "case_code": "CFX",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Civil"
+      },
+      "lower_court": "United States Court of Appeals for the Ninth Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-06-30",
+      "argued_date": "2027-01-11",
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether a court may hold a party in civil contempt based on a violation of an injunction’s “spirit” when the injunction does not explicitly address the conduct at issue, or whether a court must base a contempt finding on an order that clearly and unambiguously prohibits the specific conduct in question.",
+      "facts": "Apple created the iPhone, iOS, and the App Store—a two-sided marketplace connecting millions of app developers with consumers worldwide. To compensate Apple for its platform, Apple charges developers a commission of 15–30% on digital goods purchased through its In-App Purchase (IAP) system. Apple also maintained anti-steering provisions that blocked developers from directing users to cheaper purchasing options outside the App Store. Epic Games, one of the world’s largest mobile game developers and distributor of its own competing app marketplace, challenged these rules. In 2020, Epic filed suit alleging Apple's anti-steering provisions violated California’s Unfair Competition Law (UCL) by preventing consumers from learning about lower-priced alternatives. After a bench trial, the district court agreed on the UCL claim and issued a 75-word permanent injunction barring Apple from prohibiting developers from including buttons, external links, or other calls to action directing users to alternative purchasing mechanisms. The injunction said nothing about commissions.\n\nAfter the Supreme Court declined to hear Apple’s appeal in January 2024, Apple implemented what it called a compliance program. Rather than simply allowing unfettered link-outs, Apple imposed a 27% commission on all external link-out purchases—a rate Apple’s own internal analysis showed would make link-outs economically unviable for virtually every developer—and paired that commission with a set of restrictions designed to maximize user friction: invisible “plain button” styles, five rigid link templates, a full-screen “scare screen” warning users they were leaving the App Store, static URLs that required users to manually log in, and a ban on placing external links anywhere near the purchase flow. Internal documents revealed Apple deliberately modeled the precise amount of friction needed to ensure developers would abandon link-outs entirely, and that Apple chose the most anticompetitive options available at every decision point. Epic moved to enforce the injunction through a civil contempt proceeding, arguing Apple had violated the injunction's goals even though the injunction’s text never addressed commissions.\n\nAfter multi-day evidentiary hearings, the district court held Apple in civil contempt, finding Apple had violated the “spirit” of the injunction by imposing a prohibitive commission and friction-inducing restrictions. Apple appealed, and the U.S. Court of Appeals for the Ninth Circuit affirmed the contempt finding, holding under circuit precedent that “parties may be held in contempt for violating the spirit of an injunction” even where the injunction’s text does not address the conduct at issue; the Ninth Circuit denied rehearing en banc.",
+      "question": "May a court hold a party in civil contempt for violating the “spirit” of an injunction that does not explicitly address the conduct at issue, or must a contempt finding rest on an order that clearly and unambiguously prohibits the precise conduct in question?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-1311",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-1311",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": {
+        "title_zh": "苹果公司诉Epic Games公司案",
+        "facts_zh": "苹果公司对App Store应用内购买收取15%至30%佣金并禁止开发者引导用户至外部渠道。2020年Epic Games诉其违反《加州反不正当竞争法》，地区法院经审理支持该州法诉求，签发75词永久禁令禁止苹果阻挠开发者添加外部购买按钮或链接，但未提及佣金。2024年1月最高法院拒审先前上诉后，苹果推出合规方案并对外部链接交易收取27%佣金，引发民事藐视法庭争议，经第九巡回上诉法院后呈最高法院。",
+        "issue_zh": "当法院禁令并未明确规范特定行为时，法院能否以当事人违背禁令“精神”为由认定其构成民事藐视法庭，还是必须以禁令清晰、无歧义地禁止该具体行为作为前提。",
+        "majority_points_zh": [
+          "【审理看点一】最高法院将审查民事藐视法庭制裁的严格标准，明确法院在执行禁令时是否受限于裁定文本的明确字面禁令，抑或可追究违背禁令“精神”的行为。",
+          "【审理看点二】本案聚焦未涉及收费条款的75词反引导禁令，能否作为认定苹果对外部链接交易征收27%佣金构成民事藐视法庭的依据。",
+          "【审理看点三】案件目前处于待决审理阶段，裁决将在维护司法禁令权威与保障当事人对法院命令的合理预期之间划定界线。"
+        ],
+        "significance_zh": "本案不仅关涉大型数字平台生态与反引导禁令的执行尺度，更将对全美联邦法院民事禁令的起草精度与藐视法庭权的边界确立普遍性规则。",
+        "model": "Antigravity",
+        "source_status": "pending",
+        "generated_at": "2026-12-24T07:49:30Z"
+      },
+      "updated_at": "2026-12-24T07:39:39Z",
+      "fingerprint": "f1b11ea49f4ae84f"
+    },
+    {
+      "id": "2026-25-1223",
+      "term": "2026",
+      "docket_number": "25-1223",
+      "additional_docket_numbers": [],
+      "name": "Montoya Palacios v. Liggins",
+      "status": "pending",
+      "case_code": "CFH",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Habeas Corpus"
+      },
+      "lower_court": "United States Court of Appeals for the Fourth Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-06-29",
+      "argued_date": "2027-01-11",
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether the government must give a noncitizen who has been protected from removal to their home country a meaningful opportunity to raise fears of harm in a third country before deporting them there.",
+      "facts": "Kevin Isaac Montoya Palacios, a citizen of El Salvador, entered the United States in April 2016 and was placed in removal proceedings. On September 11, 2023, an immigration judge ordered him removed to El Salvador but simultaneously granted him protection barring his removal to El Salvador under the Convention Against Torture. Following that order, Montoya Palacios was released from custody and placed under government supervision, which he says he complied with for years by reporting regularly to immigration authorities.\n\nOn December 8, 2025, Montoya Palacios attended a scheduled check-in with Immigration and Customs Enforcement in Baltimore. Officers revoked his supervised release and served him with notice of their intent to remove him to Mexico rather than El Salvador. Officers conducted an informal interview that day, but Montoya Palacios declined to make a statement. He was transferred to a detention facility in Hopkinsville, Kentucky. Montoya Palacios argues that the procedures ICE followed gave him no real chance to raise fears about conditions in Mexico before the government sought to deport him there; the government argues that it provided all legally required process.\n\nMontoya Palacios filed a habeas corpus petition in the U.S. District Court for the District of Maryland. The district court dismissed his third-country removal claim without prejudice, and the U.S. Court of Appeals for the Fourth Circuit affirmed.",
+      "question": "Before removing a noncitizen to a third country, must the government give that person a chance to raise fears of persecution or harm in that country?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-1223",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-1223",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": {
+        "title_zh": "蒙托亚·帕拉西奥斯诉利金斯案",
+        "facts_zh": "萨尔瓦多公民蒙托亚·帕拉西奥斯于2016年入境美国。2023年9月移民法官判令将其遣返萨尔瓦多，但依《禁止酷刑公约》授予其免遣回该国保护并予监管释放。2025年12月8日，其赴巴尔的摩报到时被移民和海关执法局撤销释放，并获通知拟改遣墨西哥；官员仅作非正式面谈（其未陈述）后将其转押至肯塔基州。其向马里兰州联邦地区法院申请人身保护令，主张未获实质机会陈述对墨西哥的恐惧；地区法院无偏见驳回该诉求，案件经第四巡回上诉法院后呈最高法院。",
+        "issue_zh": "当非公民已获准免于遣返回原籍国时，联邦政府在将其遣返至第三国之前，是否必须赋予其实质性机会以提出在该第三国可能遭受迫害或伤害的担忧。",
+        "majority_points_zh": [
+          "【审理看点一】最高法院将审查针对已受《禁止酷刑公约》保护人员的第三国遣返程序，评估政府所采取的通知和非正式面谈方式是否满足法定程序要求。",
+          "【审理看点二】本案涉及联邦移民执行效率与人道保护义务之间的平衡，明确非公民在面临第三国遣返决定时享有哪些程序性救济权利。",
+          "【审理看点三】案件现已进入最高法院待决审理程序，并与同类第三国遣返诉讼共同构成对行政移民执法程序边界的重要检验。"
+        ],
+        "significance_zh": "本案将明确美国政府执行第三国遣返时的最低程序保障门槛，对受《禁止酷刑公约》保护的非公民权益及移民执法操作规范具有直接约束力。",
+        "model": "Antigravity",
+        "source_status": "pending",
+        "generated_at": "2026-12-24T07:49:30Z"
+      },
+      "updated_at": "2026-12-24T07:39:38Z",
+      "fingerprint": "fc2bcf0856cb9b94"
+    },
+    {
+      "id": "2026-26-452",
+      "term": "2026",
+      "docket_number": "26-452",
+      "additional_docket_numbers": [],
+      "name": "Davenport v. Association of New Jersey Rifle & Pistol Clubs, Inc.",
+      "status": "pending",
+      "case_code": "CFX",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Civil"
+      },
+      "lower_court": "United States Court of Appeals for the Third Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-12-16",
+      "argued_date": null,
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether the Constitution’s right to keep and bear arms bars New Jersey from prohibiting people from owning ammunition magazines that hold more than 10 rounds.",
+      "facts": "In 1990, after a mass shooting at a California elementary school, New Jersey passed a law that restricted certain firearms and set a maximum size for ammunition magazines. The law defined a prohibited “large capacity” magazine as one that holds more than 15 rounds. In 2018, citing a growing threat of mass shootings, New Jersey lowered the limit to 10 rounds.\n\nThe 2018 law limits the size of each magazine but does not limit how many magazines or how much ammunition a person may own. It gave owners 180 days to surrender their larger magazines, transfer them to someone legally allowed to own them, make them inoperable, or permanently modify them to hold 10 rounds or fewer. The law also exempted certain firearms bought before the change, if their magazines could not be modified to hold 10 rounds or fewer, as long as owners registered them with the state.\n\nThe Association of New Jersey Rifle and Pistol Clubs and several of its members sued New Jersey officials in federal district court the day the governor signed the 2018 law. They argued that the magazine limit violates the Second Amendment. After earlier rounds of appeals and a Supreme Court order sending the case back in light of a 2022 decision on gun rights, the district court consolidated the case with two other lawsuits challenging New Jersey’s assault firearms law and ruled on the magazine limit in July 2024. The U.S. Court of Appeals for the Third Circuit heard the appeals first before a three-judge panel and then before the full court, and it issued its decision on July 17, 2026.",
+      "question": "Does the Constitution’s right to keep and bear arms bar a state from prohibiting people from owning ammunition magazines that hold more than 10 rounds?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/26-452",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/26-452",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": {
+        "title_zh": "达文波特诉新泽西州步枪与手枪俱乐部协会案",
+        "facts_zh": "新泽西州于1990年将弹匣容量上限设为15发，2018年以防范大规模枪击为由降至10发，但不限持有弹匣或弹药总数，并给予180天处置期及部分既有枪支登记豁免。新泽西州步枪与手枪俱乐部协会及成员随即起诉，指控该法违反宪法第二修正案。历经先前上诉及最高法院依2022年持枪权判例发回重审后，地区法院将其与另两起攻击性武器诉讼合并，并于2024年7月就弹匣限令作出裁决；案件经第三巡回上诉法院后现由最高法院受理。",
+        "issue_zh": "美国宪法第二修正案所保障的公民持有与携带武器权利，是否禁止州政府以防范大规模枪击为由全面禁止民众持有容量超过10发子弹的弹匣。",
+        "majority_points_zh": [
+          "【审理看点一】最高法院将检视容量超过10发的弹匣是否属于宪法第二修正案所保护的武器及合法持枪权范围。",
+          "【审理看点二】本案将结合最高法院2022年确立的持枪权判例框架，评估新泽西州对单个弹匣容量设限但不限持有总量的立法是否合宪。",
+          "【审理看点三】本案处于待决审理状态，最高法院对10发弹匣容量禁令的定性将直接牵动全美多州类似枪支配件管制立法。"
+        ],
+        "significance_zh": "作为2022年持枪权判例后聚焦弹匣容量限制的标志性案件，本案裁决将进一步明晰宪法第二修正案在现代枪支配件管制中的适用边界。",
+        "model": "Antigravity",
+        "source_status": "pending",
+        "generated_at": "2026-12-24T07:49:30Z"
+      },
+      "updated_at": "2026-12-24T07:39:44Z",
+      "fingerprint": "2155da7900d49e51"
+    },
+    {
+      "id": "2026-26-12",
+      "term": "2026",
+      "docket_number": "26-12",
+      "additional_docket_numbers": [],
+      "name": "Association for Education Fairness v. Montgomery County Board of Education",
+      "status": "pending",
+      "case_code": "CFX",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Civil"
+      },
+      "lower_court": "United States Court of Appeals for the Fourth Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-12-16",
+      "argued_date": null,
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether parents who claim a school district designed its admissions rules to discriminate by race must show that the rules lowered the targeted group’s share of admitted students below its share of applicants.",
+      "facts": "Montgomery County Public Schools in Maryland runs four competitive magnet middle school programs, two in math, science, and technology and two in humanities, split between the northern and southern parts of the county. For years, the district admitted students based on grades, a cognitive abilities test score, and teacher recommendations. By 2013-14, Asian-American students made up nearly half of the enrollment in the four programs. In 2016, a consulting firm hired by the district reported racial and economic gaps in enrollment and acceptance rates and recommended changing the admissions criteria. During the district’s discussions, some school board members said they wanted the programs to better reflect the county’s student population.\n\nThe district then tested new admissions criteria. One change made it harder for students at high-performing elementary schools to gain admission, and another compared students’ test scores mainly to those of students at similar schools. Asian-American students’ share of invitations dropped at several programs. During the COVID-19 pandemic, the district replaced these criteria with a lottery open to students who scored in the 85th percentile or higher on a test whose percentile cutoffs also varied by school. The Association for Education Fairness, a group of county parents, sued the school board. The group alleges the district adopted these admissions changes to reduce Asian-American students’ chances of admission.\n\nThe U.S. District Court for the District of Maryland first denied the board’s request to dismiss the challenge to the earlier criteria. After the association amended its complaint to challenge the lottery, the district court dismissed the case. The U.S. Court of Appeals for the Fourth Circuit affirmed.",
+      "question": "Must parents who claim a school district designed its admissions rules to discriminate by race show that the targeted group’s share of admitted students fell below its share of applicants?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/26-12",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/26-12",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": {
+        "title_zh": "教育公平协会诉蒙哥马利县教育委员会案",
+        "facts_zh": "马里兰州蒙哥马利县公立学区设有四所竞争激烈的重点磁校中学项目，2013—2014学年亚裔学生占比近半。2016年咨询机构指出生源存在种族与经济差距后，部分教委表示希望更反映全县人口结构。学区随即调整招生标准，提高优质小学录取难度并侧重同类校内比较，导致亚裔获邀比例下降；疫情期间改为按分校百分位门槛的85%以上抽签制。家长团体教育公平协会起诉教委涉嫌种族歧视，案件经第四巡回上诉法院审理后现由最高法院受理。",
+        "issue_zh": "家长团体指控学区刻意设计表面中立的招生规则以实施种族歧视时，是否必须证明受影响群体在录取学生中的占比已低于其在申请人中的占比。",
+        "majority_points_zh": [
+          "【审理看点一】最高法院将审查原告证明招生政策存在歧视性影响时的统计基准，明确是否须以目标群体录取占比低于其申请占比作为必要前提。",
+          "【审理看点二】本案将厘清公立学区在追求生源人口结构代表性时，调整区域或校内比较招生规则受宪法反种族歧视原则制约的边界。",
+          "【审理看点三】案件目前处于待决状态，其裁决将直接影响全美各地学区对竞争性公立学校招生改革的合宪性评估。"
+        ],
+        "significance_zh": "本案延续了美国教育领域围绕表面中立政策与种族平衡目的的宪法争论，将为全美公立重点学校招生改革中的歧视举证标准确立关键判例。",
+        "model": "Antigravity",
+        "source_status": "pending",
+        "generated_at": "2026-12-24T07:49:30Z"
+      },
+      "updated_at": "2026-12-15T08:49:42Z",
+      "fingerprint": "6a3b8a493be35427"
+    },
+    {
       "id": "2026-26-348",
       "term": "2026",
       "docket_number": "26-348",
@@ -1111,6 +1319,58 @@
       "issue_area": "商事、税务、知识产权与劳工"
     },
     {
+      "id": "2026-25-1236",
+      "term": "2026",
+      "docket_number": "25-1236",
+      "additional_docket_numbers": [],
+      "name": "Abrams v. United States",
+      "status": "pending",
+      "case_code": "CFY",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Criminal"
+      },
+      "lower_court": "United States Court of Appeals for the Third Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-12-04",
+      "argued_date": null,
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether a defendant who simply asks the trial judge to acquit because the evidence was too weak gets a full appeal on that point, or must have explained each specific weakness to the judge.",
+      "facts": "James Abrams ran EthosGen, a clean energy startup. In 2017 and 2018, prosecutors say, he gave potential investors forged and altered documents that overstated the company’s finances, customers, and contracts. Investors then put about $900,000 into EthosGen, and a university-linked incubator later added another $200,000. Prosecutors say Abrams moved much of that money through accounts he controlled and used about $800,000 to buy a house in South Carolina. He later told the incubator he had met conditions for further funding when he had not.\n\nA federal grand jury in the Middle District of Pennsylvania indicted Abrams on 48 counts, including wire fraud and aggravated identity theft. At his nine-day jury trial, after the government finished presenting its evidence, Abrams’s lawyer moved for a judgment of acquittal under Federal Rule of Criminal Procedure 29, which asks the judge to end the case because the evidence cannot support a conviction. The lawyer said only: “I move for judgment of acquittal on rule 29(a). I waive argument.” The district court denied the motion, and the jury convicted Abrams on all counts.\n\nThe district court sentenced Abrams to 72 months in prison and ordered restitution. Abrams appealed and argued that the evidence did not support his fraud and identity theft convictions. The U.S. Court of Appeals for the Third Circuit applied plain-error review, a harder standard for defendants than review from scratch, because his motion at trial gave no specific reasons. It affirmed the convictions and sentence, but it vacated the portion of the restitution order that covered the investors’ attorneys’ fees.",
+      "question": "If a defendant asks the trial judge to acquit without explaining why the evidence is weak, can the defendant fully challenge the evidence on appeal?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-1236",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-1236",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": {
+        "title_zh": "艾布拉姆斯诉合众国案",
+        "facts_zh": "詹姆斯·艾布拉姆斯经营清洁能源公司EthosGen，检方指控其2017至2018年以伪造文件募集约90万美元投资及20万美元孵化器资助，挪用约80万美元购置房产并虚报拨款条件，遂在宾夕法尼亚中区以电汇欺诈、加重身份盗窃等48项罪名起诉。九天陪审团审判检方举证完毕后，辩方仅口头称“依《联邦刑事诉讼规则》第29(a)条动议无罪判决，放弃辩论”。动议被拒，陪审团裁定全罪成立，法院判囚72个月并令退赔。其上诉质疑证据不足，第三巡回上诉法院适用了更严格的“明显错误”审查，案件现呈最高法院。",
+        "issue_zh": "刑事被告人在庭审中依据《联邦刑事诉讼规则》第29条提出概括性无罪判决动议但未具体说明证据薄弱之处时，上诉阶段能否就证据充分性获得全面审查，还是仅能适用严苛的明显错误审查标准。",
+        "majority_points_zh": [
+          "【审理看点一】最高法院将厘清《联邦刑事诉讼规则》第29条项下概括性无罪动议的异议保全效力，明确辩方是否必须逐项说明证据缺陷方可保留上诉期全面审查权。",
+          "【审理看点二】本案旨在协调庭审异议具体化原则与避免刑事辩护程序形式主义陷阱之间的平衡，统一各联邦巡回区在审查标准上的分歧。",
+          "【审理看点三】案件目前处于待决审理阶段，其结果将直接关系到被告人在联邦刑事上诉中推翻证据不足定罪的实际门槛。"
+        ],
+        "significance_zh": "本案对联邦刑事辩护实务与上诉审查制度具有重要指导价值，明确规则第29条动议的异议保全标准将统一全国各联邦上诉法院在证据充分性审查上的尺度。",
+        "model": "Antigravity",
+        "source_status": "pending",
+        "generated_at": "2026-12-24T07:49:30Z"
+      },
+      "updated_at": "2026-12-24T07:39:39Z",
+      "fingerprint": "3c768632357c0e82"
+    },
+    {
       "id": "2026-25-566",
       "term": "2026",
       "docket_number": "25-566",
@@ -1566,6 +1826,58 @@
       "issue_area": "商事、税务、知识产权与劳工"
     },
     {
+      "id": "2026-25-966",
+      "term": "2026",
+      "docket_number": "25-966",
+      "additional_docket_numbers": [],
+      "name": "Department of Labor v. Sun Valley Orchards, LLC ",
+      "status": "pending",
+      "case_code": "CFX",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Civil"
+      },
+      "lower_court": "United States Court of Appeals for the Third Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-04-27",
+      "argued_date": "2026-11-10",
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether the Department of Labor can legally use its own administrative proceedings to collect money from employers who violate worker contracts or if the Constitution requires such cases to be decided by a federal court.",
+      "facts": "Sun Valley Orchards, a New Jersey farm, hires seasonal workers through the H-2A visa program. Under this program, the farm must provide certain benefits, such as safe housing and transportation, which it outlines in a “job order” that serves as a work contract. After an investigation into the 2015 growing season, the Department of Labor alleged that Sun Valley breached this contract by providing infested housing, failing to provide required kitchen access, and firing workers before their contracts ended.\n\nThe Department of Labor used its own administrative law judges to order Sun Valley to pay over $550,000 in civil penalties and back wages. Sun Valley sued the government, arguing that Article III of the Constitution requires a federal court—rather than an executive agency—to decide cases involving monetary remedies for contract violations. The farm also contended that the specific federal law governing the H-2A program, 8 U.S.C. §1188(g)(2), does not grant the Department of Labor the power to conduct these types of in-house trials for money damages.\n\nAfter a federal district court dismissed Sun Valley’s lawsuit challenging the agency’s authority, the farm appealed to the U.S. Court of Appeals for the Third Circuit. The Third Circuit reversed the lower court’s decision, holding that the Department of Labor cannot adjudicate these private contractual disputes in an internal administrative forum.",
+      "question": "May the Department of Labor legally use its own administrative proceedings to collect money from employers who violate worker contracts, or does the Constitution require such cases to be decided by a federal court?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-966",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-966",
+        "justia_url": "https://supreme.justia.com/cases/federal/us/2026/25-966/",
+        "courtlistener_url": null
+      },
+      "summary_zh": {
+        "title_zh": "美国劳工部诉太阳谷果园有限责任公司案",
+        "facts_zh": "新泽西州农场太阳谷果园通过H-2A签证项目雇佣季节性劳工，须依“工作订单”合同提供安全住房等福利。美国劳工部调查其2015年种植季后，指控该农场提供虫害滋生住房、未提供厨房并提前解雇工人，并通过内部行政法官裁令其支付逾55万美元民事罚款及欠薪。农场起诉主张此类违约金钱救济须由联邦法院裁决。联邦地区法院驳回起诉，联邦第三巡回上诉法院推翻该裁定，认定劳工部不得通过内部行政程序裁决此类私人合同争议。案件现待最高法院审理。",
+        "issue_zh": "依据美国宪法第三条及规范H-2A签证项目的联邦制定法（8 U.S.C. §1188(g)(2)），美国劳工部能否通过内部行政法官程序向违反劳工合同的雇主追缴民事罚款与欠薪，抑或此类涉及违约金钱救济的争议必须由联邦法院裁决？",
+        "majority_points_zh": [
+          "宪法第三条司法权界限：涉及雇佣合同违约与金钱赔偿的争议是否属于必须由联邦法院审理的私人权利事项，从而排除行政机关内部裁决。",
+          "制定法授权解释：8 U.S.C. §1188(g)(2)是否授予劳工部通过内部行政程序裁决欠薪与民事罚款的法定权限。",
+          "巡回上诉法院立场检验：最高法院将审查第三巡回上诉法院禁止劳工部内部裁决此类合同争议的判断是否符合宪法分权原则。"
+        ],
+        "significance_zh": "本案直指联邦行政机关内部裁决权的宪法第三条与制定法边界。裁判结果不仅决定H-2A劳工保护执法机制的走向，也将进一步重塑行政执法裁决与联邦司法权的权力配置。",
+        "model": "Antigravity",
+        "source_status": "pending",
+        "generated_at": "2026-12-24T07:49:30Z"
+      },
+      "updated_at": "2026-12-24T07:39:36Z",
+      "fingerprint": "81e7bbff4d6edfb1"
+    },
+    {
       "id": "2026-26A560",
       "term": "2026",
       "docket_number": "26A560",
@@ -1796,6 +2108,162 @@
       "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
+      "id": "2026-25-159",
+      "term": "2026",
+      "docket_number": "25-159",
+      "additional_docket_numbers": [],
+      "name": "Hoffmann v. WBI Energy Transmission, Inc.",
+      "status": "pending",
+      "case_code": "CFX",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Civil"
+      },
+      "lower_court": "USCA-8",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-06-29",
+      "argued_date": "2026-11-09",
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether state law governs how much compensation landowners receive when private companies take their property under the Natural Gas Act, or whether those companies owe only the minimum amount required by the Fifth Amendment.",
+      "facts": "WBI Energy Transmission, Inc. is a private natural gas company that holds a federal certificate authorizing it to use eminent domain to build and operate a natural gas pipeline. WBI used that authority to condemn an easement across ranchland in McKenzie County, North Dakota, owned by Leonard Hoffmann, Margaret Hoffmann, Denae Hoffmann, Rocky & Jonilla Farms, LLP, and Randall Stevenson. After roughly three years of litigation over the value of the taken property, the parties settled that question but expressly reserved the issue of whether the landowners could recover their attorney’s fees and litigation costs. The landowners argued that North Dakota law governed compensation and that state law entitles condemnees to recover those costs. WBI argued that federal law controlled and capped compensation at the constitutional minimum set by the Fifth Amendment, which does not include attorney’s fees.\n\nThe district court agreed with the landowners, applied a federal choice-of-law framework, concluded that North Dakota law governed, and ordered WBI to reimburse the landowners $383,375.76 in fees and litigation expenses. WBI appealed, and the U.S. Court of Appeals for the Eighth Circuit reversed, holding that private companies exercising eminent domain power under the Natural Gas Act stand in the federal government’s shoes and owe only the constitutional minimum of just compensation under the Fifth Amendment, expressly splitting with the Third, Fifth, Sixth, and Eleventh Circuits.",
+      "question": "When a private company uses the Natural Gas Act to seize someone’s land for natural gas infrastructure, does state law determine how much compensation the landowner receives?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-159",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-159",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": {
+        "title_zh": "霍夫曼诉WBI能源输送公司案",
+        "facts_zh": "持有联邦许可的私营天然气公司WBI依征收权征用了北达科他州麦肯齐县由霍夫曼等人持有的牧场地役权。双方历经约三年诉讼后就土地价值达成和解，但保留土地所有人能否追偿律师费与诉讼费用的争议。联邦地区法院依据联邦法律选择框架适用北达科他州法，裁令WBI支付383,375.76美元诉讼费用与律师费。联邦第八巡回上诉法院推翻该裁定，认为依《天然气法》行使征收权的私营公司代行联邦职能，仅须支付第五修正案最低限度公正补偿。案件尚待最高法院裁决。",
+        "issue_zh": "当私营公司依据联邦《天然气法》行使征收权征用私人土地建设天然气基础设施时，土地所有人的补偿范围（包括是否涵盖律师费与诉讼费）应受州法支配，还是仅受美国宪法第五修正案“公正补偿”最低标准约束？",
+        "majority_points_zh": [
+          "联邦法与州法的法律选择：私营企业行使《天然气法》授予的征收权时，是应适用联邦统一最低补偿规则，还是应吸收适用州法提供的律师费与诉讼费补偿。",
+          "私营征收人的法律地位：第八巡回上诉法院认定私营公司“站在联邦政府立场上”从而仅负宪法最低补偿义务的推理是否成立。",
+          "征收补偿公平性与统一性平衡：最高法院将审视联邦能源管网建设标准统一与尊重各州财产补偿保护之间的界限。"
+        ],
+        "significance_zh": "本案关乎《天然气法》下跨州能源设施征收案件的补偿规则。最高法院的裁决将统一联邦法院在私营公司行使联邦征收权时能否适用州法律师费补偿规定的司法分歧。",
+        "model": "Antigravity",
+        "source_status": "pending",
+        "generated_at": "2026-12-24T07:49:30Z"
+      },
+      "updated_at": "2026-12-24T07:39:36Z",
+      "fingerprint": "6aade1df300e43ec"
+    },
+    {
+      "id": "2026-25-1408",
+      "term": "2026",
+      "docket_number": "25-1408",
+      "additional_docket_numbers": [],
+      "name": "Goldman Sachs Bank USA v. Brown",
+      "status": "pending",
+      "case_code": "CFX",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Civil"
+      },
+      "lower_court": "United States Court of Appeals for the Fourth Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-11-06",
+      "argued_date": null,
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether a bankruptcy court may refuse to send a debtor’s lawsuit against a creditor for illegally collecting debt during bankruptcy to arbitration, despite a valid arbitration agreement.",
+      "facts": "Goldman Sachs Bank USA issues Apple Card credit card accounts. In late 2020, Rhea Ann Brown and Gregory Kevin Maze each opened an Apple Card account and agreed to a customer agreement that required individual arbitration of any claim arising from their relationship with the bank. The parties agree that both signed this arbitration provision validly and that it covers the claims in this case.\n\nBrown filed for Chapter 13 bankruptcy in June 2023, and Maze filed for Chapter 7 bankruptcy in November 2023. Both listed their Apple Card debts. When a person files for bankruptcy, a federal law called the automatic stay generally bars creditors from trying to collect old debts. Brown and Maze alleged that Goldman Sachs deliberately kept sending them payment demands and making collection calls for several months after they filed. By the time they sued, a bankruptcy court had approved Brown’s repayment plan, which did not count on any money from a lawsuit, and Maze’s case had ended with his debts discharged and the case closed.\n\nIn March 2024, Brown and Maze filed a lawsuit against Goldman Sachs in the U.S. Bankruptcy Court for the Western District of Virginia. They sought money damages and attorney’s fees under a provision of the Bankruptcy Code that lets people recover for willful violations of the stay, and they sought to represent a class of other consumer debtors. Goldman Sachs asked the bankruptcy court to send the claims to arbitration and pause the lawsuit. The bankruptcy court denied the request, and the U.S. District Court for the Western District of Virginia affirmed. The U.S. Court of Appeals for the Fourth Circuit also affirmed in a divided decision on March 18, 2026, with one judge dissenting.",
+      "question": "Can a bankruptcy court refuse to enforce a valid arbitration agreement when a debtor sues a creditor for collecting debt in violation of the bankruptcy stay?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-1408",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-1408",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": {
+        "title_zh": "高盛美国银行诉布朗案",
+        "facts_zh": "布朗与梅兹于2020年底开立高盛发行的Apple Card账户，均签署了涵盖本案争议的有效个人仲裁条款。两人于2023年分别依据《破产法》第13章和第7章申请破产，指称高盛在破产自动中止生效后仍持续催收数月。2024年3月两人在弗吉尼亚西区破产法院提起拟议集体诉讼索赔时，布朗的重整计划已获批（不依赖诉讼回款），梅兹的债务已获免除并结案。高盛请求强制仲裁，案件经第四巡回上诉法院审理后由最高法院调卷受理，目前尚待实体审理与裁决。",
+        "issue_zh": "当破产债务人起诉债权人故意违反《破产法》自动中止（automatic stay）规定继续催收债务并请求损害赔偿时，破产法院能否在存在有效仲裁协议的情况下拒绝强制执行仲裁？",
+        "majority_points_zh": [
+          "仲裁协议效力与《破产法》的潜在冲突：破产法院是否有权以维护破产程序为由，拒绝执行双方有效签署的强制个人仲裁协议。",
+          "破产程序阶段的关键影响：在重整计划已获批准且另一破产案已结案免责的情形下，允许仲裁是否仍会实质妨碍《破产法》核心目标的实现。",
+          "集体诉讼与个人仲裁的衔接：最高法院将检视第四巡回上诉法院在违反自动中止诉讼中处理仲裁抗辩的尺度。"
+        ],
+        "significance_zh": "本案聚焦商事仲裁强制执行力与联邦破产司法管辖权之间的张力，裁决结果将直接影响消费金融合同仲裁条款在破产自动中止侵权诉讼及集体诉讼中的可执行性。",
+        "model": "Antigravity",
+        "source_status": "pending",
+        "generated_at": "2026-12-24T07:49:30Z"
+      },
+      "updated_at": "2026-12-24T07:39:40Z",
+      "fingerprint": "51653427046f2d4e"
+    },
+    {
+      "id": "2026-25-1003",
+      "term": "2026",
+      "docket_number": "25-1003",
+      "additional_docket_numbers": [],
+      "name": "Guerrero v. Johnson",
+      "status": "pending",
+      "case_code": "CFH",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Habeas Corpus"
+      },
+      "lower_court": "United States Court of Appeals for the Fifth Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-06-15",
+      "argued_date": "2026-11-04",
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether a prisoner’s claim based on a new constitutional rule counts as “previously unavailable”—which would allow the prisoner to file a second habeas petition—when the prisoner could have raised that claim in an earlier petition even if it would not have succeeded at that time.",
+      "facts": "Dexter Johnson kidnapped, raped, and murdered Maria Aparece in June 2006, years after the Supreme Court decided Atkins v. Virginia, 536 U.S. 304 (2002), which held the Eighth Amendment prohibits executing intellectually disabled people. At trial, Johnson’s own defense expert tested his IQ between 74 and 88, concluded he showed no obvious adaptive deficits, and opined that he was not intellectually disabled. Johnson was convicted of capital murder and sentenced to death in June 2007. Johnson did not raise an Atkins claim in his initial state habeas application or his initial federal habeas petition filed in 2011. Instead, he argued that the Atkins principles should extend to the mentally ill. In May 2013, the American Psychiatric Association published the DSM-5, which substantially revised intellectual disability diagnosis by de-emphasizing IQ score cutoffs and recognizing that individuals with scores above 70 could still qualify. Johnson's federal habeas petition was denied in August 2013—just months after the DSM-5’s publication. Johnson’s counsel, aware of the DSM-5, chose not to develop an Atkins claim, citing concerns about unfavorable Texas state court standards and his strategic focus on other claims. With an execution date set for 2019, Johnson obtained new expert evaluations under the DSM-5 standards; those experts diagnosed him as intellectually disabled. Johnson then sought authorization to file a successive federal habeas petition, arguing that the DSM-5 had made his Atkins claim newly viable and therefore “previously unavailable” during his earlier habeas proceedings.\n\nAfter the U.S. Court of Appeals for the Fifth Circuit authorized the successive petition in 2019, the district court denied the State's motion to dismiss and found Johnson’s Atkins claim was previously unavailable under the Fifth Circuit’s “futility exception” from In re Cathey. The district court certified that ruling for interlocutory appeal, the Fifth Circuit accepted, and a panel affirmed in July 2025, reaffirming Cathey’s holding that a claim is not “previously available” unless it had “some possibility of merit” at the time of the earlier petition. The Fifth Circuit denied rehearing en banc by a 9-7 vote in January 2026.",
+      "question": "Does a claim rely on a “previously unavailable” new rule of constitutional law, permitting a successive habeas petition, when the prisoner could have raised a claim based on that rule in an earlier petition?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-1003",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-1003",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": {
+        "title_zh": "格雷罗诉约翰逊案",
+        "facts_zh": "约翰逊于2006年犯绑架、强奸及谋杀罪，2007年被判死刑。庭审时辩方专家测得其智商74至88且未认定智力障碍。他在首次州及2011年首次联邦人身保护令中均未提Atkins主张。2013年5月DSM-5淡化智商70分硬性界限，同年8月其首次联邦申请被驳，律师因担忧得州标准不利未主张。2019年行刑前新专家依DSM-5诊断其为智力障碍，他遂提后续申请。经第五巡回法院审理后待最高法院裁决。",
+        "issue_zh": "在联邦人身保护令法下，当囚犯本可在先前的人身保护令申请中提出某项基于新宪法规则的主张（即便当时可能难以胜诉）时，该主张是否仍构成允许提起后续人身保护令申请的“先前不可得”新宪法规则？",
+        "majority_points_zh": [
+          "“先前不可得”要件的法定含义：判断宪法主张先前是否可得，是以程序上能否提出为客观标准，还是考量当时不利州判例或医学标准导致的胜诉前景。",
+          "Atkins案死刑豁免与DSM-5更新的衔接：首次联邦人身保护令审理期间DSM-5已公布但律师出于诉讼策略未主张，是否构成程序失权。",
+          "后续人身保护令审查门槛：最高法院将审查第五巡回上诉法院的处理，以统一死刑及重刑案件后续人身保护令的准入标准。"
+        ],
+        "significance_zh": "本案涉及死刑案件后续联邦人身保护令申请的严格法定门槛，其裁决将直接影响死囚依托医学诊断标准演进或新宪法判例寻求宪法第八修正案死刑豁免的程序救济渠道。",
+        "model": "Antigravity",
+        "source_status": "pending",
+        "generated_at": "2026-12-24T07:49:30Z"
+      },
+      "updated_at": "2026-12-24T07:39:36Z",
+      "fingerprint": "a0ff29b47ca82d53"
+    },
+    {
       "id": "2026-25-581",
       "term": "2026",
       "docket_number": "25-581",
@@ -1907,6 +2375,58 @@
         "刑事程序与宪法权利 (第4/5/6/8修正案)"
       ],
       "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
+    },
+    {
+      "id": "2026-25-5930",
+      "term": "2026",
+      "docket_number": "25-5930",
+      "additional_docket_numbers": [],
+      "name": "Maxwell v. Dinis",
+      "status": "pending",
+      "case_code": "CFH",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Habeas Corpus"
+      },
+      "lower_court": "United States Court of Appeals for the Fifth Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-06-01",
+      "argued_date": "2026-11-02",
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether a federal prisoner can use a habeas corpus petition to challenge the government's calculation of time credits earned under the First Step Act when seeking early transfer to a halfway house or home confinement.",
+      "facts": "William Maxwell is a federal prisoner housed at FCI Beaumont Low in Texas. In 2020, Maxwell asked prison officials to transfer him to a halfway house or home confinement, invoking several laws including the First Step Act's earned time credit provisions, which require the Bureau of Prisons (BOP) to apply credits prisoners earn through participation in rehabilitation programs toward earlier placement in prerelease custody. The BOP responded only to Maxwell's request under the separate CARES Act and denied it, ignoring his First Step Act arguments entirely. After Maxwell pushed through the BOP's administrative grievance process — a process he contends the BOP actively obstructed by losing filings, failing to respond, and submitting a false declaration claiming he never raised First Step Act claims — he filed a federal habeas corpus petition under 28 U.S.C. § 2241 seeking transfer to a halfway house or home confinement based on his earned First Step Act time credits.\n\nThe district court dismissed Maxwell's petition, ruling he had failed to exhaust his administrative remedies on his First Step Act claims. Maxwell appealed to the U.S. Court of Appeals for the Fifth Circuit, which sua sponte affirmed dismissal on a different ground — holding under its own bright-line rule that because a favorable ruling would not automatically accelerate Maxwell's release from prison, a civil rights lawsuit, not a habeas petition, was the only proper vehicle for his claims.",
+      "question": "Can a federal prisoner use a habeas corpus petition to challenge the government's calculation of First Step Act time credits in order to seek an earlier transfer to a halfway house or home confinement?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-5930",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-5930",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": {
+        "title_zh": "麦克斯韦诉迪尼斯案",
+        "facts_zh": "得州联邦监狱服刑人员威廉·麦克斯韦于2020年援引《第一步法案》时间抵免规定申请提前转入中途之家或居家监禁。联邦监狱局仅依《关怀法案》驳回其申请而未处理其《第一步法案》主张。在经历其指控遭狱方阻挠的行政申诉后，麦克斯韦依据28 U.S.C. § 2241提起联邦人身保护令申请。地区法院以未穷尽行政救济为由驳回；第五巡回上诉法院依职权改以该院既有规则维持驳回，认定因胜诉不会自动加速出狱，不得通过人身保护令救济。案件待最高法院审理。",
+        "issue_zh": "联邦囚犯能否依据28 U.S.C. § 2241提起联邦人身保护令申请，以挑战联邦监狱局对《第一步法案》（First Step Act）所赚取时间抵免的计算，从而寻求提前转入中途之家或居家监禁？",
+        "majority_points_zh": [
+          "§ 2241人身保护令的救济范围：请求提前转入中途之家或居家监禁是否属于对刑罚执行期限与监管程度的实质挑战，从而适合以人身保护令起诉。",
+          "第五巡回区僵化规则的合法性：将人身保护令严格限定于“必然加速彻底释放”的明线规则，是否不当剥夺囚犯执行法定时间抵免的司法途径。",
+          "《第一步法案》时间抵免的可执行性：最高法院的审理将明确联邦囚犯在监狱局拒绝适用已赚取时间抵免时应采取的正确诉讼形式。"
+        ],
+        "significance_zh": "本案关乎大批联邦囚犯如何通过司法途径落实《第一步法案》规定的提前转入释放前监管权利，裁决结果将统一各巡回法院在28 U.S.C. § 2241人身保护令适用边界上的分歧。",
+        "model": "Antigravity",
+        "source_status": "pending",
+        "generated_at": "2026-12-24T07:49:30Z"
+      },
+      "updated_at": "2026-12-24T07:39:41Z",
+      "fingerprint": "fbdcd209f150bba5"
     },
     {
       "id": "2026-25-352",
@@ -2418,6 +2938,214 @@
         "权力分立与行政法"
       ],
       "issue_area": "权力分立与行政法"
+    },
+    {
+      "id": "2026-25-7026",
+      "term": "2026",
+      "docket_number": "25-7026",
+      "additional_docket_numbers": [],
+      "name": "Berry v. United States",
+      "status": "pending",
+      "case_code": "CFH",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Habeas Corpus"
+      },
+      "lower_court": "United States Court of Appeals for the Eleventh Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-10-13",
+      "argued_date": null,
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether a prisoner must be granted permission to appeal a denied habeas petition when the legal issue they want to raise is settled against them by their own circuit’s precedent but has been decided in their favor by courts in other circuits.",
+      "facts": "In 2013, a federal grand jury in the Southern District of Florida charged Corey Duran Berry with attempted carjacking, completed carjacking, and related firearm offenses. He pleaded guilty to three counts and received a total sentence of 218 months in prison, including a mandatory consecutive 84 months for brandishing a firearm during a crime of violence.\n\nYears later, after the Supreme Court issued decisions that cast doubt on whether his offense could support the firearm conviction, Berry obtained authorization to file a second motion in federal district court challenging that conviction. The district court denied the motion, applying Eleventh Circuit precedent that required Berry to prove it was more likely than not that his conviction rested solely on a legal theory the Supreme Court had since struck down as unconstitutional. Courts in several other circuits apply a less demanding standard to the same type of claim. Berry then sought permission from the U.S. Court of Appeals for the Eleventh Circuit to appeal the denial, arguing that the disagreement among circuits showed his claim was genuinely open to debate. Federal law requires prisoners to obtain that permission — called a certificate of appealability — before they can appeal a denied habeas petition. The Eleventh Circuit has its own precedent holding that it will not grant such permission when a claim is barred by the circuit’s binding prior rulings, even if courts in other circuits have ruled differently on the same issue.\n\nThe district court denied Berry’s motion and declined to grant him permission to appeal, and a single judge of the Eleventh Circuit also denied permission to appeal; that court’s local rules barred Berry from seeking full-court reconsideration of that denial.",
+      "question": "When a federal appeals court’s own prior rulings foreclose a prisoner’s argument but courts in other circuits have sided with the prisoner on that same legal issue, must the appeals court grant the prisoner permission to appeal?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-7026",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-7026",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": {
+        "title_zh": "贝里诉合众国案",
+        "facts_zh": "2013年贝里在佛罗里达南区因劫车及涉枪罪认罪，获刑218个月，含暴力犯罪亮枪的84个月强制连续刑期。数年后最高法院判例动摇其涉枪定罪基础，贝里获准提起第二次动议。地区法院依第十一巡回区先例驳回，该先例要求证明定罪“更有可能”仅基于违宪理论，而他院标准更宽松。贝里向第十一巡回法院申请上诉许可证明（COA），主张巡回区分歧显示存在争议空间，但该院先例禁止在本院先例排除主张时签发COA。案件待最高法院审理。",
+        "issue_zh": "在联邦人身保护令或定罪后救济程序中，当所属联邦上诉法院的既有先例虽已否定囚犯的法律主张、但其他联邦巡回上诉法院在同一问题上支持囚犯立场时，该上诉法院是否必须签发上诉许可证明（certificate of appealability）？",
+        "majority_points_zh": [
+          "上诉许可证明“可合理辩论”标准的界定：其他巡回上诉法院支持囚犯立场的既有分歧，是否本身即足以满足签发上诉许可证明的法定条件。",
+          "本巡回区先例的绝对阻却问题：第十一巡回上诉法院以自身先例已排除主张为由拒绝签发COA，是否不当阻断囚犯申请全院重审或最高法院复核的通道。",
+          "巡回区法律统一与上诉筛选机制的平衡：最高法院将明确巡回区分裂在COA审查中的法律分量。"
+        ],
+        "significance_zh": "本案关乎联邦囚犯在巡回法院存在法律分歧时突破本巡回区不利先例获得上诉审查的程序通道，裁决结果将统一全国各联邦上诉法院签发上诉许可证明的审查门槛。",
+        "model": "Antigravity",
+        "source_status": "pending",
+        "generated_at": "2026-12-24T07:49:30Z"
+      },
+      "updated_at": "2026-12-24T07:39:43Z",
+      "fingerprint": "88b17396c76a57c6"
+    },
+    {
+      "id": "2026-25-5343",
+      "term": "2026",
+      "docket_number": "25-5343",
+      "additional_docket_numbers": [],
+      "name": "Beaird v. United States",
+      "status": "pending",
+      "case_code": "CFY",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Criminal"
+      },
+      "lower_court": "United States Court of Appeals for the Fifth Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-04-20",
+      "argued_date": "2026-10-13",
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether Stinson v. United States still correctly states the rule for deference that courts must give the Commentary of the Federal Sentencing Guidelines.",
+      "facts": "Kendrick Jarrell Beaird pleaded guilty to possessing a firearm as a convicted felon. During sentencing, the district court applied a penalty enhancement under the Federal Sentencing Guidelines because Beaird possessed a “large capacity magazine.” While the text of the Guidelines does not define that term, the accompanying official Commentary specifies that any magazine capable of holding more than 15 rounds triggers the increased penalty.\n\nBeaird possessed a magazine that held 17 rounds. He argued that the district court erred by relying on the Commentary to define a term missing from the actual Guidelines. This challenge focuses on the level of deference courts must grant to supplemental Commentary, especially when that Commentary expands the scope of sentencing enhancements beyond the written text of the Guidelines.\n\nThe district court sentenced Beaird to 72 months in prison and three years of supervised release. The U.S. Court of Appeals for the Fifth Circuit affirmed the sentence, holding that prior circuit precedent foreclosed Beaird’s challenge to the court’s reliance on the Guidelines commentary.",
+      "question": "Does Stinson v. United States still correctly state the rule for deference that courts must give the Commentary of the Federal Sentencing Guidelines?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-5343",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-5343",
+        "justia_url": "https://supreme.justia.com/cases/federal/us/2026/25-5343/",
+        "courtlistener_url": null
+      },
+      "summary_zh": {
+        "title_zh": "贝尔德诉合众国案",
+        "facts_zh": "肯德里克·贾雷尔·贝尔德承认犯有重罪前科人员非法持枪罪。量刑时，联邦地区法院依据《联邦量刑指南》对其持有的17发弹匣适用了“大容量弹匣”加重处罚条款。《量刑指南》正文并未定义“大容量弹匣”，但官方注释规定容量超过15发子弹即触发加重刑罚。贝尔德主张地区法院不应依赖注释来定义正文缺失的术语并扩张刑罚范围。地区法院判处其72个月监禁及3年监外看管，联邦第五巡回上诉法院以既有巡回先例排除该质疑为由维持原判。案件现待最高法院审理。",
+        "issue_zh": "美国最高法院在Stinson v. United States案中所确立的规则——即法院对《联邦量刑指南》官方注释（Commentary）应给予高度司法尊让——是否仍然正确有效？",
+        "majority_points_zh": [
+          "Stinson尊让原则的存废检视：最高法院将重新评估法院是否仍须对《联邦量刑指南》随附官方注释赋予近似权威的尊让效力。",
+          "注释扩张加重刑罚的合法性：当指南正文未定义“大容量弹匣”等关键术语，而官方注释补充具体数值门槛以加重刑罚时，司法尊让的边界何在。",
+          "刑事量刑确定性与行政尊让限缩的衔接：本案源自第五巡回上诉法院，将检验当代反过度尊让法理向刑事量刑指南领域的延伸。"
+        ],
+        "significance_zh": "本案直击联邦刑事量刑体系中官方注释的法律约束力。若最高法院限缩或推翻Stinson案尊让规则，将广泛重塑全美联邦法院依据《量刑指南》注释适用量刑加重条款的司法实践。",
+        "model": "Antigravity",
+        "source_status": "pending",
+        "generated_at": "2026-12-24T07:49:30Z"
+      },
+      "updated_at": "2026-12-24T07:39:41Z",
+      "fingerprint": "04c7fbaaa3c14931"
+    },
+    {
+      "id": "2026-25-1343",
+      "term": "2026",
+      "docket_number": "25-1343",
+      "additional_docket_numbers": [],
+      "name": "Blanche v. Ozurumba",
+      "status": "pending",
+      "case_code": "CFX",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Civil"
+      },
+      "lower_court": "United States Court of Appeals for the Fourth Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-10-13",
+      "argued_date": null,
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether cooking meals for the leaders of a terrorist organization constitutes material support to that organization under federal immigration law, which bars people who provide such support from receiving asylum.",
+      "facts": "Izuchukwu Ozurumba is a citizen of Nigeria who was struggling financially in 2022. An acquaintance told him about a cooking job at a rural camp but gave him no details about the employer. When Ozurumba arrived, armed guards patrolled the gates. The camp’s leaders hired him to cook three meals a day for the 15 to 17 bosses of the camp. Ozurumba testified that he could not leave because guards controlled the gates. He eventually learned that the camp belonged to a group called the Unknown Gunmen, which an immigration judge later determined was a terrorist organization. Ozurumba cooked for the camp’s leaders for approximately six months, the last three without pay, before escaping during a supervised errand to town.\n\nAfter escaping, Unknown Gunmen members called Ozurumba daily with death threats. In Lagos, four men beat him with sticks and knives and attempted to abduct him. On two other occasions, Unknown Gunmen appeared at his residence or followed him in the street. Fearing he could not survive in Nigeria, Ozurumba used money from the sale of family land to flee, first to Venezuela and then to the United States. He entered at the southern border in July 2023, surrendered to Border Patrol, and applied for asylum.\n\nAn immigration judge found Ozurumba removable and denied his applications for asylum and withholding of removal on the ground that his cooking for the camp’s leaders constituted material support to a terrorist organization. The Board of Immigration Appeals affirmed. The U.S. Court of Appeals for the Fourth Circuit granted Ozurumba’s petition for review, vacated the removal order, and remanded for further proceedings.",
+      "question": "Does cooking meals for the leaders of a terrorist organization constitute material support to that organization under federal immigration law’s bar on asylum eligibility?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-1343",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-1343",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": {
+        "title_zh": "布兰奇诉奥祖伦巴案",
+        "facts_zh": "尼日利亚公民奥祖伦巴于2022年因经济困难赴农村营地为15至17名头目做三餐，抵后发现武装守卫把守且无法自由离开，后得知该组织为被认定恐怖组织的“无名枪手”。做饭约六个月（后三月无薪）后他借机逃脱，遭死亡威胁、殴打及未遂绑架，于2023年7月抵美申请庇护。移民法官以做饭构成向恐怖组织提供“物质支持”为由驳回庇护及暂缓遣返申请。案件经第四巡回上诉法院审理后获最高法院受理，尚待裁决。",
+        "issue_zh": "根据联邦移民法关于禁止向恐怖组织提供“物质支持（material support）”者获得庇护的规定，为恐怖组织头目烹制日常餐食是否构成对该组织的“物质支持”？",
+        "majority_points_zh": [
+          "“物质支持”法定概念的解释范围：向恐怖组织领导人提供做饭等日常后勤劳务，是否落入联邦移民法禁止庇护的“物质支持”范畴。",
+          "行为性质与具体情境的考量：在非武装日常餐饮服务及被武装看守限制行动自由、后期无偿劳作的事实背景下，如何界定法条适用边界。",
+          "巡回上诉法院标准的审查：最高法院将审视第四巡回上诉法院的裁定，明确反恐庇护排除条款的宽严尺度。"
+        ],
+        "significance_zh": "本案聚焦美国移民法中恐怖主义“物质支持”庇护禁令的文本边界，其裁决将直接决定在极端组织控制或胁迫下从事日常后勤劳务的避难申请人是否完全丧失美国庇护资格。",
+        "model": "Antigravity",
+        "source_status": "pending",
+        "generated_at": "2026-12-24T07:49:30Z"
+      },
+      "updated_at": "2026-12-24T07:39:40Z",
+      "fingerprint": "26c60711e4dd40a3"
+    },
+    {
+      "id": "2026-25-1103",
+      "term": "2026",
+      "docket_number": "25-1103",
+      "additional_docket_numbers": [],
+      "name": "U.S. DOGE Service v. United States District Court for the District of Columbia",
+      "status": "pending",
+      "case_code": "CFX",
+      "case_code_labels": {
+        "jurisdiction": "Certiorari",
+        "court_type": "U.S. Court of Appeals",
+        "nature": "Civil"
+      },
+      "lower_court": "United States Court of Appeals for the District of Columbia Circuit",
+      "citation": "",
+      "release_number": null,
+      "author_code": null,
+      "author": null,
+      "granted_date": "2026-10-13",
+      "argued_date": null,
+      "decided_date": null,
+      "holding_summary": "",
+      "description": "A case in which the Court will decide whether separation-of-powers principles permit courts to order extensive discovery against a presidential advisory body within the Executive Office of the President to determine whether that body must comply with the Freedom of Information Act.",
+      "facts": "The President created the U.S. DOGE Service (USDS) by executive order on January 20, 2025, placing it within the Executive Office of the President. USDS is led by an Administrator who reports to the White House Chief of Staff, and the President’s executive orders task USDS with advising the President and consulting with federal agencies on modernizing federal technology and improving government efficiency. USDS has no authorizing statute; executive orders alone define its responsibilities. The same founding order also directed each federal agency to establish internal DOGE Teams composed of agency employees who report to their own agency leadership, not to USDS, as part of the broader government efficiency initiative.\n\nFour days after USDS was established, Citizens for Responsibility and Ethics in Washington (CREW) submitted a Freedom of Information Act (FOIA) request to USDS seeking broad categories of records, including all communications between the USDS Administrator and USDS staff and all communications with any federal agency. CREW then filed suit. The district court initially ruled that USDS was likely subject to FOIA as a covered agency, and after USDS moved for summary judgment on that threshold question, CREW sought expedited pre-judgment discovery. CREW’s requests included internal directives, detailed information about all USDS and agency DOGE team employees, records of any plans to access classified databases, and a deposition of the USDS Administrator. The district court granted most of those requests, reasoning that information about USDS’s practical influence over federal agencies was relevant to whether USDS exercised authority beyond merely advising the President.\n\nThe district court granted the discovery requests in April 2025, and the government sought emergency relief from the U.S. Court of Appeals for the District of Columbia Circuit (D.C. Circuit), which denied it; the Supreme Court then vacated that denial and remanded with instructions to narrow the discovery order in light of separation-of-powers concerns. After CREW withdrew some requests on remand, the D.C. Circuit again denied the government relief without fresh analysis of the remaining discovery.",
+      "question": "May a court order broad discovery against a presidential advisory body within the Executive Office of the President to decide whether that body is required to comply with the Freedom of Information Act?",
+      "conclusion": "",
+      "decision": null,
+      "pdf": null,
+      "sources": {
+        "scotus_slip_url": "https://www.supremecourt.gov/orders/grantednotedlists.aspx",
+        "oyez_url": "https://www.oyez.org/cases/2026/25-1103",
+        "oyez_api_url": "https://api.oyez.org/cases/2026/25-1103",
+        "justia_url": null,
+        "courtlistener_url": null
+      },
+      "summary_zh": {
+        "title_zh": "美国政府效率部服务机构诉哥伦比亚特区联邦地区法院案",
+        "facts_zh": "2025年1月20日总统以行政命令在总统行政办公室内设立美国政府效率部服务机构（USDS），负责技术现代化与政府效率咨询；该机构无国会授权法，全由行政命令定责。四日后CREW依《信息自由法》（FOIA）索要其广泛内部及跨机构通讯记录并起诉。地区法院初判USDS可能受FOIA管辖；在USDS就该门槛问题申请简易判决后，CREW请求加急、广泛的判决前证据开示。案件经特区巡回上诉法院审理后待最高法院裁决。",
+        "issue_zh": "依据宪法权力分立原则，联邦法院能否对设在总统行政办公室内的总统咨询机构下令开展广泛的判决前证据开示（discovery），以判定该机构是否属于须遵守《信息自由法》（FOIA）的行政机关？",
+        "majority_points_zh": [
+          "权力分立对总统咨询机构的保护：在尚未最终认定总统行政办公室内设机构是否受FOIA管辖前，下令宽泛证据开示是否不当侵扰总统行政核心职能。",
+          "FOIA门槛争议的审理界限：针对仅依行政命令设立、无国会授权法的白宫顾问机构，法院在判定其机构属性时可允许何种限度的事实调查。",
+          "下级法院开示命令的审查：最高法院将复核哥伦比亚特区巡回上诉法院及地区法院的做法，划定涉白宫机构诉讼的程序红线。"
+        ],
+        "significance_zh": "本案直击美国宪法权力分立、总统行政办公室机构定位及《信息自由法》公开监督的边界，其裁决将为未来涉及白宫幕僚与总统特别机构的司法审查及证据开示确立关键先例。",
+        "model": "Antigravity",
+        "source_status": "pending",
+        "generated_at": "2026-12-24T07:49:30Z"
+      },
+      "updated_at": "2026-12-24T07:39:38Z",
+      "fingerprint": "6840acc01863f19d"
     },
     {
       "id": "2026-25-579",
