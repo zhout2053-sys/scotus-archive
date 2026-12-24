@@ -1,17 +1,17 @@
 {
-  "last_sync_at": "2026-12-23T17:16:28Z",
+  "last_sync_at": "2026-12-24T06:41:33Z",
   "terms_synced": [
     "2026",
     "2025",
     "2024"
   ],
-  "changed": true,
+  "changed": false,
   "stats": {
     "opinions_synced": 144,
     "granted_synced": 42,
     "orders_synced": 30,
-    "pdfs_downloaded": 34,
-    "oyez_enriched": 0,
-    "cases_changed": 34
+    "pdfs_downloaded": 0,
+    "oyez_enriched": 21,
+    "cases_changed": 0
   }
 }
