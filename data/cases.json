@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T08:49:20Z",
+    "generated_at": "2026-12-24T09:06:57Z",
     "terms": [
       "2026",
       "2025",
@@ -34,9 +34,7 @@
         "local_path": "pdfs/granted_noted/24grantednotedlist.pdf",
         "size_bytes": 373569
       }
-    ],
-    "pdf_indexed_count": 144,
-    "pdf_total_pages": 5362
+    ]
   },
   "cases": [
     {
@@ -955,8 +953,7 @@
             "page": 16,
             "justice": "Barrett"
           }
-        ],
-        "page_count": 22
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-459_i425.pdf",
@@ -1700,8 +1697,7 @@
             "page": 2,
             "justice": null
           }
-        ],
-        "page_count": 8
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -2185,8 +2181,7 @@
         "filename": "2026_610us1r01_gebh.pdf",
         "size_bytes": 225114,
         "downloaded": true,
-        "sections": [],
-        "page_count": 8
+        "sections": []
       },
       "oral_arguments": null,
       "sources": {
@@ -2915,8 +2910,7 @@
             "page": 2,
             "justice": null
           }
-        ],
-        "page_count": 7
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -2992,8 +2986,7 @@
             "page": 9,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 21
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -3075,8 +3068,7 @@
             "page": 6,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 7
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -3159,8 +3151,7 @@
             "page": 10,
             "justice": "Roberts"
           }
-        ],
-        "page_count": 16
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -3249,8 +3240,7 @@
             "page": 15,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 38
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -3479,8 +3469,7 @@
             "page": 187,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 192
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-365_m648.pdf",
@@ -3704,8 +3693,7 @@
             "page": 33,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 52
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-621_ebgj.pdf",
@@ -3743,10 +3731,10 @@
       "updated_at": "2026-12-15T08:49:45Z",
       "fingerprint": "7898bd349d56c368",
       "issue_areas": [
-        "第一修正案 · 言论与宗教自由",
-        "选举法、枪支与宪法第二修正案"
+        "选举法、枪支与宪法第二修正案",
+        "第一修正案 · 言论与宗教自由"
       ],
-      "issue_area": "第一修正案 · 言论与宗教自由"
+      "issue_area": "选举法、枪支与宪法第二修正案"
     },
     {
       "id": "2025-24-43",
@@ -3923,8 +3911,7 @@
             "page": 42,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 76
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-43_nmdk.pdf",
@@ -4162,8 +4149,7 @@
             "page": 75,
             "justice": "Barrett"
           }
-        ],
-        "page_count": 79
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -4392,8 +4378,7 @@
             "page": 60,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 108
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-332_2bo2.pdf",
@@ -4621,8 +4606,7 @@
             "page": 67,
             "justice": "Barrett"
           }
-        ],
-        "page_count": 69
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-112_l6h2.pdf",
@@ -4841,8 +4825,7 @@
             "page": 28,
             "justice": "Alito"
           }
-        ],
-        "page_count": 49
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-1260_6k47.pdf",
@@ -5060,8 +5043,7 @@
             "page": 61,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 68
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-5_o75p.pdf",
@@ -5284,8 +5266,7 @@
             "page": 35,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 49
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-1083_53k8.pdf",
@@ -5501,8 +5482,7 @@
             "page": 29,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 53
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-1068_l4mp.pdf",
@@ -5725,8 +5705,7 @@
             "page": 43,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 75
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-1046_ffbn.pdf",
@@ -5947,8 +5926,7 @@
             "page": 17,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 31
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-95_8o63.pdf",
@@ -6156,8 +6134,7 @@
             "page": 13,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 31
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-429_m5n0.pdf",
@@ -6361,8 +6338,7 @@
             "page": 20,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 46
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-856_db8e.pdf",
@@ -6565,8 +6541,7 @@
             "page": 25,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 35
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-699_2dp3.pdf",
@@ -6769,8 +6744,7 @@
             "page": 23,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 51
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/23-1197_5pd4.pdf",
@@ -6850,8 +6824,7 @@
             "page": 2,
             "justice": null
           }
-        ],
-        "page_count": 15
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -7050,8 +7023,7 @@
             "page": 36,
             "justice": "Barrett"
           }
-        ],
-        "page_count": 47
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-197_h315.pdf",
@@ -7270,8 +7242,7 @@
             "page": 36,
             "justice": "Alito"
           }
-        ],
-        "page_count": 39
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-1234_1823.pdf",
@@ -7509,8 +7480,7 @@
             "page": 37,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 61
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-1063_n2im.pdf",
@@ -7734,8 +7704,7 @@
             "page": 17,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 23
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-6_l6gn.pdf",
@@ -7933,8 +7902,7 @@
             "page": 4,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 13
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-5146_8758.pdf",
@@ -8138,8 +8106,7 @@
             "page": 18,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 41
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-345_2682.pdf",
@@ -8345,8 +8312,7 @@
             "page": 15,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 27
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-466_fd9g.pdf",
@@ -8551,8 +8517,7 @@
             "page": 20,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 26
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-406_k537.pdf",
@@ -8746,8 +8711,7 @@
             "page": 5,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 19
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-889_1bn5.pdf",
@@ -8828,8 +8792,7 @@
             "page": 6,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 22
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -8910,8 +8873,7 @@
             "page": 6,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 20
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -8944,9 +8906,9 @@
       "updated_at": "2026-12-24T07:38:40Z",
       "fingerprint": "140b7733cb8e69c2",
       "issue_areas": [
-        "其他联邦制定法与程序争议"
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
       ],
-      "issue_area": "其他联邦制定法与程序争议"
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2025-24-935",
@@ -9099,8 +9061,7 @@
             "page": 5,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 13
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-935_5468.pdf",
@@ -9295,8 +9256,7 @@
             "page": 20,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 41
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-820_04lq.pdf",
@@ -9499,8 +9459,7 @@
             "page": 11,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 22
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-7351_9ok0.pdf",
@@ -9708,8 +9667,7 @@
             "page": 24,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 45
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-556_o0pd.pdf",
@@ -9801,8 +9759,7 @@
             "page": 5,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 9
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -9868,8 +9825,7 @@
         "filename": "2025_608us1r36d_21o3.pdf",
         "size_bytes": 459370,
         "downloaded": true,
-        "sections": [],
-        "page_count": 36
+        "sections": []
       },
       "oral_arguments": null,
       "sources": {
@@ -10068,8 +10024,7 @@
             "page": 24,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 31
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-983_e29g.pdf",
@@ -10250,8 +10205,7 @@
             "page": 39,
             "justice": "Alito"
           }
-        ],
-        "page_count": 63
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-872_n7j3.pdf",
@@ -10454,8 +10408,7 @@
             "page": 5,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 16
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/23-1209_815j.pdf",
@@ -10536,8 +10489,7 @@
             "page": 5,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 21
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-83_6j37.pdf",
@@ -10732,8 +10684,7 @@
             "page": 12,
             "justice": "Kavanaugh"
           }
-        ],
-        "page_count": 18
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-1238_f63h.pdf",
@@ -10926,8 +10877,7 @@
             "page": 6,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 28
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-781_97be.pdf",
@@ -11130,8 +11080,7 @@
             "page": 44,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 91
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-109_p35o.pdf",
@@ -11339,8 +11288,7 @@
             "page": 20,
             "justice": "Alito"
           }
-        ],
-        "page_count": 38
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-924_cc8k.pdf",
@@ -11534,8 +11482,7 @@
             "page": 6,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 20
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-783_5g68.pdf",
@@ -11609,8 +11556,7 @@
             "page": 8,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 11
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -11643,9 +11589,9 @@
       "updated_at": "2026-12-15T08:48:32Z",
       "fingerprint": "d0a3fbe0eec6262b",
       "issue_areas": [
-        "其他联邦制定法与程序争议"
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
       ],
-      "issue_area": "其他联邦制定法与程序争议"
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2025-24-813",
@@ -11801,8 +11747,7 @@
             "page": 17,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 23
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-813_97m5.pdf",
@@ -12012,8 +11957,7 @@
             "page": 34,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 68
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-539_omq2.pdf",
@@ -12217,8 +12161,7 @@
             "page": 15,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 28
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-171_k5fm.pdf",
@@ -12420,8 +12363,7 @@
             "page": 16,
             "justice": "Alito"
           }
-        ],
-        "page_count": 20
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-1056_m17o.pdf",
@@ -12459,10 +12401,10 @@
       "updated_at": "2026-12-15T08:49:45Z",
       "fingerprint": "c71d3b650fd8d289",
       "issue_areas": [
-        "刑事程序与宪法权利 (第4/5/6/8修正案)",
-        "商事、税务、知识产权与劳工"
+        "商事、税务、知识产权与劳工",
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
       ],
-      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
+      "issue_area": "商事、税务、知识产权与劳工"
     },
     {
       "id": "2025-25-297",
@@ -12508,8 +12450,7 @@
             "page": 8,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 17
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -12542,9 +12483,9 @@
       "updated_at": "2026-12-15T08:48:35Z",
       "fingerprint": "856d5dac584525a6",
       "issue_areas": [
-        "其他联邦制定法与程序争议"
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
       ],
-      "issue_area": "其他联邦制定法与程序争议"
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2025-24-993",
@@ -12697,8 +12638,7 @@
             "page": 5,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 18
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-993_hfci.pdf",
@@ -12886,8 +12826,7 @@
             "page": 4,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 17
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-777_5he6.pdf",
@@ -13075,8 +13014,7 @@
             "page": 8,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 30
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-1021_oqoc.pdf",
@@ -13157,8 +13095,7 @@
             "page": 12,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 19
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -13361,8 +13298,7 @@
             "page": 16,
             "justice": "Alito"
           }
-        ],
-        "page_count": 29
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-758_i4eq.pdf",
@@ -13571,8 +13507,7 @@
             "page": 22,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 29
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-557_f204.pdf",
@@ -13777,8 +13712,7 @@
             "page": 15,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 19
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-724_anm6.pdf",
@@ -13980,8 +13914,7 @@
             "page": 17,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 32
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-351_7m42.pdf",
@@ -14222,8 +14155,7 @@
             "page": 103,
             "justice": "Kavanaugh"
           }
-        ],
-        "page_count": 164
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-1287_2260.pdf",
@@ -14328,8 +14260,7 @@
             "page": 2,
             "justice": null
           }
-        ],
-        "page_count": 18
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -14516,8 +14447,7 @@
             "page": 9,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 10
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-808_1o23.pdf",
@@ -14719,8 +14649,7 @@
             "page": 8,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 26
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-482_c0nd.pdf",
@@ -14918,8 +14847,7 @@
             "page": 15,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 28
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-440_hgdj.pdf",
@@ -15127,8 +15055,7 @@
             "page": 19,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 23
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-624_6jg7.pdf",
@@ -15338,8 +15265,7 @@
             "page": 23,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 29
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-5774_8o6b.pdf",
@@ -15547,8 +15473,7 @@
             "page": 18,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 38
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-568_868c.pdf",
@@ -15763,8 +15688,7 @@
             "page": 36,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 60
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-5438_i4eq.pdf",
@@ -15841,8 +15765,7 @@
         "filename": "2025_607us1r03_1o23.pdf",
         "size_bytes": 173588,
         "downloaded": true,
-        "sections": [],
-        "page_count": 4
+        "sections": []
       },
       "oral_arguments": null,
       "sources": {
@@ -15910,8 +15833,7 @@
             "page": 2,
             "justice": null
           }
-        ],
-        "page_count": 6
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -15971,8 +15893,7 @@
         "filename": "2025_607us1r01_kjfm.pdf",
         "size_bytes": 224347,
         "downloaded": true,
-        "sections": [],
-        "page_count": 8
+        "sections": []
       },
       "oral_arguments": null,
       "sources": {
@@ -16032,8 +15953,7 @@
         "filename": "2024_606us2r67_8nka.pdf",
         "size_bytes": 181292,
         "downloaded": true,
-        "sections": [],
-        "page_count": 6
+        "sections": []
       },
       "oral_arguments": null,
       "sources": {
@@ -16222,8 +16142,7 @@
             "page": 92,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 113
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -16453,8 +16372,7 @@
             "page": 57,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 94
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-354_3e07.pdf",
@@ -16667,8 +16585,7 @@
             "page": 48,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 85
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-316_1a72.pdf",
@@ -16878,8 +16795,7 @@
             "page": 72,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 136
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-297_2035.pdf",
@@ -17087,8 +17003,7 @@
             "page": 41,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 63
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1122_22p3.pdf",
@@ -17305,8 +17220,7 @@
             "page": 35,
             "justice": "Alito"
           }
-        ],
-        "page_count": 54
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-7809_9o6b.pdf",
@@ -17527,8 +17441,7 @@
             "page": 42,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 64
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1275_ba7d.pdf",
@@ -17745,8 +17658,7 @@
             "page": 23,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 48
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1270_2feh.pdf",
@@ -17953,8 +17865,7 @@
             "page": 23,
             "justice": "Alito"
           }
-        ],
-        "page_count": 44
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1002_5h25.pdf",
@@ -18162,8 +18073,7 @@
             "page": 30,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 48
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-7_7j7a.pdf",
@@ -18369,8 +18279,7 @@
             "page": 26,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 47
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-20_k536.pdf",
@@ -18589,8 +18498,7 @@
             "page": 31,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 56
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-997_cbi8.pdf",
@@ -18815,8 +18723,7 @@
             "page": 25,
             "justice": "Alito"
           }
-        ],
-        "page_count": 43
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-7483_p83l.pdf",
@@ -19029,8 +18936,7 @@
             "page": 25,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 41
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1226_94k8.pdf",
@@ -19233,8 +19139,7 @@
             "page": 17,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 35
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1187_h3cj.pdf",
@@ -19467,8 +19372,7 @@
             "page": 113,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 116
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-477_hgdj.pdf",
@@ -19692,8 +19596,7 @@
             "page": 21,
             "justice": "Barrett"
           }
-        ],
-        "page_count": 37
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1324_7k5h.pdf",
@@ -19894,8 +19797,7 @@
             "page": 27,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 51
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1300_ifjm.pdf",
@@ -20099,8 +20001,7 @@
             "page": 24,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 40
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1229_3eah.pdf",
@@ -20291,8 +20192,7 @@
             "page": 19,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 20
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1067_3nb3.pdf",
@@ -20496,8 +20396,7 @@
             "page": 12,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 23
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-416_m54f.pdf",
@@ -20591,8 +20490,7 @@
             "page": 22,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 29
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-362_m7i2.pdf",
@@ -20679,8 +20577,7 @@
             "page": 4,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 18
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-320_50e5.pdf",
@@ -20883,8 +20780,7 @@
             "page": 19,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 21
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-275_8m59.pdf",
@@ -20989,8 +20885,7 @@
             "page": 21,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 27
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-249_la7n.pdf",
@@ -21081,8 +20976,7 @@
             "page": 5,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 19
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1345_pok0.pdf",
@@ -21167,8 +21061,7 @@
             "page": 3,
             "justice": "Kavanaugh"
           }
-        ],
-        "page_count": 10
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-304_4g15.pdf",
@@ -21268,8 +21161,7 @@
             "page": 34,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 44
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-154_5f57.pdf",
@@ -21476,8 +21368,7 @@
             "page": 15,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 21
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1259_6k4c.pdf",
@@ -21563,8 +21454,7 @@
             "page": 4,
             "justice": "Alito"
           }
-        ],
-        "page_count": 17
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1201_5b35.pdf",
@@ -21659,8 +21549,7 @@
             "page": 22,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 25
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1141_8o6g.pdf",
@@ -21758,8 +21647,7 @@
             "page": 12,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 26
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1039_k86m.pdf",
@@ -21947,8 +21835,7 @@
             "page": 25,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 38
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-975_5h26.pdf",
@@ -22030,8 +21917,7 @@
             "page": 2,
             "justice": null
           }
-        ],
-        "page_count": 5
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-394_3135.pdf",
@@ -22235,8 +22121,7 @@
             "page": 45,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 53
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-909_6k4c.pdf",
@@ -22339,8 +22224,7 @@
             "page": 11,
             "justice": "Alito"
           }
-        ],
-        "page_count": 25
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -22434,8 +22318,7 @@
             "page": 13,
             "justice": "Kavanaugh"
           }
-        ],
-        "page_count": 20
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1239_09m1.pdf",
@@ -22639,8 +22522,7 @@
             "page": 20,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 37
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-861_7k8b.pdf",
@@ -22678,7 +22560,8 @@
       "updated_at": "2026-12-24T07:39:16Z",
       "fingerprint": "ee2024e7284c5276",
       "issue_areas": [
-        "移民法与国家安全"
+        "移民法与国家安全",
+        "联邦民事程序、管辖权与仲裁"
       ],
       "issue_area": "移民法与国家安全"
     },
@@ -22823,8 +22706,7 @@
             "page": 21,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 39
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-715_8837.pdf",
@@ -23000,8 +22882,7 @@
             "page": 48,
             "justice": "Barrett"
           }
-        ],
-        "page_count": 51
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-929_3ebh.pdf",
@@ -23104,8 +22985,7 @@
             "page": 18,
             "justice": "Alito"
           }
-        ],
-        "page_count": 21
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1007_8ok0.pdf",
@@ -23206,8 +23086,7 @@
             "page": 23,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 25
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -23252,7 +23131,7 @@
       "fingerprint": "2ada25f4c681b91f",
       "issue_areas": [
         "移民法与国家安全",
-        "联邦民事程序、管辖权与仲裁"
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
       ],
       "issue_area": "移民法与国家安全"
     },
@@ -23300,8 +23179,7 @@
             "page": 4,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 22
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -23478,8 +23356,7 @@
             "page": 32,
             "justice": "Kavanaugh"
           }
-        ],
-        "page_count": 59
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-365_3307.pdf",
@@ -23582,8 +23459,7 @@
             "page": 52,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 53
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1038_l1gk.pdf",
@@ -23794,8 +23670,7 @@
             "page": 57,
             "justice": "Alito"
           }
-        ],
-        "page_count": 62
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-852_h315.pdf",
@@ -24009,8 +23884,7 @@
             "page": 23,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 26
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-824_hhdp.pdf",
@@ -24194,8 +24068,7 @@
             "page": 18,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 37
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-825_2je3.pdf",
@@ -24296,8 +24169,7 @@
             "page": 15,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 17
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1095_1o8l.pdf",
@@ -24505,8 +24377,7 @@
             "page": 21,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 41
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-713_5iel.pdf",
@@ -24714,8 +24585,7 @@
             "page": 24,
             "justice": "Barrett"
           }
-        ],
-        "page_count": 37
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-753_5i26.pdf",
@@ -24802,8 +24672,7 @@
             "page": 4,
             "justice": "Alito"
           }
-        ],
-        "page_count": 18
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-971_4mi5.pdf",
@@ -24891,8 +24760,7 @@
             "page": 11,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 15
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-900_f2ah.pdf",
@@ -25095,8 +24963,7 @@
             "page": 18,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 36
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-621_n7j3.pdf",
@@ -25305,8 +25172,7 @@
             "page": 37,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 81
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/22-7466_c9dh.pdf",
@@ -25505,8 +25371,7 @@
             "page": 5,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 27
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-867_4256.pdf",
@@ -25703,8 +25568,7 @@
             "page": 13,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 26
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-191_q4lp.pdf",
@@ -25915,8 +25779,7 @@
             "page": 29,
             "justice": "Kavanaugh"
           }
-        ],
-        "page_count": 30
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1127_c2d4.pdf",
@@ -26015,8 +25878,7 @@
             "page": 13,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 31
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -26204,8 +26066,7 @@
             "page": 27,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 32
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-656_pm02.pdf",
@@ -26403,8 +26264,7 @@
             "page": 5,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 25
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-677_a4l9.pdf",
@@ -26600,8 +26460,7 @@
             "page": 11,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 13
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-217_h21b.pdf",
@@ -26676,8 +26535,7 @@
         "filename": "2024_604us1r04_k5fm.pdf",
         "size_bytes": 172406,
         "downloaded": true,
-        "sections": [],
-        "page_count": 4
+        "sections": []
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-970_1b82.pdf",
@@ -26864,8 +26722,7 @@
             "page": 4,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 16
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-583_869c.pdf",
@@ -26935,8 +26792,7 @@
         "filename": "2024_604us1r02_o290.pdf",
         "size_bytes": 171625,
         "downloaded": true,
-        "sections": [],
-        "page_count": 4
+        "sections": []
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-980_p702.pdf",
@@ -27001,8 +26857,7 @@
         "filename": "2024_604us1r01_5436.pdf",
         "size_bytes": 209105,
         "downloaded": true,
-        "sections": [],
-        "page_count": 5
+        "sections": []
       },
       "oral_arguments": null,
       "sources": {
