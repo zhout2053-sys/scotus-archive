@@ -26,6 +26,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: scotus-archive-sync
@@ -35,6 +37,8 @@ jobs:
   sync-and-build:
     name: Sync SCOTUS Data & Build Static Site
     runs-on: ubuntu-latest
+    outputs:
+      should_deploy: ${{ steps.build_flag.outputs.should_deploy }}
 
     steps:
       - name: Checkout repository
@@ -70,7 +74,7 @@ jobs:
         env:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: ${{ secrets.LLM_BASE_URL || vars.LLM_BASE_URL }}
-          LLM_MODEL: ${{ vars.LLM_MODEL || 'gpt-4o-mini' }}
+          LLM_MODEL: ${{ vars.LLM_MODEL || 'deepseek-chat' }}
         run: python scripts/summarize_zh.py --limit 15
 
       - name: Detect repository data or PDF changes
@@ -82,25 +86,45 @@ jobs:
             echo "has_changes=false" >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Compute deploy flag
+        id: build_flag
+        run: |
+          if [ "${{ steps.changes.outputs.has_changes }}" = "true" ] || [ "${{ steps.sync.outputs.changed }}" = "true" ] || [ "${{ inputs.force_build }}" = "true" ]; then
+            echo "should_deploy=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "should_deploy=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Set up Node.js 22
-        if: steps.changes.outputs.has_changes == 'true' || steps.sync.outputs.changed == 'true' || inputs.force_build == true
+        if: steps.build_flag.outputs.should_deploy == 'true'
         uses: actions/setup-node@v4
         with:
           node-version: '22'
           cache: 'npm'
 
       - name: Install frontend dependencies and build static bundle
-        if: steps.changes.outputs.has_changes == 'true' || steps.sync.outputs.changed == 'true' || inputs.force_build == true
+        if: steps.build_flag.outputs.should_deploy == 'true'
         run: |
           npm ci
           npm run build
+          touch dist/.nojekyll
+
+      - name: Configure GitHub Pages
+        if: steps.build_flag.outputs.should_deploy == 'true'
+        uses: actions/configure-pages@v5
+
+      - name: Upload GitHub Pages artifact
+        if: steps.build_flag.outputs.should_deploy == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
 
       - name: Package static dist tarball for domestic server sync
-        if: steps.changes.outputs.has_changes == 'true' || steps.sync.outputs.changed == 'true' || inputs.force_build == true
+        if: steps.build_flag.outputs.should_deploy == 'true'
         run: tar -czf scotus-archive-dist.tar.gz -C dist .
 
       - name: Upload static site artifact (dist/)
-        if: steps.changes.outputs.has_changes == 'true' || steps.sync.outputs.changed == 'true' || inputs.force_build == true
+        if: steps.build_flag.outputs.should_deploy == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: scotus-archive-dist
@@ -122,7 +146,7 @@ jobs:
           fi
 
       - name: Deploy dist/ to Cloudflare Workers (auto-enabled when Secrets are set)
-        if: steps.changes.outputs.has_changes == 'true' || steps.sync.outputs.changed == 'true' || inputs.force_build == true
+        if: steps.build_flag.outputs.should_deploy == 'true'
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -133,30 +157,15 @@ jobs:
           fi
           npx wrangler deploy
 
-      # -----------------------------------------------------------------------
-      # 其他可选国内部署目标（阿里云 OSS / 轻量服务器 rsync，按需取消注释并配置 Secrets）
-      # -----------------------------------------------------------------------
-      #
-      # [方案 B] 推送到阿里云 OSS：
-      # - name: Deploy dist/ to Alibaba Cloud OSS
-      #   if: steps.changes.outputs.has_changes == 'true' || inputs.force_build == true
-      #   uses: manyuanrong/setup-ossutil@v3.0
-      #   with:
-      #     endpoint: ${{ secrets.OSS_ENDPOINT }}        # 例: oss-cn-hangzhou.aliyuncs.com
-      #     access-key-id: ${{ secrets.OSS_ACCESS_KEY_ID }}
-      #     access-key-secret: ${{ secrets.OSS_ACCESS_KEY_SECRET }}
-      # - name: Sync dist/ to OSS bucket
-      #   if: steps.changes.outputs.has_changes == 'true' || inputs.force_build == true
-      #   run: ossutil sync dist/ oss://${{ secrets.OSS_BUCKET }}/ --delete --force
-      #
-      # [方案 C] 推送到国内轻量服务器 Nginx（SSH + rsync）：
-      # - name: Deploy dist/ via rsync over SSH
-      #   if: steps.changes.outputs.has_changes == 'true' || inputs.force_build == true
-      #   uses: burnett01/rsync-deployments@7.0.2
-      #   with:
-      #     switches: -avz --delete
-      #     path: dist/
-      #     remote_path: /var/www/scotus-archive/
-      #     remote_host: ${{ secrets.SERVER_HOST }}
-      #     remote_user: ${{ secrets.SERVER_USER }}
-      #     remote_key: ${{ secrets.SERVER_SSH_KEY }}
+  deploy-pages:
+    name: Deploy Static Site to GitHub Pages
+    needs: sync-and-build
+    if: needs.sync-and-build.outputs.should_deploy == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
