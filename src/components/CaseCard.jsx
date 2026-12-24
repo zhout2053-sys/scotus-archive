@@ -82,26 +82,29 @@ export default function CaseCard({ caseItem, onSelectCase, onQuickPdf }) {
         )}
       </div>
 
-      {/* Footer metadata & actions */}
-      <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-[#efeae0] pt-3.5 text-xs text-[#656b76]">
-        <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
-          <span className="inline-flex items-center gap-1.5">
-            <Gavel className="h-3.5 w-3.5 text-[#8c1d24]" />
-            <span>{formatAuthorLabel(caseItem.author)}</span>
+      {/* Footer metadata & actions (single-row flex-nowrap, truncated court name) */}
+      <div className="mt-4 flex flex-nowrap items-center justify-between gap-3 border-t border-[#efeae0] pt-3.5 text-xs text-[#656b76]">
+        <div className="flex min-w-0 flex-1 items-center gap-x-3 overflow-hidden">
+          <span className="inline-flex shrink-0 items-center gap-1">
+            <Gavel className="h-3.5 w-3.5 shrink-0 text-[#8c1d24]" />
+            <span className="max-w-[125px] truncate">{formatAuthorLabel(caseItem.author)}</span>
           </span>
-          <span className="inline-flex items-center gap-1.5 font-mono-legal">
-            <Calendar className="h-3.5 w-3.5 text-[#7a7f89]" />
+          <span className="inline-flex shrink-0 items-center gap-1 font-mono-legal">
+            <Calendar className="h-3.5 w-3.5 shrink-0 text-[#7a7f89]" />
             <span>{primaryDateLabel}</span>
           </span>
           {caseItem.lower_court && (
-            <span className="hidden items-center gap-1.5 sm:inline-flex">
-              <Landmark className="h-3.5 w-3.5 text-[#7a7f89]" />
-              <span className="max-w-[240px] truncate">{caseItem.lower_court}</span>
+            <span
+              title={caseItem.lower_court}
+              className="hidden min-w-0 flex-1 items-center gap-1 sm:inline-flex"
+            >
+              <Landmark className="h-3.5 w-3.5 shrink-0 text-[#7a7f89]" />
+              <span className="min-w-0 truncate">{caseItem.lower_court}</span>
             </span>
           )}
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-2">
           {hasPdf && (
             <button
               type="button"
@@ -112,9 +115,11 @@ export default function CaseCard({ caseItem, onSelectCase, onQuickPdf }) {
                   sourceUrl: caseItem.pdf.source_url,
                   filename: caseItem.pdf.filename,
                   sizeBytes: caseItem.pdf.size_bytes,
+                  sections: caseItem.pdf.sections || [],
+                  pageCount: caseItem.pdf.page_count || null,
                 })
               }
-              className="inline-flex items-center gap-1 rounded-md border border-[#d9d2c5] bg-[#faf8f4] px-2.5 py-1 text-xs font-medium text-[#1c3557] transition hover:border-[#1c3557] hover:bg-white"
+              className="inline-flex shrink-0 items-center gap-1 rounded-md border border-[#d9d2c5] bg-[#faf8f4] px-2.5 py-1 text-xs font-medium text-[#1c3557] transition hover:border-[#1c3557] hover:bg-white"
             >
               <FileText className="h-3.5 w-3.5" />
               <span>本地 PDF</span>
@@ -123,7 +128,7 @@ export default function CaseCard({ caseItem, onSelectCase, onQuickPdf }) {
           <button
             type="button"
             onClick={() => onSelectCase(caseItem.id)}
-            className="inline-flex items-center gap-1 rounded-md bg-[#1c3557]/8 px-2.5 py-1 text-xs font-semibold text-[#1c3557] transition hover:bg-[#1c3557] hover:text-white"
+            className="inline-flex shrink-0 items-center gap-1 rounded-md bg-[#1c3557]/8 px-2.5 py-1 text-xs font-semibold text-[#1c3557] transition hover:bg-[#1c3557] hover:text-white"
           >
             <span>阅读详情</span>
             <ArrowRight className="h-3.5 w-3.5" />

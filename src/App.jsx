@@ -9,6 +9,9 @@ import {
   Download,
   AlertCircle,
   Search,
+  BookOpen,
+  ChevronLeft,
+  ChevronRight,
 } from 'lucide-react'
 import Header from './components/Header'
 import UpdatesTimeline from './components/UpdatesTimeline'
@@ -16,18 +19,68 @@ import CaseFilters from './components/CaseFilters'
 import CaseCard from './components/CaseCard'
 import CaseDetail from './components/CaseDetail'
 import PdfQuickModal from './components/PdfQuickModal'
+import PdfFullTextSearch from './components/PdfFullTextSearch'
 import { formatBytes, formatDate, resolveLocalAsset } from './utils/formatters'
+
+const PAGE_SIZE = 24
+const DOCKET_QUERY_RE = /^(?:no\.?\s*)?(?:\d{2}[a-z]?\d*-\d+|\d{2}a\d+)$/i
 
 function parseHashRoute() {
   const hash = window.location.hash || ''
-  const caseMatch = hash.match(/^#\/case\/(.+)$/)
+  const caseMatch = hash.match(/^#\/case\/([^?]+)(?:\?(.*))?$/)
   if (caseMatch) {
-    return { view: 'detail', caseId: decodeURIComponent(caseMatch[1]) }
+    const params = new URLSearchParams(caseMatch[2] || '')
+    const pgRaw = parseInt(params.get('page') || '', 10)
+    return {
+      view: 'detail',
+      caseId: decodeURIComponent(caseMatch[1]),
+      pdfPage: Number.isFinite(pgRaw) && pgRaw > 0 ? pgRaw : null,
+    }
   }
   if (hash === '#/cases') {
-    return { view: 'cases', caseId: null }
+    return { view: 'cases', caseId: null, pdfPage: null }
   }
-  return { view: 'home', caseId: null }
+  return { view: 'home', caseId: null, pdfPage: null }
+}
+
+function normalizeJusticeName(name) {
+  return (name || '').toLowerCase().replace(/[^a-z]/g, '')
+}
+
+function justiceLastKey(name) {
+  if (!name) return ''
+  const trimmed = name.trim()
+  if (trimmed === 'Per Curiam' || trimmed === 'Decree') return trimmed.toLowerCase()
+  const parts = trimmed.replace(/,?\s*(?:Jr\.?|Sr\.?|III|II)$/i, '').split(/\s+/)
+  return (parts[parts.length - 1] || '').toLowerCase().replace(/[^a-z]/g, '')
+}
+
+function caseMatchesJustice(caseItem, selectedJustice, role) {
+  if (selectedJustice === 'all') return true
+  const targetLast = justiceLastKey(selectedJustice)
+  const isAuthor = justiceLastKey(caseItem.author) === targetLast
+
+  if (selectedJustice === 'Per Curiam' || selectedJustice === 'Decree') {
+    return isAuthor
+  }
+  if (role === 'majority') {
+    return isAuthor
+  }
+
+  const votes = caseItem.decision?.votes || []
+  const matchingVote = votes.find((v) => {
+    const vLast = (v.last_name || '').toLowerCase().replace(/[^a-z]/g, '') || justiceLastKey(v.name)
+    return vLast && vLast === targetLast
+  })
+  const opType = (matchingVote?.opinion_type || '').toLowerCase()
+  const wroteMajority = isAuthor || opType === 'majority'
+  const wroteConcurrence = opType.includes('concur')
+  const wroteDissent = opType.includes('dissent')
+
+  if (role === 'concurrence') return wroteConcurrence
+  if (role === 'dissent') return wroteDissent
+  // 'all_written': authored majority, concurring, partial, or dissenting opinion
+  return wroteMajority || wroteConcurrence || wroteDissent
 }
 
 export default function App() {
@@ -39,15 +92,20 @@ export default function App() {
   const [route, setRoute] = useState(() => parseHashRoute())
   const [lastListView, setLastListView] = useState('cases')
 
+  // Case Directory mode: 'metadata' | 'pdf_fulltext'
+  const [directoryMode, setDirectoryMode] = useState('metadata')
+
   // Search & Filter state
   const [searchQuery, setSearchQuery] = useState('')
   const [selectedTerm, setSelectedTerm] = useState('all')
   const [selectedStatus, setSelectedStatus] = useState('all')
   const [selectedAuthor, setSelectedAuthor] = useState('all')
+  const [justiceRole, setJusticeRole] = useState('all_written')
   const [selectedIssueArea, setSelectedIssueArea] = useState('all')
   const [sortBy, setSortBy] = useState('date_desc')
   const [onlyPdf, setOnlyPdf] = useState(false)
   const [voteFilter, setVoteFilter] = useState('all') // 'all' | 'unanimous' | 'split'
+  const [currentPage, setCurrentPage] = useState(1)
 
   // Quick PDF preview modal state
   const [quickPdf, setQuickPdf] = useState(null)
@@ -89,56 +147,55 @@ export default function App() {
     return () => window.removeEventListener('hashchange', onHashChange)
   }, [])
 
+  // Reset pagination whenever filters/search/sort change
+  useEffect(() => {
+    setCurrentPage(1)
+  }, [searchQuery, selectedTerm, selectedStatus, selectedAuthor, justiceRole, selectedIssueArea, onlyPdf, voteFilter, sortBy])
+
   const cases = casesData.cases || []
   const updates = updatesData.updates || []
   const meta = casesData.meta || {}
 
   const navigateToTab = (tab) => {
     window.location.hash = tab === 'cases' ? '#/cases' : '#/'
-    setRoute({ view: tab, caseId: null })
+    setRoute({ view: tab, caseId: null, pdfPage: null })
   }
 
-  const navigateToCase = (caseId) => {
+  const navigateToCase = (caseId, pdfPage = null) => {
     if (route.view === 'home' || route.view === 'cases') {
       setLastListView(route.view)
     }
-    window.location.hash = `#/case/${encodeURIComponent(caseId)}`
-    setRoute({ view: 'detail', caseId })
+    const pageSuffix = pdfPage ? `?page=${pdfPage}` : ''
+    window.location.hash = `#/case/${encodeURIComponent(caseId)}${pageSuffix}`
+    setRoute({ view: 'detail', caseId, pdfPage })
   }
 
   const handleGlobalSearchChange = (value) => {
     setSearchQuery(value)
-    if (value.trim() && route.view !== 'cases') {
-      window.location.hash = '#/cases'
-      setRoute({ view: 'cases', caseId: null })
+    if (value.trim()) {
+      setDirectoryMode('metadata')
+      if (route.view !== 'cases') {
+        window.location.hash = '#/cases'
+        setRoute({ view: 'cases', caseId: null, pdfPage: null })
+      }
       setSortBy('relevance')
-    } else if (!value.trim() && sortBy === 'relevance') {
+    } else if (sortBy === 'relevance') {
       setSortBy('date_desc')
     }
   }
 
-  // Build Fuse.js full-text search index
-  const fuse = useMemo(() => {
+  // Tight Fuse.js index used strictly as low-priority typo fallback on short identifying fields ONLY
+  const tightFuse = useMemo(() => {
     return new Fuse(cases, {
       includeScore: true,
-      threshold: 0.36,
-      ignoreLocation: true,
-      minMatchCharLength: 2,
+      threshold: 0.16,
+      distance: 80,
+      minMatchCharLength: 3,
       keys: [
         { name: 'name', weight: 3.0 },
         { name: 'summary_zh.title_zh', weight: 2.8 },
-        { name: 'docket_number', weight: 2.6 },
-        { name: 'citation', weight: 2.0 },
-        { name: 'author', weight: 1.8 },
-        { name: 'holding_summary', weight: 1.7 },
-        { name: 'summary_zh.issue_zh', weight: 1.7 },
-        { name: 'summary_zh.facts_zh', weight: 1.3 },
-        { name: 'question', weight: 1.4 },
-        { name: 'facts', weight: 1.0 },
-        { name: 'conclusion', weight: 1.1 },
-        { name: 'lower_court', weight: 1.0 },
-        { name: 'issue_areas', weight: 1.2 },
-        { name: 'term', weight: 1.0 },
+        { name: 'docket_number', weight: 2.5 },
+        { name: 'author', weight: 2.0 },
       ],
     })
   }, [cases])
@@ -155,8 +212,30 @@ export default function App() {
     return [...new Set(cases.map((c) => c.term).filter(Boolean))].sort((a, b) => b.localeCompare(a))
   }, [cases])
 
+  // Collect all Justices appearing as majority author OR separate opinion author (deduplicated by last name)
   const availableAuthors = useMemo(() => {
-    return [...new Set(cases.map((c) => c.author).filter(Boolean))].sort((a, b) => a.localeCompare(b))
+    const byKey = new Map()
+    const addName = (name) => {
+      if (!name) return
+      const key = justiceLastKey(name)
+      if (!key) return
+      const existing = byKey.get(key)
+      // Prefer canonical full name without middle initial clutter if shorter, or first seen from author field
+      if (!existing || (name.length > existing.length && !name.includes('.'))) {
+        byKey.set(key, name)
+      }
+    }
+    for (const c of cases) {
+      if (c.author) addName(c.author)
+    }
+    for (const c of cases) {
+      for (const v of c.decision?.votes || []) {
+        if (v.name && v.opinion_type && v.opinion_type !== 'none') {
+          addName(v.name)
+        }
+      }
+    }
+    return [...byKey.values()].sort((a, b) => a.localeCompare(b))
   }, [cases])
 
   const availableIssueAreas = useMemo(() => {
@@ -171,57 +250,171 @@ export default function App() {
       .sort((a, b) => b.count - a.count)
   }, [cases])
 
+  // Tiered Precision Search:
+  // Exact Docket (1000) > Case Name Exact Substring (800) > Chinese Title/Summary/Author/Holding Substring (600)
+  // > English Facts/Question/Conclusion Substring (400) > Tight Fuse Fuzzy Fallback (<200)
   const filteredCases = useMemo(() => {
-    const q = searchQuery.trim()
-    let list = q ? fuse.search(q).map((r) => r.item) : [...cases]
+    const rawQ = searchQuery.trim()
+    let scoredList = []
 
-    if (selectedTerm !== 'all') {
-      list = list.filter((c) => c.term === selectedTerm)
+    if (!rawQ) {
+      scoredList = cases.map((c) => ({ item: c, rank: 0 }))
+    } else {
+      const qLower = rawQ.toLowerCase()
+      const cleanDocketQ = qLower.replace(/^no\.?\s*/i, '').trim()
+      const isPureDocket = DOCKET_QUERY_RE.test(rawQ)
+
+      const scoreMap = new Map()
+      const addScore = (c, score) => {
+        const prev = scoreMap.get(c.id)
+        if (!prev || score > prev.rank) {
+          scoreMap.set(c.id, { item: c, rank: score })
+        }
+      }
+
+      for (const c of cases) {
+        const dockets = [c.docket_number, ...(c.additional_docket_numbers || [])]
+          .filter(Boolean)
+          .map((d) => d.toLowerCase())
+
+        // Tier 1: Exact docket or citation match
+        if (dockets.some((d) => d === cleanDocketQ) || (c.citation || '').toLowerCase() === qLower) {
+          addScore(c, 1000)
+          continue
+        }
+        if (dockets.some((d) => d.startsWith(cleanDocketQ) || d.includes(cleanDocketQ))) {
+          addScore(c, 920)
+          continue
+        }
+        if (isPureDocket) {
+          // Pure docket queries must never match random text fragments
+          continue
+        }
+
+        // Tier 2: Case Name exact substring
+        const nameLow = (c.name || '').toLowerCase()
+        if (nameLow.includes(qLower)) {
+          const wordBoundaryBoost = new RegExp(`\\b${qLower.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`, 'i').test(c.name || '')
+            ? 40
+            : 0
+          addScore(c, 800 + wordBoundaryBoost)
+          continue
+        }
+
+        // Tier 3: Chinese title / summary / author / holding / citation / issue_areas exact substring
+        const zh = c.summary_zh || {}
+        const sepText = (zh.separate_opinions_zh || [])
+          .map((s) => (typeof s === 'string' ? s : `${s.justice || ''} ${s.summary || ''}`))
+          .join(' ')
+        const tier3Text = [
+          zh.title_zh,
+          c.author,
+          c.citation,
+          c.holding_summary,
+          zh.issue_zh,
+          zh.facts_zh,
+          (zh.majority_points_zh || []).join(' '),
+          sepText,
+          zh.significance_zh,
+          (c.issue_areas || []).join(' '),
+        ]
+          .filter(Boolean)
+          .join(' ')
+          .toLowerCase()
+
+        if (tier3Text.includes(qLower)) {
+          const titleZhBoost = (zh.title_zh || '').toLowerCase().includes(qLower) ? 90 : 0
+          addScore(c, 600 + titleZhBoost)
+          continue
+        }
+
+        // Tier 4: English Question / Facts / Conclusion / Lower Court exact substring
+        const tier4Text = [c.question, c.facts, c.conclusion, c.description, c.lower_court]
+          .filter(Boolean)
+          .join(' ')
+          .toLowerCase()
+        if (tier4Text.includes(qLower)) {
+          addScore(c, 400)
+        }
+      }
+
+      // Tier 5: Tight fuzzy typo fallback ONLY for non-docket queries >= 4 chars
+      if (!isPureDocket && rawQ.length >= 4) {
+        for (const res of tightFuse.search(rawQ)) {
+          if (!scoreMap.has(res.item.id)) {
+            const fuzzyScore = Math.round((1 - (res.score ?? 0.5)) * 200)
+            addScore(res.item, fuzzyScore)
+          }
+        }
+      }
+
+      scoredList = [...scoreMap.values()]
     }
-    if (selectedStatus !== 'all') {
-      list = list.filter((c) => c.status === selectedStatus)
-    }
-    if (selectedAuthor !== 'all') {
-      list = list.filter((c) => c.author === selectedAuthor)
-    }
-    if (selectedIssueArea !== 'all') {
-      list = list.filter((c) => (c.issue_areas || []).includes(selectedIssueArea))
-    }
-    if (onlyPdf) {
-      list = list.filter((c) => c.pdf?.downloaded && c.pdf?.local_path)
-    }
-    if (voteFilter === 'unanimous') {
-      list = list.filter((c) => {
+
+    // Apply facet filters
+    let list = scoredList.filter(({ item: c }) => {
+      if (selectedTerm !== 'all' && c.term !== selectedTerm) return false
+      if (selectedStatus !== 'all' && c.status !== selectedStatus) return false
+      if (!caseMatchesJustice(c, selectedAuthor, justiceRole)) return false
+      if (selectedIssueArea !== 'all' && !(c.issue_areas || []).includes(selectedIssueArea)) return false
+      if (onlyPdf && !(c.pdf?.downloaded && c.pdf?.local_path)) return false
+      if (voteFilter === 'unanimous') {
         const d = c.decision
-        if (!d) return false
-        return d.minority_vote === 0 && (d.majority_vote ?? 0) >= 8
-      })
-    } else if (voteFilter === 'split') {
-      list = list.filter((c) => {
+        if (!d || d.minority_vote !== 0 || (d.majority_vote ?? 0) < 8) return false
+      } else if (voteFilter === 'split') {
         const ratio = c.decision?.vote_ratio
-        return ratio === '6-3' || ratio === '5-4' || ratio === '5-3' || ratio === '4-4'
-      })
-    }
+        if (ratio !== '6-3' && ratio !== '5-4' && ratio !== '5-3' && ratio !== '4-4') return false
+      }
+      return true
+    })
 
-    const effectiveSort = q && sortBy === 'relevance' ? 'relevance' : sortBy
-    if (effectiveSort === 'date_desc') {
+    const effectiveSort = rawQ && sortBy === 'relevance' ? 'relevance' : sortBy
+    if (effectiveSort === 'relevance') {
       list.sort((a, b) => {
-        const da = a.decided_date || a.argued_date || a.granted_date || ''
-        const db = b.decided_date || b.argued_date || b.granted_date || ''
-        return db.localeCompare(da) || (b.term || '').localeCompare(a.term || '')
+        if (b.rank !== a.rank) return b.rank - a.rank
+        const da = a.item.decided_date || a.item.argued_date || a.item.granted_date || ''
+        const db = b.item.decided_date || b.item.argued_date || b.item.granted_date || ''
+        return db.localeCompare(da)
+      })
+    } else if (effectiveSort === 'date_desc') {
+      list.sort((a, b) => {
+        const da = a.item.decided_date || a.item.argued_date || a.item.granted_date || ''
+        const db = b.item.decided_date || b.item.argued_date || b.item.granted_date || ''
+        return db.localeCompare(da) || (b.item.term || '').localeCompare(a.item.term || '')
       })
     } else if (effectiveSort === 'date_asc') {
       list.sort((a, b) => {
-        const da = a.decided_date || a.argued_date || a.granted_date || ''
-        const db = b.decided_date || b.argued_date || b.granted_date || ''
+        const da = a.item.decided_date || a.item.argued_date || a.item.granted_date || ''
+        const db = b.item.decided_date || b.item.argued_date || b.item.granted_date || ''
         return da.localeCompare(db)
       })
     } else if (effectiveSort === 'docket') {
-      list.sort((a, b) => (a.docket_number || '').localeCompare(b.docket_number || '', undefined, { numeric: true }))
+      list.sort((a, b) =>
+        (a.item.docket_number || '').localeCompare(b.item.docket_number || '', undefined, { numeric: true })
+      )
     }
 
-    return list
-  }, [cases, fuse, searchQuery, selectedTerm, selectedStatus, selectedAuthor, selectedIssueArea, onlyPdf, voteFilter, sortBy])
+    return list.map((x) => x.item)
+  }, [
+    cases,
+    tightFuse,
+    searchQuery,
+    selectedTerm,
+    selectedStatus,
+    selectedAuthor,
+    justiceRole,
+    selectedIssueArea,
+    onlyPdf,
+    voteFilter,
+    sortBy,
+  ])
+
+  const totalPages = Math.max(1, Math.ceil(filteredCases.length / PAGE_SIZE))
+  const safePage = Math.min(currentPage, totalPages)
+  const paginatedCases = useMemo(() => {
+    const start = (safePage - 1) * PAGE_SIZE
+    return filteredCases.slice(start, start + PAGE_SIZE)
+  }, [filteredCases, safePage])
 
   const selectedCase = useMemo(() => {
     if (route.view !== 'detail' || !route.caseId) return null
@@ -242,10 +435,12 @@ export default function App() {
     setSelectedTerm('all')
     setSelectedStatus('all')
     setSelectedAuthor('all')
+    setJusticeRole('all_written')
     setSelectedIssueArea('all')
     setOnlyPdf(false)
     setVoteFilter('all')
     setSortBy('date_desc')
+    setCurrentPage(1)
   }
 
   const decidedCount = meta.decided_count ?? cases.filter((c) => c.status === 'decided').length
@@ -291,7 +486,11 @@ export default function App() {
             </p>
           </div>
         ) : route.view === 'detail' ? (
-          <CaseDetail caseItem={selectedCase} onBack={() => navigateToTab(lastListView)} />
+          <CaseDetail
+            caseItem={selectedCase}
+            initialPdfPage={route.pdfPage}
+            onBack={() => navigateToTab(lastListView)}
+          />
         ) : route.view === 'home' ? (
           <div className="space-y-8">
             {/* Compact Academic Overview Stats */}
@@ -369,7 +568,7 @@ export default function App() {
                 <UpdatesTimeline
                   updates={updates}
                   casesById={casesById}
-                  onSelectCase={navigateToCase}
+                  onSelectCase={(id) => navigateToCase(id)}
                   onQuickPdf={setQuickPdf}
                 />
               </div>
@@ -506,56 +705,154 @@ export default function App() {
         ) : (
           /* Case Directory & Full-Text Search View */
           <div className="space-y-5">
-            <CaseFilters
-              terms={availableTerms}
-              authors={availableAuthors}
-              issueAreas={availableIssueAreas}
-              selectedTerm={selectedTerm}
-              onTermChange={setSelectedTerm}
-              selectedStatus={selectedStatus}
-              onStatusChange={setSelectedStatus}
-              selectedAuthor={selectedAuthor}
-              onAuthorChange={setSelectedAuthor}
-              selectedIssueArea={selectedIssueArea}
-              onIssueAreaChange={setSelectedIssueArea}
-              sortBy={sortBy}
-              onSortChange={setSortBy}
-              onlyPdf={onlyPdf}
-              onOnlyPdfChange={setOnlyPdf}
-              voteFilter={voteFilter}
-              onVoteFilterChange={setVoteFilter}
-              hasActiveFilters={hasActiveFilters}
-              onReset={resetFilters}
-              resultCount={filteredCases.length}
-              totalCount={cases.length}
-              isSearching={Boolean(searchQuery.trim())}
-            />
-
-            {filteredCases.length === 0 ? (
-              <div className="rounded-xl border border-dashed border-[#d9d2c5] bg-white px-6 py-14 text-center">
-                <p className="font-serif-legal text-base font-semibold text-[#1c1f24]">未找到匹配的案例</p>
-                <p className="mt-1 text-xs text-[#656b76]">
-                  可尝试缩短关键词、切换开庭期，或点击下方按钮重置全部筛选条件。
-                </p>
+            {/* Mode switcher: Case Metadata Search vs Lazy PDF Full-Text Search */}
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div className="inline-flex items-center gap-1 rounded-xl border border-[#e2dcd0] bg-[#f3efe6] p-1">
                 <button
                   type="button"
-                  onClick={resetFilters}
-                  className="mt-4 rounded-lg bg-[#1c3557] px-4 py-2 text-xs font-semibold text-white hover:bg-[#142742]"
+                  onClick={() => setDirectoryMode('metadata')}
+                  className={`inline-flex items-center gap-1.5 rounded-lg px-3.5 py-1.5 text-xs font-semibold transition sm:text-sm ${
+                    directoryMode === 'metadata'
+                      ? 'bg-white text-[#1c3557] shadow-2xs'
+                      : 'text-[#5a606b] hover:text-[#1c1f24]'
+                  }`}
                 >
-                  重置全部条件
+                  <BookOpen className="h-4 w-4" />
+                  <span>案例检索库 ({cases.length} 案)</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setDirectoryMode('pdf_fulltext')}
+                  className={`inline-flex items-center gap-1.5 rounded-lg px-3.5 py-1.5 text-xs font-semibold transition sm:text-sm ${
+                    directoryMode === 'pdf_fulltext'
+                      ? 'bg-white text-[#8c1d24] shadow-2xs'
+                      : 'text-[#5a606b] hover:text-[#1c1f24]'
+                  }`}
+                >
+                  <FileText className="h-4 w-4" />
+                  <span>判决书全文检索 ({meta.pdf_indexed_count ?? meta.pdf_cached_count ?? 144} 份 PDF)</span>
                 </button>
               </div>
+            </div>
+
+            {directoryMode === 'pdf_fulltext' ? (
+              <PdfFullTextSearch onOpenCasePage={(id, pg) => navigateToCase(id, pg)} />
             ) : (
-              <div className="grid gap-4 md:grid-cols-2">
-                {filteredCases.map((c) => (
-                  <CaseCard
-                    key={c.id}
-                    caseItem={c}
-                    onSelectCase={navigateToCase}
-                    onQuickPdf={setQuickPdf}
-                  />
-                ))}
-              </div>
+              <>
+                <CaseFilters
+                  terms={availableTerms}
+                  authors={availableAuthors}
+                  issueAreas={availableIssueAreas}
+                  selectedTerm={selectedTerm}
+                  onTermChange={setSelectedTerm}
+                  selectedStatus={selectedStatus}
+                  onStatusChange={setSelectedStatus}
+                  selectedAuthor={selectedAuthor}
+                  onAuthorChange={setSelectedAuthor}
+                  justiceRole={justiceRole}
+                  onJusticeRoleChange={setJusticeRole}
+                  selectedIssueArea={selectedIssueArea}
+                  onIssueAreaChange={setSelectedIssueArea}
+                  sortBy={sortBy}
+                  onSortChange={setSortBy}
+                  onlyPdf={onlyPdf}
+                  onOnlyPdfChange={setOnlyPdf}
+                  voteFilter={voteFilter}
+                  onVoteFilterChange={setVoteFilter}
+                  hasActiveFilters={hasActiveFilters}
+                  onReset={resetFilters}
+                  resultCount={filteredCases.length}
+                  totalCount={cases.length}
+                  isSearching={Boolean(searchQuery.trim())}
+                />
+
+                {filteredCases.length === 0 ? (
+                  <div className="rounded-xl border border-dashed border-[#d9d2c5] bg-white px-6 py-14 text-center">
+                    <p className="font-serif-legal text-base font-semibold text-[#1c1f24]">未找到匹配的案例</p>
+                    <p className="mt-1 text-xs text-[#656b76]">
+                      可尝试缩短关键词、切换开庭期，或点击下方按钮重置全部筛选条件。
+                    </p>
+                    <button
+                      type="button"
+                      onClick={resetFilters}
+                      className="mt-4 rounded-lg bg-[#1c3557] px-4 py-2 text-xs font-semibold text-white hover:bg-[#142742]"
+                    >
+                      重置全部条件
+                    </button>
+                  </div>
+                ) : (
+                  <>
+                    <div className="grid gap-4 md:grid-cols-2">
+                      {paginatedCases.map((c) => (
+                        <CaseCard
+                          key={c.id}
+                          caseItem={c}
+                          onSelectCase={(id) => navigateToCase(id)}
+                          onQuickPdf={setQuickPdf}
+                        />
+                      ))}
+                    </div>
+
+                    {/* Pagination bar */}
+                    {totalPages > 1 && (
+                      <nav
+                        aria-label="案例分页导航"
+                        className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[#e2dcd0] bg-white px-4 py-3 text-xs text-[#545963] shadow-2xs"
+                      >
+                        <span className="font-mono-legal">
+                          第 {safePage} / {totalPages} 页 · 每页 {PAGE_SIZE} 案（共 {filteredCases.length} 案）
+                        </span>
+
+                        <div className="flex flex-wrap items-center gap-1.5">
+                          <button
+                            type="button"
+                            disabled={safePage <= 1}
+                            onClick={() => {
+                              setCurrentPage((p) => Math.max(1, p - 1))
+                              window.scrollTo({ top: 0, behavior: 'smooth' })
+                            }}
+                            className="inline-flex items-center gap-1 rounded-md border border-[#d9d2c5] bg-[#faf8f4] px-2.5 py-1 font-medium text-[#1c1f24] transition hover:border-[#1c3557] disabled:cursor-not-allowed disabled:opacity-45"
+                          >
+                            <ChevronLeft className="h-3.5 w-3.5" />
+                            <span>上一页</span>
+                          </button>
+
+                          {Array.from({ length: totalPages }, (_, idx) => idx + 1).map((pg) => (
+                            <button
+                              key={pg}
+                              type="button"
+                              onClick={() => {
+                                setCurrentPage(pg)
+                                window.scrollTo({ top: 0, behavior: 'smooth' })
+                              }}
+                              className={`min-w-[30px] rounded-md border px-2 py-1 font-mono-legal font-semibold transition ${
+                                pg === safePage
+                                  ? 'border-[#1c3557] bg-[#1c3557] text-white'
+                                  : 'border-[#ded8cc] bg-white text-[#464c56] hover:border-[#1c3557]'
+                              }`}
+                            >
+                              {pg}
+                            </button>
+                          ))}
+
+                          <button
+                            type="button"
+                            disabled={safePage >= totalPages}
+                            onClick={() => {
+                              setCurrentPage((p) => Math.min(totalPages, p + 1))
+                              window.scrollTo({ top: 0, behavior: 'smooth' })
+                            }}
+                            className="inline-flex items-center gap-1 rounded-md border border-[#d9d2c5] bg-[#faf8f4] px-2.5 py-1 font-medium text-[#1c1f24] transition hover:border-[#1c3557] disabled:cursor-not-allowed disabled:opacity-45"
+                          >
+                            <span>下一页</span>
+                            <ChevronRight className="h-3.5 w-3.5" />
+                          </button>
+                        </div>
+                      </nav>
+                    )}
+                  </>
+                )}
+              </>
             )}
           </div>
         )}

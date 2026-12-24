@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-12-24T08:53:51Z",
+  "total_pdfs": 144,
+  "total_pages": 5362,
+  "total_bytes": 11185185,
+  "shards": [
+    {
+      "term": "2026",
+      "part": 1,
+      "parts": 1,
+      "file": "term_2026.json",
+      "cases": 3,
+      "pages": 38,
+      "bytes": 69890
+    },
+    {
+      "term": "2025",
+      "part": 1,
+      "parts": 2,
+      "file": "term_2025_p1.json",
+      "cases": 38,
+      "pages": 1636,
+      "bytes": 3482389
+    },
+    {
+      "term": "2025",
+      "part": 2,
+      "parts": 2,
+      "file": "term_2025_p2.json",
+      "cases": 36,
+      "pages": 1136,
+      "bytes": 2338872
+    },
+    {
+      "term": "2024",
+      "part": 1,
+      "parts": 2,
+      "file": "term_2024_p1.json",
+      "cases": 38,
+      "pages": 1662,
+      "bytes": 3463096
+    },
+    {
+      "term": "2024",
+      "part": 2,
+      "parts": 2,
+      "file": "term_2024_p2.json",
+      "cases": 29,
+      "pages": 890,
+      "bytes": 1830938
+    }
+  ]
+}

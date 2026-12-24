@@ -759,17 +759,42 @@ def extract_order_pdf_highlights(pdf_path: Path, order_type: str) -> tuple[str, 
 
     highlights: list[str] = []
     # Capture docket entries appearing near the top (granted / summary dispositions / misc orders)
-    docket_pat = re.compile(r"^(\d{2}[A-Z]?\d*-\d+|\d{2}A\d+|No\.\s*\d{2}[A-Z]?-\d+)\s+(.+)$")
-    for ln in lines[:80]:
+    docket_pat = re.compile(r"^(\d{2}[A-Z]?\d*-\d+|\d{2}A\d+|No\.\s*\d{2}[A-Z]?-\d+)\s*[\)\]\.,;:]?\s+(.+)$")
+    for ln in lines[:90]:
         m = docket_pat.match(ln)
         if m:
-            entry = f"{m.group(1)} {m.group(2)}"
+            rest = re.sub(r"^[\)\]\s]+", "", m.group(2)).strip()
+            rest = re.sub(r"\s*\)\s+", " ", rest)
+            if not rest or len(rest) < 3:
+                continue
+            entry = f"{m.group(1)} {rest}"
             if len(entry) > 110:
-                entry = entry[:107].rstrip() + "..."
+                entry = entry[:107].rsplit(" ", 1)[0].rstrip(" ,;:") + "..."
             if entry not in highlights:
                 highlights.append(entry)
         if len(highlights) >= 5:
             break
+
+    def clean_truncate_snippet(raw_text: str, max_len: int = 280) -> str:
+        # Remove stray consolidation right-parentheses like "26-96 ) " or "26-201 )"
+        cleaned = re.sub(r"(\b\d{2}[A-Z]?\d*-\d+)\s*\)+", r"\1", raw_text)
+        cleaned = re.sub(r"(?<!\()\s*\)\s+", " ", cleaned)
+        cleaned = re.sub(r"\s+", " ", cleaned).strip()
+        if not cleaned:
+            return ""
+        if len(cleaned) <= max_len:
+            # If text still appears truncated mid-phrase (no terminal punctuation), add ellipsis
+            if cleaned[-1] not in ".!?)":
+                cleaned = cleaned.rstrip(" ,;:-") + "..."
+            return cleaned
+        # Prefer ending cleanly at a full sentence boundary before max_len
+        window = cleaned[:max_len]
+        last_sent = max(window.rfind(". "), window.rfind("? "), window.rfind("! "))
+        if last_sent >= int(max_len * 0.45):
+            return window[: last_sent + 1].strip()
+        # Otherwise truncate cleanly at a word boundary and append ellipsis
+        cut = window.rsplit(" ", 1)[0].rstrip(" ,;:-(")
+        return (cut or window[: max_len - 3]).strip() + "..."
 
     if order_type == "order_list":
         if sections:
@@ -777,20 +802,105 @@ def extract_order_pdf_highlights(pdf_path: Path, order_type: str) -> tuple[str, 
         else:
             summary = f"Official Order List ({len(reader.pages)} pages) including certiorari & pending docket actions."
     else:
-        # For a Miscellaneous Order, pull the first meaningful body snippet
+        # For a Miscellaneous Order, gather up to 16 meaningful body lines so sentences stay intact
         body_lines = [
             ln
             for ln in lines
             if not ln.startswith("(ORDER LIST")
             and not re.match(r"^(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY),", ln.upper())
             and not ln.startswith("SUPREME COURT")
+            and not re.fullmatch(r"-\s*\d+\s*-", ln)
+            and not re.fullmatch(r"\d+", ln)
         ]
-        snippet = " ".join(body_lines[:4])
-        if len(snippet) > 260:
-            snippet = snippet[:257].rstrip() + "..."
+        raw_snippet = " ".join(body_lines[:16])
+        snippet = clean_truncate_snippet(raw_snippet, max_len=280)
         summary = snippet or f"Miscellaneous Order ({len(reader.pages)} pages)."
 
     return summary, highlights
+
+
+def fetch_scotus_qp_text(client: PoliteHttpClient, docket: str) -> dict[str, str] | None:
+    """
+    Fetch official Question Presented PDF from supremecourt.gov/qp/{yy}-{num:05d}qp.pdf
+    for newly granted pending cases not yet populated in Oyez.
+    """
+    m = re.fullmatch(r"(\d{2})-(\d+)", docket.strip())
+    if not m:
+        return None
+    yy, num = m.group(1), int(m.group(2))
+    url = f"{SCOTUS_BASE}/qp/{yy}-{num:05d}qp.pdf"
+    try:
+        client._throttle(url)
+        resp = client.session.get(url, timeout=client.timeout)
+        if resp.status_code != 200 or len(resp.content) < 512:
+            return None
+        import io
+        reader = PdfReader(io.BytesIO(resp.content))
+        raw = "\n".join((pg.extract_text() or "") for pg in reader.pages)
+    except Exception as exc:
+        logger.debug("QP PDF unavailable for %s: %s", docket, exc)
+        return None
+
+    text = re.sub(r"-\s*\n\s*", "", raw)
+    qp_match = re.search(r"QUESTION(?:S)?\s+PRESENTED:\s*([\s\S]+?)(?:LOWER COURT CASE NUMBER:|$)", text, re.I)
+    question = ""
+    if qp_match:
+        q_raw = qp_match.group(1).strip()
+        q_clean = re.sub(r"[ \t]+", " ", re.sub(r"\n(?![0-9]+\.)", " ", q_raw))
+        question = re.sub(r"\s+", " ", q_clean).strip()
+
+    below_match = re.search(r"DECISION BELOW:\s*(.+)", text, re.I)
+    consol_match = re.search(r"CONSOLIDATED WITH\s+([^\n]+)", text, re.I)
+    meta_notes = []
+    if below_match:
+        meta_notes.append(f"Decision below: {below_match.group(1).strip()}.")
+    if consol_match:
+        meta_notes.append(f"Consolidated with {consol_match.group(1).strip()}.")
+    return {
+        "question": question,
+        "description": " ".join(meta_notes).strip(),
+        "qp_url": url,
+    }
+
+
+def fetch_oral_argument_links(client: PoliteHttpClient, term_full: str) -> dict[str, dict[str, str]]:
+    """
+    Scrape official SCOTUS Oral Argument Transcript PDF and Audio page links
+    for a given 4-digit term (e.g. '2026').
+    """
+    result: dict[str, dict[str, str]] = {}
+    # 1. Transcripts index
+    t_url = f"{SCOTUS_BASE}/oral_arguments/argument_transcript/{term_full}"
+    try:
+        html = client.get_text(t_url)
+        soup = BeautifulSoup(html, "html.parser")
+        for a in soup.find_all("a", href=True):
+            href = a["href"].strip()
+            if "argument_transcripts/" in href and href.lower().endswith(".pdf"):
+                docket = a.get_text(strip=True)
+                if re.match(r"^\d{2}[A-Z]?-\d+$", docket):
+                    full_href = urljoin(t_url + "/", href)
+                    result.setdefault(docket, {})["transcript_url"] = full_href
+    except Exception as exc:
+        logger.debug("Transcript index unavailable for OT %s: %s", term_full, exc)
+
+    # 2. Audio index
+    a_url = f"{SCOTUS_BASE}/oral_arguments/argument_audio/{term_full}"
+    try:
+        html = client.get_text(a_url)
+        soup = BeautifulSoup(html, "html.parser")
+        for a in soup.find_all("a", href=True):
+            href = a["href"].strip()
+            if "/audio/" in href:
+                docket = a.get_text(strip=True)
+                if re.match(r"^\d{2}[A-Z]?-\d+$", docket):
+                    full_href = urljoin(a_url + "/", href)
+                    result.setdefault(docket, {})["audio_url"] = full_href
+    except Exception as exc:
+        logger.debug("Audio index unavailable for OT %s: %s", term_full, exc)
+
+    logger.info("Indexed %d oral argument links for OT %s", len(result), term_full)
+    return result
 
 
 def fetch_granted_noted_list(client: PoliteHttpClient, term_yy: str, force_pdf: bool = False) -> tuple[list[dict[str, Any]], dict[str, Any] | None]:
@@ -1015,6 +1125,17 @@ def parse_oyez_detail(detail: dict[str, Any]) -> dict[str, Any]:
         page = cit.get("page") or "___"
         citation_str = f"{cit['volume']} U.S. {page}"
 
+    oyez_audio_entries = []
+    for oa in detail.get("oral_argument_audio") or []:
+        if isinstance(oa, dict) and not oa.get("unavailable"):
+            oyez_audio_entries.append(
+                {
+                    "title": oa.get("title") or "Oral Argument",
+                    "oyez_url": f"https://www.oyez.org/cases/{detail.get('term')}/{detail.get('docket_number')}",
+                    "media_id": oa.get("id"),
+                }
+            )
+
     return {
         "name": detail.get("name"),
         "additional_docket_numbers": detail.get("additional_docket_numbers") or [],
@@ -1028,6 +1149,7 @@ def parse_oyez_detail(detail: dict[str, Any]) -> dict[str, Any]:
         "conclusion": clean_html_to_text(detail.get("conclusion")),
         "decision": decision_obj,
         "citation": citation_str,
+        "oral_argument_audio": oyez_audio_entries,
         "oyez_api_url": detail.get("href"),
         "oyez_url": f"https://www.oyez.org/cases/{detail.get('term')}/{detail.get('docket_number')}",
         "justia_url": detail.get("justia_url"),
@@ -1114,10 +1236,12 @@ def sync(args: argparse.Namespace) -> bool:
         "cases_changed": 0,
     }
 
-    # 1. Fetch Oyez term indexes first (1 request per term -> fast lookup table)
+    # 1. Fetch Oyez term indexes & SCOTUS oral argument links (fast lookup tables)
     oyez_indexes: dict[str, dict[str, dict[str, Any]]] = {}
+    oral_arg_indexes: dict[str, dict[str, dict[str, str]]] = {}
     for term_full in terms_full:
         oyez_indexes[term_full] = fetch_oyez_term_index(client, term_full)
+        oral_arg_indexes[term_full] = fetch_oral_argument_links(client, term_full)
 
     # 2. Fetch Slip Opinions across target terms
     all_slip_opinions: list[dict[str, Any]] = []
@@ -1272,7 +1396,25 @@ def sync(args: argparse.Namespace) -> bool:
                 "filename": pdf_filename,
                 "size_bytes": pdf_size,
                 "downloaded": pdf_ok,
+                "sections": prev_pdf.get("sections") or [],
             },
+            "oral_arguments": (
+                {
+                    "transcript_url": (oral_arg_indexes.get(term, {}).get(docket) or {}).get("transcript_url")
+                    or (base.get("oral_arguments") or {}).get("transcript_url"),
+                    "audio_url": (oral_arg_indexes.get(term, {}).get(docket) or {}).get("audio_url")
+                    or (base.get("oral_arguments") or {}).get("audio_url"),
+                    "oyez_audio": oyez_data.get("oral_argument_audio")
+                    or (base.get("oral_arguments") or {}).get("oyez_audio")
+                    or [],
+                }
+                if (
+                    oral_arg_indexes.get(term, {}).get(docket)
+                    or oyez_data.get("oral_argument_audio")
+                    or base.get("oral_arguments")
+                )
+                else None
+            ),
             "sources": {
                 "scotus_slip_url": op["scotus_slip_url"],
                 "oyez_url": oyez_data.get("oyez_url") or (base.get("sources") or {}).get("oyez_url"),
@@ -1373,6 +1515,27 @@ def sync(args: argparse.Namespace) -> bool:
                     logger.warning("Oyez detail failed for pending %s (%s): %s", docket, term, exc)
 
             base = dict(prev) if prev else {}
+            qp_data = {}
+            if not (oyez_data.get("question") or base.get("question")):
+                qp_res = fetch_scotus_qp_text(client, docket)
+                if qp_res:
+                    qp_data = qp_res
+                    logger.info("Enriched Question Presented from SCOTUS QP PDF: %s", docket)
+
+            scotus_oa = oral_arg_indexes.get(term, {}).get(docket) or {}
+            oyez_oa = oyez_data.get("oral_argument_audio") or (base.get("oral_arguments") or {}).get("oyez_audio") or []
+            oral_args_obj = (
+                {
+                    "transcript_url": scotus_oa.get("transcript_url")
+                    or (base.get("oral_arguments") or {}).get("transcript_url"),
+                    "audio_url": scotus_oa.get("audio_url")
+                    or (base.get("oral_arguments") or {}).get("audio_url"),
+                    "oyez_audio": oyez_oa,
+                }
+                if (scotus_oa or oyez_oa or base.get("oral_arguments"))
+                else None
+            )
+
             case_obj = {
                 "id": case_id,
                 "term": term,
@@ -1393,14 +1556,15 @@ def sync(args: argparse.Namespace) -> bool:
                 "argued_date": g.get("argued_date") or oyez_data.get("argued_date") or base.get("argued_date"),
                 "decided_date": None,
                 "holding_summary": g.get("result_note") or base.get("holding_summary") or "",
-                "description": oyez_data.get("description") or base.get("description") or "",
+                "description": oyez_data.get("description") or qp_data.get("description") or base.get("description") or "",
                 "facts": oyez_data.get("facts") or base.get("facts") or "",
-                "question": oyez_data.get("question") or base.get("question") or "",
+                "question": oyez_data.get("question") or qp_data.get("question") or base.get("question") or "",
                 "conclusion": oyez_data.get("conclusion") or base.get("conclusion") or "",
                 "decision": base.get("decision"),
                 "pdf": base.get("pdf"),
+                "oral_arguments": oral_args_obj,
                 "sources": {
-                    "scotus_slip_url": f"{SCOTUS_BASE}/orders/grantednotedlists.aspx",
+                    "scotus_slip_url": qp_data.get("qp_url") or f"{SCOTUS_BASE}/orders/grantednotedlists.aspx",
                     "oyez_url": oyez_data.get("oyez_url") or (base.get("sources") or {}).get("oyez_url"),
                     "oyez_api_url": oyez_data.get("oyez_api_url") or (base.get("sources") or {}).get("oyez_api_url"),
                     "justia_url": oyez_data.get("justia_url") or (base.get("sources") or {}).get("justia_url"),
@@ -1469,7 +1633,7 @@ def sync(args: argparse.Namespace) -> bool:
 
         summary = (prev_upd or {}).get("summary") or ""
         highlights = (prev_upd or {}).get("highlights") or []
-        if pdf_ok and (not summary or args.force_pdfs):
+        if pdf_ok:
             summary, highlights = extract_order_pdf_highlights(pdf_dest, ord_item["type"])
 
         subtitle_map = {
@@ -1556,6 +1720,18 @@ def sync(args: argparse.Namespace) -> bool:
 
     atomic_write_json(DATA_DIR / "cases.json", cases_payload)
     atomic_write_json(DATA_DIR / "updates.json", updates_payload)
+
+    # Automatically rebuild PyMuPDF TOC anchors & sharded full-text PDF index when new PDFs arrive
+    if stats["pdfs_downloaded"] > 0 or not (DATA_DIR / "pdf_index" / "manifest.json").exists():
+        try:
+            import index_pdfs as _index_pdfs
+
+            logger.info("Refreshing PyMuPDF TOC anchors and sharded PDF full-text index...")
+            _index_pdfs.main()
+            data_changed = True
+        except Exception as exc:
+            logger.warning("Skipping automatic PDF indexing (%s)", exc)
+
     atomic_write_json(
         DATA_DIR / "sync_state.json",
         {

@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import {
   ArrowLeft,
   Calendar,
@@ -10,11 +10,16 @@ import {
   BookOpen,
   Scale,
   Tag,
+  Copy,
+  Check,
+  Mic,
+  MessageSquareQuote,
 } from 'lucide-react'
 import VoteBreakdown, { hasPartialDecision } from './VoteBreakdown'
 import PdfViewer from './PdfViewer'
 import { formatDate, getStatusMeta, splitParagraphs } from '../utils/formatters'
 import { formatAuthorLabel } from '../utils/justices'
+import { formatBluebookCitation, formatChineseLegalCitation } from '../utils/citations'
 
 function ReadingSection({ titleZh, titleEn, text, accent = 'navy' }) {
   const paragraphs = splitParagraphs(text)
@@ -40,8 +45,29 @@ function ReadingSection({ titleZh, titleEn, text, accent = 'navy' }) {
   )
 }
 
-export default function CaseDetail({ caseItem, onBack }) {
+function getSeparateBadgeClass(typeStr) {
+  const t = (typeStr || '').toLowerCase()
+  if (t.includes('部分') || (t.includes('协同') && t.includes('异议'))) {
+    return 'bg-amber-100 text-amber-900 border-amber-300'
+  }
+  if (t.includes('异议') || t.includes('dissent')) {
+    return 'bg-[#8c1d24]/10 text-[#8c1d24] border-[#8c1d24]/25'
+  }
+  return 'bg-[#2b6b7a]/12 text-[#1f525e] border-[#2b6b7a]/25'
+}
+
+export default function CaseDetail({ caseItem, initialPdfPage = null, onBack }) {
   const [langMode, setLangMode] = useState('bilingual') // 'bilingual' | 'zh' | 'en'
+  const [copiedType, setCopiedType] = useState(null) // 'bluebook' | 'zh' | null
+
+  useEffect(() => {
+    if (initialPdfPage && caseItem?.pdf?.downloaded) {
+      const timer = setTimeout(() => {
+        document.getElementById('pdf-reader')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+      }, 120)
+      return () => clearTimeout(timer)
+    }
+  }, [caseItem?.id, initialPdfPage])
 
   if (!caseItem) {
     return (
@@ -64,6 +90,40 @@ export default function CaseDetail({ caseItem, onBack }) {
   const hasPdf = Boolean(caseItem.pdf?.downloaded && caseItem.pdf?.local_path)
   const showEnSections = !hasZh || langMode !== 'zh'
   const isPartial = hasPartialDecision(caseItem.decision)
+  const separateOpinions = caseItem.summary_zh?.separate_opinions_zh || []
+
+  const bluebookCit = formatBluebookCitation(caseItem)
+  const zhCit = formatChineseLegalCitation(caseItem)
+
+  const handleCopyCitation = async (type, text) => {
+    try {
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(text)
+      } else {
+        const ta = document.createElement('textarea')
+        ta.value = text
+        ta.style.position = 'fixed'
+        ta.style.opacity = '0'
+        document.body.appendChild(ta)
+        ta.select()
+        document.execCommand('copy')
+        document.body.removeChild(ta)
+      }
+      setCopiedType(type)
+      setTimeout(() => setCopiedType((cur) => (cur === type ? null : cur)), 2000)
+    } catch {
+      // Fallback ignored cleanly
+    }
+  }
+
+  const scrollToPdf = () => {
+    document.getElementById('pdf-reader')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  }
+
+  const oralArgs = caseItem.oral_arguments || null
+  const hasOralArgs = Boolean(
+    oralArgs && (oralArgs.transcript_url || oralArgs.audio_url || (oralArgs.oyez_audio && oralArgs.oyez_audio.length > 0))
+  )
 
   return (
     <div className="mx-auto max-w-5xl space-y-6">
@@ -79,13 +139,14 @@ export default function CaseDetail({ caseItem, onBack }) {
         </button>
 
         {hasPdf && (
-          <a
-            href="#pdf-reader"
+          <button
+            type="button"
+            onClick={scrollToPdf}
             className="inline-flex items-center gap-1.5 rounded-lg bg-[#8c1d24] px-3.5 py-1.5 text-xs font-semibold text-white shadow-2xs transition hover:bg-[#70161c]"
           >
             <FileText className="h-3.5 w-3.5" />
             <span>直达本地判决书 PDF</span>
-          </a>
+          </button>
         )}
       </div>
 
@@ -130,8 +191,50 @@ export default function CaseDetail({ caseItem, onBack }) {
           <p className="mt-2 text-lg font-medium text-[#464c56]">{caseItem.summary_zh.title_zh}</p>
         )}
 
+        {/* One-Click Formal Citation Copy Bar */}
+        <div className="mt-4 flex flex-wrap items-center gap-2 rounded-xl border border-[#ebe6dc] bg-[#faf8f4] px-3.5 py-2.5 text-xs">
+          <span className="font-semibold text-[#545963]">规范引注一键复制：</span>
+          <button
+            type="button"
+            onClick={() => handleCopyCitation('bluebook', bluebookCit)}
+            title={bluebookCit}
+            className="inline-flex items-center gap-1.5 rounded-md border border-[#d9d2c5] bg-white px-2.5 py-1 font-medium text-[#1c3557] transition hover:border-[#1c3557]"
+          >
+            {copiedType === 'bluebook' ? (
+              <>
+                <Check className="h-3.5 w-3.5 text-[#2c5e3b]" />
+                <span className="text-[#2c5e3b]">已复制 Bluebook 引注</span>
+              </>
+            ) : (
+              <>
+                <Copy className="h-3.5 w-3.5" />
+                <span>Bluebook 英文引注</span>
+              </>
+            )}
+          </button>
+
+          <button
+            type="button"
+            onClick={() => handleCopyCitation('zh', zhCit)}
+            title={zhCit}
+            className="inline-flex items-center gap-1.5 rounded-md border border-[#d9d2c5] bg-white px-2.5 py-1 font-medium text-[#8c1d24] transition hover:border-[#8c1d24]"
+          >
+            {copiedType === 'zh' ? (
+              <>
+                <Check className="h-3.5 w-3.5 text-[#2c5e3b]" />
+                <span className="text-[#2c5e3b]">已复制中文法学引注</span>
+              </>
+            ) : (
+              <>
+                <Copy className="h-3.5 w-3.5" />
+                <span>《法学引注手册》中文引注</span>
+              </>
+            )}
+          </button>
+        </div>
+
         {/* Structured metadata grid */}
-        <dl className="mt-6 grid gap-3 border-t border-[#efeae0] pt-5 text-sm sm:grid-cols-2 lg:grid-cols-4">
+        <dl className="mt-5 grid gap-3 border-t border-[#efeae0] pt-5 text-sm sm:grid-cols-2 lg:grid-cols-4">
           <div className="rounded-lg bg-[#faf8f4] p-3">
             <dt className="flex items-center gap-1.5 text-xs text-[#656b76]">
               <Gavel className="h-3.5 w-3.5 text-[#8c1d24]" />
@@ -181,6 +284,56 @@ export default function CaseDetail({ caseItem, onBack }) {
             </dd>
           </div>
         </dl>
+
+        {/* Oral Argument Transcript & Audio direct access (especially valuable for Pending cases) */}
+        {hasOralArgs && (
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[#1c3557]/20 bg-[#1c3557]/[0.04] px-4 py-3 text-xs">
+            <div className="flex items-center gap-2 font-semibold text-[#1c3557]">
+              <Mic className="h-4 w-4 text-[#8c1d24]" />
+              <span>
+                口头辩论实录 (Oral Argument
+                {caseItem.argued_date ? ` · ${formatDate(caseItem.argued_date)}` : ''})
+              </span>
+            </div>
+            <div className="flex flex-wrap items-center gap-2">
+              {oralArgs.transcript_url && (
+                <a
+                  href={oralArgs.transcript_url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 rounded-md border border-[#1c3557]/30 bg-white px-2.5 py-1 font-medium text-[#1c3557] transition hover:bg-[#1c3557] hover:text-white"
+                >
+                  <FileText className="h-3.5 w-3.5" />
+                  <span>官方庭审文字实录 (Transcript PDF)</span>
+                  <ExternalLink className="h-3 w-3" />
+                </a>
+              )}
+              {oralArgs.audio_url && (
+                <a
+                  href={oralArgs.audio_url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 rounded-md border border-[#d6cfc0] bg-white px-2.5 py-1 font-medium text-[#1c1f24] transition hover:border-[#1c3557] hover:text-[#1c3557]"
+                >
+                  <Mic className="h-3.5 w-3.5 text-[#8c1d24]" />
+                  <span>官网庭审录音 (SCOTUS Audio)</span>
+                  <ExternalLink className="h-3 w-3" />
+                </a>
+              )}
+              {oralArgs.oyez_audio?.length > 0 && (
+                <a
+                  href={oralArgs.oyez_audio[0].oyez_url || caseItem.sources?.oyez_url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 rounded-md border border-[#d6cfc0] bg-white px-2.5 py-1 font-medium text-[#1c1f24] transition hover:border-[#1c3557] hover:text-[#1c3557]"
+                >
+                  <span>Oyez 同步字幕录音</span>
+                  <ExternalLink className="h-3 w-3" />
+                </a>
+              )}
+            </div>
+          </div>
+        )}
 
         {/* Official 1-sentence Holding Summary callout */}
         {caseItem.holding_summary && (
@@ -259,6 +412,45 @@ export default function CaseDetail({ caseItem, onBack }) {
                   </ul>
                 </div>
               )}
+
+              {/* Separate Concurring / Partial / Dissenting Opinions Clash */}
+              {separateOpinions.length > 0 && (
+                <div className="rounded-xl bg-white/90 p-4 ring-1 ring-[#e2d4b7] md:col-span-2">
+                  <div className="flex items-center gap-1.5">
+                    <MessageSquareQuote className="h-4 w-4 text-[#8c1d24]" />
+                    <h3 className="text-xs font-bold tracking-wide text-[#8c1d24] uppercase">
+                      协同与异议意见交锋 ({separateOpinions.length})
+                    </h3>
+                  </div>
+                  <div className="mt-3 space-y-2.5">
+                    {separateOpinions.map((op, i) => {
+                      const isObj = typeof op === 'object' && op !== null
+                      const justice = isObj ? op.justice : '单独意见'
+                      const opType = isObj ? op.type : '协同/异议'
+                      const summaryText = isObj ? op.summary : String(op)
+                      return (
+                        <div
+                          key={i}
+                          className="rounded-lg border border-[#ede6d6] bg-[#fdfbf5] px-3.5 py-2.5 text-sm leading-relaxed text-[#262b33]"
+                        >
+                          <div className="mb-1 flex flex-wrap items-center gap-2">
+                            <span className="font-semibold text-[#1c1f24]">{justice}</span>
+                            <span
+                              className={`rounded-full border px-2 py-0.5 text-[11px] font-medium ${getSeparateBadgeClass(
+                                opType
+                              )}`}
+                            >
+                              {opType}
+                            </span>
+                          </div>
+                          <p className="text-[13.5px] leading-[1.75] text-[#333842]">{summaryText}</p>
+                        </div>
+                      )
+                    })}
+                  </div>
+                </div>
+              )}
+
               {caseItem.summary_zh.significance_zh && (
                 <div className="rounded-xl bg-white/85 p-4 ring-1 ring-[#ebe3ce] md:col-span-2">
                   <h3 className="text-xs font-bold tracking-wide text-[#7d5a16] uppercase">法学意义简评</h3>
@@ -317,6 +509,9 @@ export default function CaseDetail({ caseItem, onBack }) {
           sourceUrl={caseItem.pdf?.source_url}
           filename={caseItem.pdf?.filename}
           sizeBytes={caseItem.pdf?.size_bytes}
+          sections={caseItem.pdf?.sections || []}
+          pageCount={caseItem.pdf?.page_count || null}
+          initialPage={initialPdfPage}
         />
       </section>
 
@@ -344,6 +539,17 @@ export default function CaseDetail({ caseItem, onBack }) {
                 className="inline-flex items-center gap-1 text-[#1c3557] hover:underline"
               >
                 <span>Oyez 档案</span>
+                <ExternalLink className="h-3 w-3" />
+              </a>
+            )}
+            {oralArgs?.transcript_url && (
+              <a
+                href={oralArgs.transcript_url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-[#1c3557] hover:underline"
+              >
+                <span>庭审实录 PDF</span>
                 <ExternalLink className="h-3 w-3" />
               </a>
             )}

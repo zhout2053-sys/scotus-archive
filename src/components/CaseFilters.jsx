@@ -1,5 +1,5 @@
 import React from 'react'
-import { SlidersHorizontal, RotateCcw, FileText, Scale, CheckCircle2 } from 'lucide-react'
+import { SlidersHorizontal, RotateCcw, FileText, Scale, CheckCircle2, Gavel } from 'lucide-react'
 import { formatAuthorLabel } from '../utils/justices'
 
 export default function CaseFilters({
@@ -12,6 +12,8 @@ export default function CaseFilters({
   onStatusChange,
   selectedAuthor,
   onAuthorChange,
+  justiceRole,
+  onJusticeRoleChange,
   selectedIssueArea,
   onIssueAreaChange,
   sortBy,
@@ -84,11 +86,11 @@ export default function CaseFilters({
         </label>
 
         <label className="block">
-          <span className="mb-1 block text-xs font-medium text-[#545963]">主笔大法官 (Author)</span>
+          <span className="mb-1 block text-xs font-medium text-[#545963]">大法官 (含多数/协同/异议)</span>
           <select
             value={selectedAuthor}
             onChange={(e) => onAuthorChange(e.target.value)}
-            aria-label="按主笔大法官筛选"
+            aria-label="按大法官筛选"
             className="w-full rounded-lg border border-[#d9d2c5] bg-[#faf8f4] px-3 py-2 text-sm text-[#1c1f24] focus:border-[#1c3557] focus:bg-white focus:outline-none"
           >
             <option value="all">全部大法官</option>
@@ -132,6 +134,35 @@ export default function CaseFilters({
           </select>
         </label>
       </div>
+
+      {/* Justice opinion role sub-bar (visible when a specific Justice is selected) */}
+      {selectedAuthor !== 'all' && selectedAuthor !== 'Per Curiam' && selectedAuthor !== 'Decree' && (
+        <div className="mt-3 flex flex-wrap items-center gap-1.5 rounded-lg border border-[#e6e1d6] bg-[#faf8f4] px-3 py-2 text-xs">
+          <span className="inline-flex items-center gap-1 font-medium text-[#545963]">
+            <Gavel className="h-3.5 w-3.5 text-[#8c1d24]" />
+            <span>该大法官撰写范围：</span>
+          </span>
+          {[
+            { id: 'all_written', label: '全部参与撰写（多数+协同+异议）' },
+            { id: 'majority', label: '仅主笔多数意见' },
+            { id: 'concurrence', label: '撰写协同意见' },
+            { id: 'dissent', label: '撰写异议意见' },
+          ].map((opt) => (
+            <button
+              key={opt.id}
+              type="button"
+              onClick={() => onJusticeRoleChange(opt.id)}
+              className={`rounded-full border px-2.5 py-0.5 font-medium transition ${
+                justiceRole === opt.id
+                  ? 'border-[#1c3557] bg-[#1c3557] text-white'
+                  : 'border-[#d9d2c5] bg-white text-[#464c56] hover:border-[#1c3557]/50'
+              }`}
+            >
+              {opt.label}
+            </button>
+          ))}
+        </div>
+      )}
 
       {/* Research quick toggle pills */}
       <div className="mt-3.5 flex flex-wrap items-center gap-2">

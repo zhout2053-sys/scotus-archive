@@ -46,6 +46,8 @@ export default function PdfQuickModal({ pdfDoc, onClose }) {
             sourceUrl={pdfDoc.sourceUrl}
             filename={pdfDoc.filename}
             sizeBytes={pdfDoc.sizeBytes}
+            sections={pdfDoc.sections || []}
+            pageCount={pdfDoc.pageCount || null}
             heightClass="h-[74vh] min-h-[460px]"
           />
         </div>
