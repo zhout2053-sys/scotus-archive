@@ -1,12 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T10:40:28Z",
+    "generated_at": "2026-12-24T10:54:18Z",
     "terms": [
       "2026",
       "2025",
       "2024"
     ],
     "total_cases": 194,
+    "recent_cases_count": 186,
+    "landmark_count": 8,
     "decided_count": 152,
     "pending_count": 41,
     "dismissed_count": 1,
@@ -34,13 +36,7 @@
         "local_path": "pdfs/granted_noted/24grantednotedlist.pdf",
         "size_bytes": 373569
       }
-    ],
-    "pdf_indexed_count": 152,
-    "pdf_total_pages": 6313,
-    "recent_cases_count": 186,
-    "landmark_count": 8,
-    "precedents_indexed_count": 1548,
-    "authorities_indexed_count": 416
+    ]
   },
   "cases": [
     {
@@ -972,8 +968,7 @@
             "page": 16,
             "justice": "Barrett"
           }
-        ],
-        "page_count": 22
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-459_i425.pdf",
@@ -1008,13 +1003,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-24T07:38:32Z",
-      "updated_at": "2026-12-24T07:38:33Z",
-      "fingerprint": "4e12b24b98492f29",
-      "issue_areas": [
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "联邦民事程序、管辖权与仲裁",
       "citations": {
         "precedents": [
           {
@@ -1132,7 +1120,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-24T07:38:32Z",
+      "updated_at": "2026-12-24T07:38:33Z",
+      "fingerprint": "4e12b24b98492f29",
+      "issue_areas": [
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "联邦民事程序、管辖权与仲裁"
     },
     {
       "id": "2026-25-1017",
@@ -1847,8 +1844,7 @@
             "page": 2,
             "justice": null
           }
-        ],
-        "page_count": 8
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -1872,14 +1868,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": null,
-      "updated_at": "2026-12-06T06:49:19Z",
-      "fingerprint": "4fa29bf2107be719",
-      "issue_areas": [
-        "移民法与国家安全",
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "移民法与国家安全",
       "citations": {
         "precedents": [
           {
@@ -1969,7 +1957,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": null,
+      "updated_at": "2026-12-06T06:49:19Z",
+      "fingerprint": "4fa29bf2107be719",
+      "issue_areas": [
+        "移民法与国家安全",
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "移民法与国家安全"
     },
     {
       "id": "2026-25-159",
@@ -2429,8 +2427,7 @@
         "filename": "2026_610us1r01_gebh.pdf",
         "size_bytes": 225114,
         "downloaded": true,
-        "sections": [],
-        "page_count": 8
+        "sections": []
       },
       "oral_arguments": null,
       "sources": {
@@ -2454,13 +2451,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": null,
-      "updated_at": "2026-12-06T06:49:20Z",
-      "fingerprint": "4fb6f00159ad18a2",
-      "issue_areas": [
-        "权力分立与行政法"
-      ],
-      "issue_area": "权力分立与行政法",
       "citations": {
         "precedents": [
           {
@@ -2563,7 +2553,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": null,
+      "updated_at": "2026-12-06T06:49:20Z",
+      "fingerprint": "4fb6f00159ad18a2",
+      "issue_areas": [
+        "权力分立与行政法"
+      ],
+      "issue_area": "权力分立与行政法"
     },
     {
       "id": "2026-25-417",
@@ -3273,8 +3272,7 @@
             "page": 2,
             "justice": null
           }
-        ],
-        "page_count": 7
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -3298,13 +3296,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": null,
-      "updated_at": "2026-12-06T06:49:21Z",
-      "fingerprint": "3d7f71c3f8cda5b0",
-      "issue_areas": [
-        "选举法、枪支与宪法第二修正案"
-      ],
-      "issue_area": "选举法、枪支与宪法第二修正案",
       "citations": {
         "precedents": [
           {
@@ -3366,7 +3357,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": null,
+      "updated_at": "2026-12-06T06:49:21Z",
+      "fingerprint": "3d7f71c3f8cda5b0",
+      "issue_areas": [
+        "选举法、枪支与宪法第二修正案"
+      ],
+      "issue_area": "选举法、枪支与宪法第二修正案"
     },
     {
       "id": "2025-26A308",
@@ -3412,8 +3412,7 @@
             "page": 9,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 21
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -3443,13 +3442,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": null,
-      "updated_at": "2026-12-06T06:49:22Z",
-      "fingerprint": "97a766de6fc5cd3d",
-      "issue_areas": [
-        "移民法与国家安全"
-      ],
-      "issue_area": "移民法与国家安全",
       "citations": {
         "precedents": [
           {
@@ -3649,7 +3641,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": null,
+      "updated_at": "2026-12-06T06:49:22Z",
+      "fingerprint": "97a766de6fc5cd3d",
+      "issue_areas": [
+        "移民法与国家安全"
+      ],
+      "issue_area": "移民法与国家安全"
     },
     {
       "id": "2025-26A274",
@@ -3695,8 +3696,7 @@
             "page": 6,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 7
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -3726,14 +3726,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": null,
-      "updated_at": "2026-12-06T06:49:22Z",
-      "fingerprint": "00bb13e8a66af8a2",
-      "issue_areas": [
-        "第一修正案 · 言论与宗教自由",
-        "权力分立与行政法"
-      ],
-      "issue_area": "第一修正案 · 言论与宗教自由",
       "citations": {
         "precedents": [
           {
@@ -3808,7 +3800,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": null,
+      "updated_at": "2026-12-06T06:49:22Z",
+      "fingerprint": "00bb13e8a66af8a2",
+      "issue_areas": [
+        "第一修正案 · 言论与宗教自由",
+        "权力分立与行政法"
+      ],
+      "issue_area": "第一修正案 · 言论与宗教自由"
     },
     {
       "id": "2025-26A203",
@@ -3854,8 +3856,7 @@
             "page": 10,
             "justice": "Roberts"
           }
-        ],
-        "page_count": 16
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -3885,13 +3886,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": null,
-      "updated_at": "2026-12-06T06:49:23Z",
-      "fingerprint": "4c8c403ec412a36e",
-      "issue_areas": [
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "联邦民事程序、管辖权与仲裁",
       "citations": {
         "precedents": [
           {
@@ -4057,7 +4051,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": null,
+      "updated_at": "2026-12-06T06:49:23Z",
+      "fingerprint": "4c8c403ec412a36e",
+      "issue_areas": [
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "联邦民事程序、管辖权与仲裁"
     },
     {
       "id": "2025-26A124",
@@ -4110,8 +4113,7 @@
             "page": 15,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 38
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -4146,13 +4148,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": null,
-      "updated_at": "2026-12-06T06:49:24Z",
-      "fingerprint": "85036169b50fc622",
-      "issue_areas": [
-        "其他联邦制定法与程序争议"
-      ],
-      "issue_area": "其他联邦制定法与程序争议",
       "citations": {
         "precedents": [
           {
@@ -4331,7 +4326,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": null,
+      "updated_at": "2026-12-06T06:49:24Z",
+      "fingerprint": "85036169b50fc622",
+      "issue_areas": [
+        "其他联邦制定法与程序争议"
+      ],
+      "issue_area": "其他联邦制定法与程序争议"
     },
     {
       "id": "2025-25-365",
@@ -4519,8 +4523,7 @@
             "page": 187,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 192
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-365_m648.pdf",
@@ -4575,14 +4578,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:02Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "1910bd0318793334",
-      "issue_areas": [
-        "第十四修正案 · 平等保护与公民权",
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "第十四修正案 · 平等保护与公民权",
       "citations": {
         "precedents": [
           {
@@ -4856,7 +4851,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:02Z",
+      "updated_at": "2026-12-15T08:49:45Z",
+      "fingerprint": "1910bd0318793334",
+      "issue_areas": [
+        "第十四修正案 · 平等保护与公民权",
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "第十四修正案 · 平等保护与公民权"
     },
     {
       "id": "2025-24-621",
@@ -5019,8 +5024,7 @@
             "page": 33,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 52
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-621_ebgj.pdf",
@@ -5055,14 +5059,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:01Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "7898bd349d56c368",
-      "issue_areas": [
-        "第一修正案 · 言论与宗教自由",
-        "选举法、枪支与宪法第二修正案"
-      ],
-      "issue_area": "第一修正案 · 言论与宗教自由",
       "citations": {
         "precedents": [
           {
@@ -5296,7 +5292,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:01Z",
+      "updated_at": "2026-12-15T08:49:45Z",
+      "fingerprint": "7898bd349d56c368",
+      "issue_areas": [
+        "选举法、枪支与宪法第二修正案",
+        "第一修正案 · 言论与宗教自由"
+      ],
+      "issue_area": "选举法、枪支与宪法第二修正案"
     },
     {
       "id": "2025-24-43",
@@ -5473,8 +5479,7 @@
             "page": 42,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 76
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-43_nmdk.pdf",
@@ -5524,13 +5529,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-06T06:49:24Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "ccd814a65c397304",
-      "issue_areas": [
-        "第十四修正案 · 平等保护与公民权"
-      ],
-      "issue_area": "第十四修正案 · 平等保护与公民权",
       "citations": {
         "precedents": [
           {
@@ -5764,7 +5762,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-06T06:49:24Z",
+      "updated_at": "2026-12-15T08:49:45Z",
+      "fingerprint": "ccd814a65c397304",
+      "issue_areas": [
+        "第十四修正案 · 平等保护与公民权"
+      ],
+      "issue_area": "第十四修正案 · 平等保护与公民权"
     },
     {
       "id": "2025-25A312",
@@ -5947,8 +5954,7 @@
             "page": 75,
             "justice": "Barrett"
           }
-        ],
-        "page_count": 79
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -5998,14 +6004,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:05Z",
-      "updated_at": "2026-12-15T08:48:06Z",
-      "fingerprint": "98da3dc45a1794f3",
-      "issue_areas": [
-        "权力分立与行政法",
-        "刑事程序与宪法权利 (第4/5/6/8修正案)"
-      ],
-      "issue_area": "权力分立与行政法",
       "citations": {
         "precedents": [
           {
@@ -6278,7 +6276,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:05Z",
+      "updated_at": "2026-12-15T08:48:06Z",
+      "fingerprint": "98da3dc45a1794f3",
+      "issue_areas": [
+        "权力分立与行政法",
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
+      ],
+      "issue_area": "权力分立与行政法"
     },
     {
       "id": "2025-25-332",
@@ -6450,8 +6458,7 @@
             "page": 60,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 108
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-332_2bo2.pdf",
@@ -6491,13 +6498,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:06Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "13310146dd457500",
-      "issue_areas": [
-        "权力分立与行政法"
-      ],
-      "issue_area": "权力分立与行政法",
       "citations": {
         "precedents": [
           {
@@ -6777,7 +6777,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:06Z",
+      "updated_at": "2026-12-15T08:49:45Z",
+      "fingerprint": "13310146dd457500",
+      "issue_areas": [
+        "权力分立与行政法"
+      ],
+      "issue_area": "权力分立与行政法"
     },
     {
       "id": "2025-25-112",
@@ -6960,8 +6969,7 @@
             "page": 67,
             "justice": "Barrett"
           }
-        ],
-        "page_count": 69
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-112_l6h2.pdf",
@@ -7011,14 +7019,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:04Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "99a5046a50126601",
-      "issue_areas": [
-        "刑事程序与宪法权利 (第4/5/6/8修正案)",
-        "第一修正案 · 言论与宗教自由"
-      ],
-      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)",
       "citations": {
         "precedents": [
           {
@@ -7217,7 +7217,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:04Z",
+      "updated_at": "2026-12-15T08:49:45Z",
+      "fingerprint": "99a5046a50126601",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)",
+        "第一修正案 · 言论与宗教自由"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2025-24-1260",
@@ -7380,8 +7390,7 @@
             "page": 28,
             "justice": "Alito"
           }
-        ],
-        "page_count": 49
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-1260_6k47.pdf",
@@ -7416,14 +7425,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:03Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "a6482cd9fc9f8beb",
-      "issue_areas": [
-        "选举法、枪支与宪法第二修正案",
-        "权力分立与行政法"
-      ],
-      "issue_area": "选举法、枪支与宪法第二修正案",
       "citations": {
         "precedents": [
           {
@@ -7647,7 +7648,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:03Z",
+      "updated_at": "2026-12-15T08:49:45Z",
+      "fingerprint": "a6482cd9fc9f8beb",
+      "issue_areas": [
+        "选举法、枪支与宪法第二修正案",
+        "权力分立与行政法"
+      ],
+      "issue_area": "选举法、枪支与宪法第二修正案"
     },
     {
       "id": "2025-25-5",
@@ -7824,8 +7835,7 @@
             "page": 61,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 68
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-5_o75p.pdf",
@@ -7870,14 +7880,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:09Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "f22459dc8cafdab7",
-      "issue_areas": [
-        "移民法与国家安全",
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "移民法与国家安全",
       "citations": {
         "precedents": [
           {
@@ -8113,7 +8115,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:09Z",
+      "updated_at": "2026-12-15T08:49:45Z",
+      "fingerprint": "f22459dc8cafdab7",
+      "issue_areas": [
+        "移民法与国家安全",
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "移民法与国家安全"
     },
     {
       "id": "2025-25-1083",
@@ -8285,8 +8297,7 @@
             "page": 35,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 49
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-1083_53k8.pdf",
@@ -8326,14 +8337,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:08Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "6c9115510fb80d38",
-      "issue_areas": [
-        "第十四修正案 · 平等保护与公民权",
-        "移民法与国家安全"
-      ],
-      "issue_area": "第十四修正案 · 平等保护与公民权",
       "citations": {
         "precedents": [
           {
@@ -8586,7 +8589,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:08Z",
+      "updated_at": "2026-12-15T08:49:45Z",
+      "fingerprint": "6c9115510fb80d38",
+      "issue_areas": [
+        "第十四修正案 · 平等保护与公民权",
+        "移民法与国家安全"
+      ],
+      "issue_area": "第十四修正案 · 平等保护与公民权"
     },
     {
       "id": "2025-24-1068",
@@ -8756,8 +8769,7 @@
             "page": 29,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 53
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-1068_l4mp.pdf",
@@ -8797,14 +8809,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:07Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "e9e4ff667a015458",
-      "issue_areas": [
-        "环境法、土地与自然资源",
-        "刑事程序与宪法权利 (第4/5/6/8修正案)"
-      ],
-      "issue_area": "环境法、土地与自然资源",
       "citations": {
         "precedents": [
           {
@@ -9058,7 +9062,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:07Z",
+      "updated_at": "2026-12-15T08:49:45Z",
+      "fingerprint": "e9e4ff667a015458",
+      "issue_areas": [
+        "环境法、土地与自然资源",
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
+      ],
+      "issue_area": "环境法、土地与自然资源"
     },
     {
       "id": "2025-24-1046",
@@ -9235,8 +9249,7 @@
             "page": 43,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 75
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-1046_ffbn.pdf",
@@ -9281,14 +9294,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:10Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "30c2bc04defe3ffc",
-      "issue_areas": [
-        "选举法、枪支与宪法第二修正案",
-        "第十四修正案 · 平等保护与公民权"
-      ],
-      "issue_area": "选举法、枪支与宪法第二修正案",
       "citations": {
         "precedents": [
           {
@@ -9518,7 +9523,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:10Z",
+      "updated_at": "2026-12-15T08:49:45Z",
+      "fingerprint": "30c2bc04defe3ffc",
+      "issue_areas": [
+        "选举法、枪支与宪法第二修正案",
+        "第十四修正案 · 平等保护与公民权"
+      ],
+      "issue_area": "选举法、枪支与宪法第二修正案"
     },
     {
       "id": "2025-25-95",
@@ -9688,8 +9703,7 @@
             "page": 17,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 31
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-95_8o63.pdf",
@@ -9729,14 +9743,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:13Z",
-      "updated_at": "2026-12-15T08:48:13Z",
-      "fingerprint": "311cc373fb3d4cfb",
-      "issue_areas": [
-        "商事、税务、知识产权与劳工",
-        "刑事程序与宪法权利 (第4/5/6/8修正案)"
-      ],
-      "issue_area": "商事、税务、知识产权与劳工",
       "citations": {
         "precedents": [
           {
@@ -9928,7 +9934,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:13Z",
+      "updated_at": "2026-12-15T08:48:13Z",
+      "fingerprint": "311cc373fb3d4cfb",
+      "issue_areas": [
+        "商事、税务、知识产权与劳工",
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
+      ],
+      "issue_area": "商事、税务、知识产权与劳工"
     },
     {
       "id": "2025-25-429",
@@ -10090,8 +10106,7 @@
             "page": 13,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 31
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-429_m5n0.pdf",
@@ -10126,14 +10141,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:14Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "fc713c894b3edfc0",
-      "issue_areas": [
-        "移民法与国家安全",
-        "商事、税务、知识产权与劳工"
-      ],
-      "issue_area": "移民法与国家安全",
       "citations": {
         "precedents": [
           {
@@ -10290,7 +10297,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:14Z",
+      "updated_at": "2026-12-15T08:49:45Z",
+      "fingerprint": "fc713c894b3edfc0",
+      "issue_areas": [
+        "移民法与国家安全",
+        "商事、税务、知识产权与劳工"
+      ],
+      "issue_area": "移民法与国家安全"
     },
     {
       "id": "2025-24-856",
@@ -10453,8 +10470,7 @@
             "page": 20,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 46
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-856_db8e.pdf",
@@ -10489,14 +10505,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:11Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "d60d5ade819df0db",
-      "issue_areas": [
-        "移民法与国家安全",
-        "商事、税务、知识产权与劳工"
-      ],
-      "issue_area": "移民法与国家安全",
       "citations": {
         "precedents": [
           {
@@ -10684,7 +10692,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:11Z",
+      "updated_at": "2026-12-15T08:49:45Z",
+      "fingerprint": "d60d5ade819df0db",
+      "issue_areas": [
+        "移民法与国家安全",
+        "商事、税务、知识产权与劳工"
+      ],
+      "issue_area": "移民法与国家安全"
     },
     {
       "id": "2025-24-699",
@@ -10846,8 +10864,7 @@
             "page": 25,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 35
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-699_2dp3.pdf",
@@ -10882,14 +10899,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:12Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "cf5f8a48e6873e21",
-      "issue_areas": [
-        "联邦民事程序、管辖权与仲裁",
-        "权力分立与行政法"
-      ],
-      "issue_area": "联邦民事程序、管辖权与仲裁",
       "citations": {
         "precedents": [
           {
@@ -11143,7 +11152,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:12Z",
+      "updated_at": "2026-12-15T08:49:45Z",
+      "fingerprint": "cf5f8a48e6873e21",
+      "issue_areas": [
+        "联邦民事程序、管辖权与仲裁",
+        "权力分立与行政法"
+      ],
+      "issue_area": "联邦民事程序、管辖权与仲裁"
     },
     {
       "id": "2025-23-1197",
@@ -11305,8 +11324,7 @@
             "page": 23,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 51
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/23-1197_5pd4.pdf",
@@ -11341,14 +11359,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:12Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "cb9e0c582f12269c",
-      "issue_areas": [
-        "第一修正案 · 言论与宗教自由",
-        "环境法、土地与自然资源"
-      ],
-      "issue_area": "第一修正案 · 言论与宗教自由",
       "citations": {
         "precedents": [
           {
@@ -11606,7 +11616,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:12Z",
+      "updated_at": "2026-12-15T08:49:45Z",
+      "fingerprint": "cb9e0c582f12269c",
+      "issue_areas": [
+        "第一修正案 · 言论与宗教自由",
+        "环境法、土地与自然资源"
+      ],
+      "issue_area": "第一修正案 · 言论与宗教自由"
     },
     {
       "id": "2025-25-748",
@@ -11645,8 +11665,7 @@
             "page": 2,
             "justice": null
           }
-        ],
-        "page_count": 15
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -11671,13 +11690,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": null,
-      "updated_at": "2026-12-15T08:48:15Z",
-      "fingerprint": "5428292d71334300",
-      "issue_areas": [
-        "刑事程序与宪法权利 (第4/5/6/8修正案)"
-      ],
-      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)",
       "citations": {
         "precedents": [
           {
@@ -11825,7 +11837,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": null,
+      "updated_at": "2026-12-15T08:48:15Z",
+      "fingerprint": "5428292d71334300",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2025-25-197",
@@ -11994,8 +12015,7 @@
             "page": 36,
             "justice": "Barrett"
           }
-        ],
-        "page_count": 47
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-197_h315.pdf",
@@ -12035,14 +12055,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:17Z",
-      "updated_at": "2026-12-24T07:38:36Z",
-      "fingerprint": "f91af462f7005e6e",
-      "issue_areas": [
-        "联邦民事程序、管辖权与仲裁",
-        "商事、税务、知识产权与劳工"
-      ],
-      "issue_area": "联邦民事程序、管辖权与仲裁",
       "citations": {
         "precedents": [
           {
@@ -12281,7 +12293,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:17Z",
+      "updated_at": "2026-12-24T07:38:36Z",
+      "fingerprint": "f91af462f7005e6e",
+      "issue_areas": [
+        "联邦民事程序、管辖权与仲裁",
+        "商事、税务、知识产权与劳工"
+      ],
+      "issue_area": "联邦民事程序、管辖权与仲裁"
     },
     {
       "id": "2025-24-1234",
@@ -12454,8 +12476,7 @@
             "page": 36,
             "justice": "Alito"
           }
-        ],
-        "page_count": 39
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-1234_1823.pdf",
@@ -12500,14 +12521,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:15Z",
-      "updated_at": "2026-12-15T08:48:16Z",
-      "fingerprint": "25b5d7e49cbc2681",
-      "issue_areas": [
-        "选举法、枪支与宪法第二修正案",
-        "刑事程序与宪法权利 (第4/5/6/8修正案)"
-      ],
-      "issue_area": "选举法、枪支与宪法第二修正案",
       "citations": {
         "precedents": [
           {
@@ -12725,7 +12738,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:15Z",
+      "updated_at": "2026-12-15T08:48:16Z",
+      "fingerprint": "25b5d7e49cbc2681",
+      "issue_areas": [
+        "选举法、枪支与宪法第二修正案",
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
+      ],
+      "issue_area": "选举法、枪支与宪法第二修正案"
     },
     {
       "id": "2025-24-1063",
@@ -12912,8 +12935,7 @@
             "page": 37,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 61
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-1063_n2im.pdf",
@@ -12963,14 +12985,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:16Z",
-      "updated_at": "2026-12-24T07:38:35Z",
-      "fingerprint": "523174c01e39c2ad",
-      "issue_areas": [
-        "刑事程序与宪法权利 (第4/5/6/8修正案)",
-        "商事、税务、知识产权与劳工"
-      ],
-      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)",
       "citations": {
         "precedents": [
           {
@@ -13220,7 +13234,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:16Z",
+      "updated_at": "2026-12-24T07:38:35Z",
+      "fingerprint": "523174c01e39c2ad",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)",
+        "商事、税务、知识产权与劳工"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2025-25-6",
@@ -13388,8 +13412,7 @@
             "page": 17,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 23
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-6_l6gn.pdf",
@@ -13429,13 +13452,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:17Z",
-      "updated_at": "2026-12-24T07:38:36Z",
-      "fingerprint": "989205af70ce648b",
-      "issue_areas": [
-        "商事、税务、知识产权与劳工"
-      ],
-      "issue_area": "商事、税务、知识产权与劳工",
       "citations": {
         "precedents": [
           {
@@ -13602,7 +13618,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:17Z",
+      "updated_at": "2026-12-24T07:38:36Z",
+      "fingerprint": "989205af70ce648b",
+      "issue_areas": [
+        "商事、税务、知识产权与劳工"
+      ],
+      "issue_area": "商事、税务、知识产权与劳工"
     },
     {
       "id": "2025-25-5146",
@@ -13755,8 +13780,7 @@
             "page": 4,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 13
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-5146_8758.pdf",
@@ -13785,14 +13809,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:19Z",
-      "updated_at": "2026-12-24T07:38:37Z",
-      "fingerprint": "b051408e782dc6a1",
-      "issue_areas": [
-        "联邦民事程序、管辖权与仲裁",
-        "刑事程序与宪法权利 (第4/5/6/8修正案)"
-      ],
-      "issue_area": "联邦民事程序、管辖权与仲裁",
       "citations": {
         "precedents": [
           {
@@ -13925,7 +13941,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:19Z",
+      "updated_at": "2026-12-24T07:38:37Z",
+      "fingerprint": "b051408e782dc6a1",
+      "issue_areas": [
+        "联邦民事程序、管辖权与仲裁",
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
+      ],
+      "issue_area": "联邦民事程序、管辖权与仲裁"
     },
     {
       "id": "2025-24-345",
@@ -14094,8 +14120,7 @@
             "page": 18,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 41
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-345_2682.pdf",
@@ -14135,14 +14160,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:18Z",
-      "updated_at": "2026-12-24T07:38:37Z",
-      "fingerprint": "de399555b94c10b2",
-      "issue_areas": [
-        "选举法、枪支与宪法第二修正案",
-        "商事、税务、知识产权与劳工"
-      ],
-      "issue_area": "选举法、枪支与宪法第二修正案",
       "citations": {
         "precedents": [
           {
@@ -14331,7 +14348,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:18Z",
+      "updated_at": "2026-12-24T07:38:37Z",
+      "fingerprint": "de399555b94c10b2",
+      "issue_areas": [
+        "选举法、枪支与宪法第二修正案",
+        "商事、税务、知识产权与劳工"
+      ],
+      "issue_area": "选举法、枪支与宪法第二修正案"
     },
     {
       "id": "2025-25-466",
@@ -14491,8 +14518,7 @@
             "page": 15,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 27
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-466_fd9g.pdf",
@@ -14527,14 +14553,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:20Z",
-      "updated_at": "2026-12-24T07:38:38Z",
-      "fingerprint": "0bcc86b6e53d800c",
-      "issue_areas": [
-        "商事、税务、知识产权与劳工",
-        "权力分立与行政法"
-      ],
-      "issue_area": "商事、税务、知识产权与劳工",
       "citations": {
         "precedents": [
           {
@@ -14667,7 +14685,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:20Z",
+      "updated_at": "2026-12-24T07:38:38Z",
+      "fingerprint": "0bcc86b6e53d800c",
+      "issue_areas": [
+        "商事、税务、知识产权与劳工",
+        "权力分立与行政法"
+      ],
+      "issue_area": "商事、税务、知识产权与劳工"
     },
     {
       "id": "2025-25-406",
@@ -14831,8 +14859,7 @@
             "page": 20,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 26
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-406_k537.pdf",
@@ -14867,14 +14894,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:21Z",
-      "updated_at": "2026-12-24T07:38:39Z",
-      "fingerprint": "05974c95b419622b",
-      "issue_areas": [
-        "权力分立与行政法",
-        "环境法、土地与自然资源"
-      ],
-      "issue_area": "权力分立与行政法",
       "citations": {
         "precedents": [
           {
@@ -15136,7 +15155,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:21Z",
+      "updated_at": "2026-12-24T07:38:39Z",
+      "fingerprint": "05974c95b419622b",
+      "issue_areas": [
+        "权力分立与行政法",
+        "环境法、土地与自然资源"
+      ],
+      "issue_area": "权力分立与行政法"
     },
     {
       "id": "2025-24-889",
@@ -15289,8 +15318,7 @@
             "page": 5,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 19
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-889_1bn5.pdf",
@@ -15319,14 +15347,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:20Z",
-      "updated_at": "2026-12-24T07:38:38Z",
-      "fingerprint": "3941b666b7760dcd",
-      "issue_areas": [
-        "商事、税务、知识产权与劳工",
-        "权力分立与行政法"
-      ],
-      "issue_area": "商事、税务、知识产权与劳工",
       "citations": {
         "precedents": [
           {
@@ -15456,7 +15476,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:20Z",
+      "updated_at": "2026-12-24T07:38:38Z",
+      "fingerprint": "3941b666b7760dcd",
+      "issue_areas": [
+        "商事、税务、知识产权与劳工",
+        "权力分立与行政法"
+      ],
+      "issue_area": "商事、税务、知识产权与劳工"
     },
     {
       "id": "2025-25A1314",
@@ -15502,8 +15532,7 @@
             "page": 6,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 22
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -15532,13 +15561,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": null,
-      "updated_at": "2026-12-24T07:38:39Z",
-      "fingerprint": "d3b6ce4570dd6c70",
-      "issue_areas": [
-        "其他联邦制定法与程序争议"
-      ],
-      "issue_area": "其他联邦制定法与程序争议",
       "citations": {
         "precedents": [
           {
@@ -15697,7 +15719,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": null,
+      "updated_at": "2026-12-24T07:38:39Z",
+      "fingerprint": "d3b6ce4570dd6c70",
+      "issue_areas": [
+        "其他联邦制定法与程序争议"
+      ],
+      "issue_area": "其他联邦制定法与程序争议"
     },
     {
       "id": "2025-25-580",
@@ -15743,8 +15774,7 @@
             "page": 6,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 20
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -15774,13 +15804,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": null,
-      "updated_at": "2026-12-24T07:38:40Z",
-      "fingerprint": "140b7733cb8e69c2",
-      "issue_areas": [
-        "其他联邦制定法与程序争议"
-      ],
-      "issue_area": "其他联邦制定法与程序争议",
       "citations": {
         "precedents": [
           {
@@ -15936,7 +15959,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": null,
+      "updated_at": "2026-12-24T07:38:40Z",
+      "fingerprint": "140b7733cb8e69c2",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2025-24-935",
@@ -16089,8 +16121,7 @@
             "page": 5,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 13
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-935_5468.pdf",
@@ -16119,14 +16150,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:24Z",
-      "updated_at": "2026-12-15T08:48:25Z",
-      "fingerprint": "050a71284bde5c2b",
-      "issue_areas": [
-        "联邦民事程序、管辖权与仲裁",
-        "商事、税务、知识产权与劳工"
-      ],
-      "issue_area": "联邦民事程序、管辖权与仲裁",
       "citations": {
         "precedents": [
           {
@@ -16210,7 +16233,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:24Z",
+      "updated_at": "2026-12-15T08:48:25Z",
+      "fingerprint": "050a71284bde5c2b",
+      "issue_areas": [
+        "联邦民事程序、管辖权与仲裁",
+        "商事、税务、知识产权与劳工"
+      ],
+      "issue_area": "联邦民事程序、管辖权与仲裁"
     },
     {
       "id": "2025-24-820",
@@ -16370,8 +16403,7 @@
             "page": 20,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 41
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-820_04lq.pdf",
@@ -16406,14 +16438,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:22Z",
-      "updated_at": "2026-12-24T07:38:41Z",
-      "fingerprint": "699fbe3db6ce3146",
-      "issue_areas": [
-        "刑事程序与宪法权利 (第4/5/6/8修正案)",
-        "选举法、枪支与宪法第二修正案"
-      ],
-      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)",
       "citations": {
         "precedents": [
           {
@@ -16669,7 +16693,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:22Z",
+      "updated_at": "2026-12-24T07:38:41Z",
+      "fingerprint": "699fbe3db6ce3146",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)",
+        "选举法、枪支与宪法第二修正案"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2025-24-7351",
@@ -16831,8 +16865,7 @@
             "page": 11,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 22
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-7351_9ok0.pdf",
@@ -16867,14 +16900,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:24Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "a0de874cdc4d878a",
-      "issue_areas": [
-        "刑事程序与宪法权利 (第4/5/6/8修正案)",
-        "第十四修正案 · 平等保护与公民权"
-      ],
-      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)",
       "citations": {
         "precedents": [
           {
@@ -17041,7 +17066,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:24Z",
+      "updated_at": "2026-12-15T08:49:45Z",
+      "fingerprint": "a0de874cdc4d878a",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)",
+        "第十四修正案 · 平等保护与公民权"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2025-24-556",
@@ -17208,8 +17243,7 @@
             "page": 24,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 45
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-556_o0pd.pdf",
@@ -17249,14 +17283,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:23Z",
-      "updated_at": "2026-12-24T07:38:41Z",
-      "fingerprint": "b181261ba8804639",
-      "issue_areas": [
-        "刑事程序与宪法权利 (第4/5/6/8修正案)",
-        "选举法、枪支与宪法第二修正案"
-      ],
-      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)",
       "citations": {
         "precedents": [
           {
@@ -17511,7 +17537,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:23Z",
+      "updated_at": "2026-12-24T07:38:41Z",
+      "fingerprint": "b181261ba8804639",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)",
+        "选举法、枪支与宪法第二修正案"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2025-25-767",
@@ -17557,8 +17593,7 @@
             "page": 5,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 9
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -17588,13 +17623,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": null,
-      "updated_at": "2026-12-15T08:48:25Z",
-      "fingerprint": "383276614e36c9f2",
-      "issue_areas": [
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "联邦民事程序、管辖权与仲裁",
       "citations": {
         "precedents": [
           {
@@ -17723,7 +17751,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": null,
+      "updated_at": "2026-12-15T08:48:25Z",
+      "fingerprint": "383276614e36c9f2",
+      "issue_areas": [
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "联邦民事程序、管辖权与仲裁"
     },
     {
       "id": "2025-141Orig",
@@ -17754,8 +17791,7 @@
         "filename": "2025_608us1r36d_21o3.pdf",
         "size_bytes": 459370,
         "downloaded": true,
-        "sections": [],
-        "page_count": 36
+        "sections": []
       },
       "oral_arguments": null,
       "sources": {
@@ -17778,13 +17814,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": null,
-      "updated_at": "2026-12-15T08:48:26Z",
-      "fingerprint": "f9e38da56a2881c2",
-      "issue_areas": [
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "联邦民事程序、管辖权与仲裁",
       "citations": {
         "precedents": [],
         "authorities": [
@@ -17798,7 +17827,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": null,
+      "updated_at": "2026-12-15T08:48:26Z",
+      "fingerprint": "f9e38da56a2881c2",
+      "issue_areas": [
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "联邦民事程序、管辖权与仲裁"
     },
     {
       "id": "2025-24-983",
@@ -17968,8 +18006,7 @@
             "page": 24,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 31
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-983_e29g.pdf",
@@ -18009,13 +18046,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:27Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "be3a63156a3715b2",
-      "issue_areas": [
-        "其他联邦制定法与程序争议"
-      ],
-      "issue_area": "其他联邦制定法与程序争议",
       "citations": {
         "precedents": [
           {
@@ -18141,7 +18171,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:27Z",
+      "updated_at": "2026-12-15T08:49:45Z",
+      "fingerprint": "be3a63156a3715b2",
+      "issue_areas": [
+        "其他联邦制定法与程序争议"
+      ],
+      "issue_area": "其他联邦制定法与程序争议"
     },
     {
       "id": "2025-24-872",
@@ -18277,8 +18316,7 @@
             "page": 39,
             "justice": "Alito"
           }
-        ],
-        "page_count": 63
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-872_n7j3.pdf",
@@ -18322,14 +18360,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:26Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "39c0d9ac23866a47",
-      "issue_areas": [
-        "刑事程序与宪法权利 (第4/5/6/8修正案)",
-        "第十四修正案 · 平等保护与公民权"
-      ],
-      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)",
       "citations": {
         "precedents": [
           {
@@ -18517,7 +18547,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:26Z",
+      "updated_at": "2026-12-15T08:49:45Z",
+      "fingerprint": "39c0d9ac23866a47",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)",
+        "第十四修正案 · 平等保护与公民权"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2025-23-1209",
@@ -18670,8 +18710,7 @@
             "page": 5,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 16
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/23-1209_815j.pdf",
@@ -18700,14 +18739,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:27Z",
-      "updated_at": "2026-12-15T08:48:27Z",
-      "fingerprint": "b3eaf9f297e222ea",
-      "issue_areas": [
-        "商事、税务、知识产权与劳工",
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "商事、税务、知识产权与劳工",
       "citations": {
         "precedents": [
           {
@@ -18789,7 +18820,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:27Z",
+      "updated_at": "2026-12-15T08:48:27Z",
+      "fingerprint": "b3eaf9f297e222ea",
+      "issue_areas": [
+        "商事、税务、知识产权与劳工",
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "商事、税务、知识产权与劳工"
     },
     {
       "id": "2025-25-83",
@@ -18835,8 +18876,7 @@
             "page": 5,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 21
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-83_6j37.pdf",
@@ -18864,14 +18904,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-24T07:38:41Z",
-      "updated_at": "2026-12-15T08:48:29Z",
-      "fingerprint": "90f16a6ac2360703",
-      "issue_areas": [
-        "联邦民事程序、管辖权与仲裁",
-        "第十四修正案 · 平等保护与公民权"
-      ],
-      "issue_area": "联邦民事程序、管辖权与仲裁",
       "citations": {
         "precedents": [
           {
@@ -18994,7 +19026,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-24T07:38:41Z",
+      "updated_at": "2026-12-15T08:48:29Z",
+      "fingerprint": "90f16a6ac2360703",
+      "issue_areas": [
+        "联邦民事程序、管辖权与仲裁",
+        "第十四修正案 · 平等保护与公民权"
+      ],
+      "issue_area": "联邦民事程序、管辖权与仲裁"
     },
     {
       "id": "2025-24-1238",
@@ -19155,8 +19197,7 @@
             "page": 12,
             "justice": "Kavanaugh"
           }
-        ],
-        "page_count": 18
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-1238_f63h.pdf",
@@ -19191,13 +19232,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:28Z",
-      "updated_at": "2026-12-15T08:48:28Z",
-      "fingerprint": "ca3aa58d84bc4a25",
-      "issue_areas": [
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "联邦民事程序、管辖权与仲裁",
       "citations": {
         "precedents": [
           {
@@ -19281,7 +19315,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:28Z",
+      "updated_at": "2026-12-15T08:48:28Z",
+      "fingerprint": "ca3aa58d84bc4a25",
+      "issue_areas": [
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "联邦民事程序、管辖权与仲裁"
     },
     {
       "id": "2025-24-781",
@@ -19434,8 +19477,7 @@
             "page": 6,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 28
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-781_97be.pdf",
@@ -19464,14 +19506,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:29Z",
-      "updated_at": "2026-12-15T08:48:30Z",
-      "fingerprint": "0afd0fab47d0d846",
-      "issue_areas": [
-        "第一修正案 · 言论与宗教自由",
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "第一修正案 · 言论与宗教自由",
       "citations": {
         "precedents": [
           {
@@ -19666,7 +19700,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:29Z",
+      "updated_at": "2026-12-15T08:48:30Z",
+      "fingerprint": "0afd0fab47d0d846",
+      "issue_areas": [
+        "第一修正案 · 言论与宗教自由",
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "第一修正案 · 言论与宗教自由"
     },
     {
       "id": "2025-24-109",
@@ -19834,8 +19878,7 @@
             "page": 44,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 91
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-109_p35o.pdf",
@@ -19875,14 +19918,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:30Z",
-      "updated_at": "2026-12-15T08:48:30Z",
-      "fingerprint": "542eda610985e32c",
-      "issue_areas": [
-        "第十四修正案 · 平等保护与公民权",
-        "选举法、枪支与宪法第二修正案"
-      ],
-      "issue_area": "第十四修正案 · 平等保护与公民权",
       "citations": {
         "precedents": [
           {
@@ -20138,7 +20173,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:30Z",
+      "updated_at": "2026-12-15T08:48:30Z",
+      "fingerprint": "542eda610985e32c",
+      "issue_areas": [
+        "第十四修正案 · 平等保护与公民权",
+        "选举法、枪支与宪法第二修正案"
+      ],
+      "issue_area": "第十四修正案 · 平等保护与公民权"
     },
     {
       "id": "2025-24-924",
@@ -20300,8 +20345,7 @@
             "page": 20,
             "justice": "Alito"
           }
-        ],
-        "page_count": 38
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-924_cc8k.pdf",
@@ -20336,14 +20380,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:31Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "05dbe5cb30062828",
-      "issue_areas": [
-        "商事、税务、知识产权与劳工",
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "商事、税务、知识产权与劳工",
       "citations": {
         "precedents": [
           {
@@ -20547,7 +20583,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:31Z",
+      "updated_at": "2026-12-15T08:49:45Z",
+      "fingerprint": "05dbe5cb30062828",
+      "issue_areas": [
+        "商事、税务、知识产权与劳工",
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "商事、税务、知识产权与劳工"
     },
     {
       "id": "2025-24-783",
@@ -20700,8 +20746,7 @@
             "page": 6,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 20
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-783_5g68.pdf",
@@ -20730,14 +20775,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:31Z",
-      "updated_at": "2026-12-15T08:48:31Z",
-      "fingerprint": "83ad6f2fb6b058b3",
-      "issue_areas": [
-        "环境法、土地与自然资源",
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "环境法、土地与自然资源",
       "citations": {
         "precedents": [
           {
@@ -20889,7 +20926,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:31Z",
+      "updated_at": "2026-12-15T08:48:31Z",
+      "fingerprint": "83ad6f2fb6b058b3",
+      "issue_areas": [
+        "环境法、土地与自然资源",
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "环境法、土地与自然资源"
     },
     {
       "id": "2025-25-248",
@@ -20928,8 +20975,7 @@
             "page": 8,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 11
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -20959,13 +21005,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": null,
-      "updated_at": "2026-12-15T08:48:32Z",
-      "fingerprint": "d0a3fbe0eec6262b",
-      "issue_areas": [
-        "其他联邦制定法与程序争议"
-      ],
-      "issue_area": "其他联邦制定法与程序争议",
       "citations": {
         "precedents": [
           {
@@ -21116,7 +21155,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": null,
+      "updated_at": "2026-12-15T08:48:32Z",
+      "fingerprint": "d0a3fbe0eec6262b",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2025-24-813",
@@ -21272,8 +21320,7 @@
             "page": 17,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 23
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-813_97m5.pdf",
@@ -21308,13 +21355,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:32Z",
-      "updated_at": "2026-12-15T08:48:33Z",
-      "fingerprint": "ec0c822d1c3d7b9c",
-      "issue_areas": [
-        "环境法、土地与自然资源"
-      ],
-      "issue_area": "环境法、土地与自然资源",
       "citations": {
         "precedents": [
           {
@@ -21477,7 +21517,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:32Z",
+      "updated_at": "2026-12-15T08:48:33Z",
+      "fingerprint": "ec0c822d1c3d7b9c",
+      "issue_areas": [
+        "环境法、土地与自然资源"
+      ],
+      "issue_area": "环境法、土地与自然资源"
     },
     {
       "id": "2025-24-539",
@@ -21647,8 +21696,7 @@
             "page": 34,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 68
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-539_omq2.pdf",
@@ -21688,14 +21736,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:33Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "86945823148eb47f",
-      "issue_areas": [
-        "第一修正案 · 言论与宗教自由",
-        "第十四修正案 · 平等保护与公民权"
-      ],
-      "issue_area": "第一修正案 · 言论与宗教自由",
       "citations": {
         "precedents": [
           {
@@ -21896,7 +21936,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:33Z",
+      "updated_at": "2026-12-15T08:49:45Z",
+      "fingerprint": "86945823148eb47f",
+      "issue_areas": [
+        "第一修正案 · 言论与宗教自由",
+        "第十四修正案 · 平等保护与公民权"
+      ],
+      "issue_area": "第一修正案 · 言论与宗教自由"
     },
     {
       "id": "2025-24-171",
@@ -22054,8 +22104,7 @@
             "page": 15,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 28
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-171_k5fm.pdf",
@@ -22090,13 +22139,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:34Z",
-      "updated_at": "2026-12-15T08:48:35Z",
-      "fingerprint": "c932211593e61099",
-      "issue_areas": [
-        "商事、税务、知识产权与劳工"
-      ],
-      "issue_area": "商事、税务、知识产权与劳工",
       "citations": {
         "precedents": [
           {
@@ -22251,7 +22293,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:34Z",
+      "updated_at": "2026-12-15T08:48:35Z",
+      "fingerprint": "c932211593e61099",
+      "issue_areas": [
+        "商事、税务、知识产权与劳工"
+      ],
+      "issue_area": "商事、税务、知识产权与劳工"
     },
     {
       "id": "2025-24-1056",
@@ -22413,8 +22464,7 @@
             "page": 16,
             "justice": "Alito"
           }
-        ],
-        "page_count": 20
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-1056_m17o.pdf",
@@ -22449,14 +22499,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:34Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "c71d3b650fd8d289",
-      "issue_areas": [
-        "刑事程序与宪法权利 (第4/5/6/8修正案)",
-        "商事、税务、知识产权与劳工"
-      ],
-      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)",
       "citations": {
         "precedents": [
           {
@@ -22539,7 +22581,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:34Z",
+      "updated_at": "2026-12-15T08:49:45Z",
+      "fingerprint": "c71d3b650fd8d289",
+      "issue_areas": [
+        "商事、税务、知识产权与劳工",
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
+      ],
+      "issue_area": "商事、税务、知识产权与劳工"
     },
     {
       "id": "2025-25-297",
@@ -22585,8 +22637,7 @@
             "page": 8,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 17
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -22616,13 +22667,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": null,
-      "updated_at": "2026-12-15T08:48:35Z",
-      "fingerprint": "856d5dac584525a6",
-      "issue_areas": [
-        "其他联邦制定法与程序争议"
-      ],
-      "issue_area": "其他联邦制定法与程序争议",
       "citations": {
         "precedents": [
           {
@@ -22783,7 +22827,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": null,
+      "updated_at": "2026-12-15T08:48:35Z",
+      "fingerprint": "856d5dac584525a6",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2025-24-993",
@@ -22936,8 +22989,7 @@
             "page": 5,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 18
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-993_hfci.pdf",
@@ -22966,14 +23018,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:36Z",
-      "updated_at": "2026-12-15T08:48:36Z",
-      "fingerprint": "cabaa60ccb8a21ea",
-      "issue_areas": [
-        "第十四修正案 · 平等保护与公民权",
-        "刑事程序与宪法权利 (第4/5/6/8修正案)"
-      ],
-      "issue_area": "第十四修正案 · 平等保护与公民权",
       "citations": {
         "precedents": [
           {
@@ -23164,7 +23208,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:36Z",
+      "updated_at": "2026-12-15T08:48:36Z",
+      "fingerprint": "cabaa60ccb8a21ea",
+      "issue_areas": [
+        "第十四修正案 · 平等保护与公民权",
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
+      ],
+      "issue_area": "第十四修正案 · 平等保护与公民权"
     },
     {
       "id": "2025-24-777",
@@ -23317,8 +23371,7 @@
             "page": 4,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 17
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-777_5he6.pdf",
@@ -23347,14 +23400,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:36Z",
-      "updated_at": "2026-12-15T08:48:37Z",
-      "fingerprint": "868e8175a29d15a2",
-      "issue_areas": [
-        "移民法与国家安全",
-        "权力分立与行政法"
-      ],
-      "issue_area": "移民法与国家安全",
       "citations": {
         "precedents": [
           {
@@ -23484,7 +23529,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:36Z",
+      "updated_at": "2026-12-15T08:48:37Z",
+      "fingerprint": "868e8175a29d15a2",
+      "issue_areas": [
+        "移民法与国家安全",
+        "权力分立与行政法"
+      ],
+      "issue_area": "移民法与国家安全"
     },
     {
       "id": "2025-24-1021",
@@ -23637,8 +23692,7 @@
             "page": 8,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 30
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-1021_oqoc.pdf",
@@ -23667,14 +23721,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:37Z",
-      "updated_at": "2026-12-15T08:48:37Z",
-      "fingerprint": "3da3d4e05f9a22cf",
-      "issue_areas": [
-        "联邦民事程序、管辖权与仲裁",
-        "权力分立与行政法"
-      ],
-      "issue_area": "联邦民事程序、管辖权与仲裁",
       "citations": {
         "precedents": [
           {
@@ -23829,7 +23875,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:37Z",
+      "updated_at": "2026-12-15T08:48:37Z",
+      "fingerprint": "3da3d4e05f9a22cf",
+      "issue_areas": [
+        "联邦民事程序、管辖权与仲裁",
+        "权力分立与行政法"
+      ],
+      "issue_area": "联邦民事程序、管辖权与仲裁"
     },
     {
       "id": "2025-25A810",
@@ -23875,8 +23931,7 @@
             "page": 12,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 19
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -23910,13 +23965,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": null,
-      "updated_at": "2026-12-15T08:48:38Z",
-      "fingerprint": "6344e25de3897316",
-      "issue_areas": [
-        "其他联邦制定法与程序争议"
-      ],
-      "issue_area": "其他联邦制定法与程序争议",
       "citations": {
         "precedents": [
           {
@@ -24118,7 +24166,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": null,
+      "updated_at": "2026-12-15T08:48:38Z",
+      "fingerprint": "6344e25de3897316",
+      "issue_areas": [
+        "其他联邦制定法与程序争议"
+      ],
+      "issue_area": "其他联邦制定法与程序争议"
     },
     {
       "id": "2025-24-758",
@@ -24281,8 +24338,7 @@
             "page": 16,
             "justice": "Alito"
           }
-        ],
-        "page_count": 29
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-758_i4eq.pdf",
@@ -24322,14 +24378,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:39Z",
-      "updated_at": "2026-12-15T08:48:39Z",
-      "fingerprint": "78bb61a0860a8f04",
-      "issue_areas": [
-        "移民法与国家安全",
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "移民法与国家安全",
       "citations": {
         "precedents": [
           {
@@ -24518,7 +24566,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:39Z",
+      "updated_at": "2026-12-15T08:48:39Z",
+      "fingerprint": "78bb61a0860a8f04",
+      "issue_areas": [
+        "移民法与国家安全",
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "移民法与国家安全"
     },
     {
       "id": "2025-24-557",
@@ -24681,8 +24739,7 @@
             "page": 22,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 29
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-557_f204.pdf",
@@ -24722,13 +24779,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:38Z",
-      "updated_at": "2026-12-15T08:48:39Z",
-      "fingerprint": "d0790e621f7bdcd8",
-      "issue_areas": [
-        "刑事程序与宪法权利 (第4/5/6/8修正案)"
-      ],
-      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)",
       "citations": {
         "precedents": [
           {
@@ -24911,7 +24961,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:38Z",
+      "updated_at": "2026-12-15T08:48:39Z",
+      "fingerprint": "d0790e621f7bdcd8",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2025-24-724",
@@ -25071,8 +25130,7 @@
             "page": 15,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 19
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-724_anm6.pdf",
@@ -25107,13 +25165,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:40Z",
-      "updated_at": "2026-12-15T08:48:40Z",
-      "fingerprint": "482e33c9f2d9bd3d",
-      "issue_areas": [
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "联邦民事程序、管辖权与仲裁",
       "citations": {
         "precedents": [
           {
@@ -25275,7 +25326,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:40Z",
+      "updated_at": "2026-12-15T08:48:40Z",
+      "fingerprint": "482e33c9f2d9bd3d",
+      "issue_areas": [
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "联邦民事程序、管辖权与仲裁"
     },
     {
       "id": "2025-24-351",
@@ -25437,8 +25497,7 @@
             "page": 17,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 32
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-351_7m42.pdf",
@@ -25473,14 +25532,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:40Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "7cbbfd7eb5d2bdb5",
-      "issue_areas": [
-        "商事、税务、知识产权与劳工",
-        "第十四修正案 · 平等保护与公民权"
-      ],
-      "issue_area": "商事、税务、知识产权与劳工",
       "citations": {
         "precedents": [
           {
@@ -25678,7 +25729,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:40Z",
+      "updated_at": "2026-12-15T08:49:45Z",
+      "fingerprint": "7cbbfd7eb5d2bdb5",
+      "issue_areas": [
+        "商事、税务、知识产权与劳工",
+        "第十四修正案 · 平等保护与公民权"
+      ],
+      "issue_area": "商事、税务、知识产权与劳工"
     },
     {
       "id": "2025-24-1287",
@@ -25878,8 +25939,7 @@
             "page": 103,
             "justice": "Kavanaugh"
           }
-        ],
-        "page_count": 164
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-1287_2260.pdf",
@@ -25939,14 +25999,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:41Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "a3b24c724ffa8945",
-      "issue_areas": [
-        "权力分立与行政法",
-        "商事、税务、知识产权与劳工"
-      ],
-      "issue_area": "权力分立与行政法",
       "citations": {
         "precedents": [
           {
@@ -26266,7 +26318,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:41Z",
+      "updated_at": "2026-12-15T08:49:45Z",
+      "fingerprint": "a3b24c724ffa8945",
+      "issue_areas": [
+        "权力分立与行政法",
+        "商事、税务、知识产权与劳工"
+      ],
+      "issue_area": "权力分立与行政法"
     },
     {
       "id": "2025-25-51",
@@ -26305,8 +26367,7 @@
             "page": 2,
             "justice": null
           }
-        ],
-        "page_count": 18
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -26330,13 +26391,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-24T07:38:43Z",
-      "updated_at": "2026-12-15T08:48:42Z",
-      "fingerprint": "c424e12950ff48ca",
-      "issue_areas": [
-        "刑事程序与宪法权利 (第4/5/6/8修正案)"
-      ],
-      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)",
       "citations": {
         "precedents": [
           {
@@ -26480,7 +26534,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-24T07:38:43Z",
+      "updated_at": "2026-12-15T08:48:42Z",
+      "fingerprint": "c424e12950ff48ca",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2025-24-808",
@@ -26638,8 +26701,7 @@
             "page": 9,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 10
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-808_1o23.pdf",
@@ -26674,14 +26736,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:43Z",
-      "updated_at": "2026-12-15T08:48:44Z",
-      "fingerprint": "115672fc5d1bcd8b",
-      "issue_areas": [
-        "联邦民事程序、管辖权与仲裁",
-        "商事、税务、知识产权与劳工"
-      ],
-      "issue_area": "联邦民事程序、管辖权与仲裁",
       "citations": {
         "precedents": [
           {
@@ -26762,7 +26816,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:43Z",
+      "updated_at": "2026-12-15T08:48:44Z",
+      "fingerprint": "115672fc5d1bcd8b",
+      "issue_areas": [
+        "联邦民事程序、管辖权与仲裁",
+        "商事、税务、知识产权与劳工"
+      ],
+      "issue_area": "联邦民事程序、管辖权与仲裁"
     },
     {
       "id": "2025-24-482",
@@ -26923,8 +26987,7 @@
             "page": 8,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 26
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-482_c0nd.pdf",
@@ -26959,13 +27022,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:43Z",
-      "updated_at": "2026-12-15T08:48:43Z",
-      "fingerprint": "12e4b97adf2de50a",
-      "issue_areas": [
-        "刑事程序与宪法权利 (第4/5/6/8修正案)"
-      ],
-      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)",
       "citations": {
         "precedents": [
           {
@@ -27136,7 +27192,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:43Z",
+      "updated_at": "2026-12-15T08:48:43Z",
+      "fingerprint": "12e4b97adf2de50a",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2025-24-440",
@@ -27294,8 +27359,7 @@
             "page": 15,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 28
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-440_hgdj.pdf",
@@ -27330,14 +27394,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:42Z",
-      "updated_at": "2026-12-15T08:48:43Z",
-      "fingerprint": "524a0128343151df",
-      "issue_areas": [
-        "联邦民事程序、管辖权与仲裁",
-        "商事、税务、知识产权与劳工"
-      ],
-      "issue_area": "联邦民事程序、管辖权与仲裁",
       "citations": {
         "precedents": [
           {
@@ -27523,7 +27579,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:42Z",
+      "updated_at": "2026-12-15T08:48:43Z",
+      "fingerprint": "524a0128343151df",
+      "issue_areas": [
+        "联邦民事程序、管辖权与仲裁",
+        "商事、税务、知识产权与劳工"
+      ],
+      "issue_area": "联邦民事程序、管辖权与仲裁"
     },
     {
       "id": "2025-24-624",
@@ -27690,8 +27756,7 @@
             "page": 19,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 23
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-624_6jg7.pdf",
@@ -27731,14 +27796,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:45Z",
-      "updated_at": "2026-12-15T08:48:46Z",
-      "fingerprint": "4a3bff2fca523f23",
-      "issue_areas": [
-        "刑事程序与宪法权利 (第4/5/6/8修正案)",
-        "选举法、枪支与宪法第二修正案"
-      ],
-      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)",
       "citations": {
         "precedents": [
           {
@@ -27896,7 +27953,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:45Z",
+      "updated_at": "2026-12-15T08:48:46Z",
+      "fingerprint": "4a3bff2fca523f23",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)",
+        "选举法、枪支与宪法第二修正案"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2025-24-5774",
@@ -28060,8 +28127,7 @@
             "page": 23,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 29
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-5774_8o6b.pdf",
@@ -28096,14 +28162,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:44Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "ac7fc703821d3c6d",
-      "issue_areas": [
-        "选举法、枪支与宪法第二修正案",
-        "刑事程序与宪法权利 (第4/5/6/8修正案)"
-      ],
-      "issue_area": "选举法、枪支与宪法第二修正案",
       "citations": {
         "precedents": [
           {
@@ -28328,7 +28386,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:44Z",
+      "updated_at": "2026-12-15T08:49:45Z",
+      "fingerprint": "ac7fc703821d3c6d",
+      "issue_areas": [
+        "选举法、枪支与宪法第二修正案",
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
+      ],
+      "issue_area": "选举法、枪支与宪法第二修正案"
     },
     {
       "id": "2025-24-568",
@@ -28495,8 +28563,7 @@
             "page": 18,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 38
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-568_868c.pdf",
@@ -28536,14 +28603,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:46Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "31506287d875aa3e",
-      "issue_areas": [
-        "选举法、枪支与宪法第二修正案",
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "选举法、枪支与宪法第二修正案",
       "citations": {
         "precedents": [
           {
@@ -28755,7 +28814,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:46Z",
+      "updated_at": "2026-12-15T08:49:45Z",
+      "fingerprint": "31506287d875aa3e",
+      "issue_areas": [
+        "选举法、枪支与宪法第二修正案",
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "选举法、枪支与宪法第二修正案"
     },
     {
       "id": "2025-24-5438",
@@ -28924,8 +28993,7 @@
             "page": 36,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 60
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/24-5438_i4eq.pdf",
@@ -28965,14 +29033,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:47Z",
-      "updated_at": "2026-12-15T08:49:45Z",
-      "fingerprint": "52757498fd4bb3e1",
-      "issue_areas": [
-        "刑事程序与宪法权利 (第4/5/6/8修正案)",
-        "选举法、枪支与宪法第二修正案"
-      ],
-      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)",
       "citations": {
         "precedents": [
           {
@@ -29184,7 +29244,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:47Z",
+      "updated_at": "2026-12-15T08:49:45Z",
+      "fingerprint": "52757498fd4bb3e1",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)",
+        "选举法、枪支与宪法第二修正案"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2025-25-180",
@@ -29215,8 +29285,7 @@
         "filename": "2025_607us1r03_1o23.pdf",
         "size_bytes": 173588,
         "downloaded": true,
-        "sections": [],
-        "page_count": 4
+        "sections": []
       },
       "oral_arguments": null,
       "sources": {
@@ -29240,13 +29309,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-24T07:38:43Z",
-      "updated_at": "2026-12-15T08:48:48Z",
-      "fingerprint": "b677b50d1b9e120f",
-      "issue_areas": [
-        "其他联邦制定法与程序争议"
-      ],
-      "issue_area": "其他联邦制定法与程序争议",
       "citations": {
         "precedents": [
           {
@@ -29287,7 +29349,16 @@
           }
         ],
         "authorities": []
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-24T07:38:43Z",
+      "updated_at": "2026-12-15T08:48:48Z",
+      "fingerprint": "b677b50d1b9e120f",
+      "issue_areas": [
+        "其他联邦制定法与程序争议"
+      ],
+      "issue_area": "其他联邦制定法与程序争议"
     },
     {
       "id": "2025-25-52",
@@ -29326,8 +29397,7 @@
             "page": 2,
             "justice": null
           }
-        ],
-        "page_count": 6
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -29351,13 +29421,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": null,
-      "updated_at": "2026-12-15T08:48:49Z",
-      "fingerprint": "7a0c2ac7d9915b6f",
-      "issue_areas": [
-        "其他联邦制定法与程序争议"
-      ],
-      "issue_area": "其他联邦制定法与程序争议",
       "citations": {
         "precedents": [
           {
@@ -29440,7 +29503,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": null,
+      "updated_at": "2026-12-15T08:48:49Z",
+      "fingerprint": "7a0c2ac7d9915b6f",
+      "issue_areas": [
+        "其他联邦制定法与程序争议"
+      ],
+      "issue_area": "其他联邦制定法与程序争议"
     },
     {
       "id": "2025-24-1159",
@@ -29471,8 +29543,7 @@
         "filename": "2025_607us1r01_kjfm.pdf",
         "size_bytes": 224347,
         "downloaded": true,
-        "sections": [],
-        "page_count": 8
+        "sections": []
       },
       "oral_arguments": null,
       "sources": {
@@ -29496,13 +29567,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": null,
-      "updated_at": "2026-12-15T08:48:49Z",
-      "fingerprint": "e00f85c009154b0c",
-      "issue_areas": [
-        "刑事程序与宪法权利 (第4/5/6/8修正案)"
-      ],
-      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)",
       "citations": {
         "precedents": [
           {
@@ -29550,7 +29614,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": null,
+      "updated_at": "2026-12-15T08:48:49Z",
+      "fingerprint": "e00f85c009154b0c",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2024-24-809",
@@ -29581,8 +29654,7 @@
         "filename": "2024_606us2r67_8nka.pdf",
         "size_bytes": 181292,
         "downloaded": true,
-        "sections": [],
-        "page_count": 6
+        "sections": []
       },
       "oral_arguments": null,
       "sources": {
@@ -29606,13 +29678,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": null,
-      "updated_at": "2026-12-24T07:38:44Z",
-      "fingerprint": "55b8552ccd4bafd6",
-      "issue_areas": [
-        "刑事程序与宪法权利 (第4/5/6/8修正案)"
-      ],
-      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)",
       "citations": {
         "precedents": [
           {
@@ -29702,7 +29767,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": null,
+      "updated_at": "2026-12-24T07:38:44Z",
+      "fingerprint": "55b8552ccd4bafd6",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2024-24A884",
@@ -29862,8 +29936,7 @@
             "page": 92,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 113
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -29913,14 +29986,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-06T06:49:26Z",
-      "updated_at": "2026-12-24T07:38:45Z",
-      "fingerprint": "3481d2c959257bd9",
-      "issue_areas": [
-        "第十四修正案 · 平等保护与公民权",
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "第十四修正案 · 平等保护与公民权",
       "citations": {
         "precedents": [
           {
@@ -30196,7 +30261,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-06T06:49:26Z",
+      "updated_at": "2026-12-24T07:38:45Z",
+      "fingerprint": "3481d2c959257bd9",
+      "issue_areas": [
+        "第十四修正案 · 平等保护与公民权",
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "第十四修正案 · 平等保护与公民权"
     },
     {
       "id": "2024-24-354",
@@ -30369,8 +30444,7 @@
             "page": 57,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 94
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-354_3e07.pdf",
@@ -30415,13 +30489,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-06T06:49:29Z",
-      "updated_at": "2026-12-24T07:38:46Z",
-      "fingerprint": "2ff9017555996481",
-      "issue_areas": [
-        "权力分立与行政法"
-      ],
-      "issue_area": "权力分立与行政法",
       "citations": {
         "precedents": [
           {
@@ -30681,7 +30748,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-06T06:49:29Z",
+      "updated_at": "2026-12-24T07:38:46Z",
+      "fingerprint": "2ff9017555996481",
+      "issue_areas": [
+        "权力分立与行政法"
+      ],
+      "issue_area": "权力分立与行政法"
     },
     {
       "id": "2024-24-316",
@@ -30844,8 +30920,7 @@
             "page": 48,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 85
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-316_1a72.pdf",
@@ -30880,13 +30955,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-06T06:49:28Z",
-      "updated_at": "2026-12-24T07:38:46Z",
-      "fingerprint": "f98b4df1d83a348c",
-      "issue_areas": [
-        "权力分立与行政法"
-      ],
-      "issue_area": "权力分立与行政法",
       "citations": {
         "precedents": [
           {
@@ -31173,7 +31241,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-06T06:49:28Z",
+      "updated_at": "2026-12-24T07:38:46Z",
+      "fingerprint": "f98b4df1d83a348c",
+      "issue_areas": [
+        "权力分立与行政法"
+      ],
+      "issue_area": "权力分立与行政法"
     },
     {
       "id": "2024-24-297",
@@ -31343,8 +31420,7 @@
             "page": 72,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 136
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-297_2035.pdf",
@@ -31384,13 +31460,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-06T06:49:32Z",
-      "updated_at": "2026-12-24T07:38:50Z",
-      "fingerprint": "1ca5685563a45b3b",
-      "issue_areas": [
-        "第一修正案 · 言论与宗教自由"
-      ],
-      "issue_area": "第一修正案 · 言论与宗教自由",
       "citations": {
         "precedents": [
           {
@@ -31623,7 +31692,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-06T06:49:32Z",
+      "updated_at": "2026-12-24T07:38:50Z",
+      "fingerprint": "1ca5685563a45b3b",
+      "issue_areas": [
+        "第一修正案 · 言论与宗教自由"
+      ],
+      "issue_area": "第一修正案 · 言论与宗教自由"
     },
     {
       "id": "2024-23-1122",
@@ -31786,8 +31864,7 @@
             "page": 41,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 63
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1122_22p3.pdf",
@@ -31822,13 +31899,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-06T06:49:33Z",
-      "updated_at": "2026-12-15T08:49:46Z",
-      "fingerprint": "462c88a5752e3d1b",
-      "issue_areas": [
-        "第一修正案 · 言论与宗教自由"
-      ],
-      "issue_area": "第一修正案 · 言论与宗教自由",
       "citations": {
         "precedents": [
           {
@@ -32057,7 +32127,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-06T06:49:33Z",
+      "updated_at": "2026-12-15T08:49:46Z",
+      "fingerprint": "462c88a5752e3d1b",
+      "issue_areas": [
+        "第一修正案 · 言论与宗教自由"
+      ],
+      "issue_area": "第一修正案 · 言论与宗教自由"
     },
     {
       "id": "2024-23-7809",
@@ -32234,8 +32313,7 @@
             "page": 35,
             "justice": "Alito"
           }
-        ],
-        "page_count": 54
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-7809_9o6b.pdf",
@@ -32280,14 +32358,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:51Z",
-      "updated_at": "2026-12-24T07:38:53Z",
-      "fingerprint": "fafc37f97f98716c",
-      "issue_areas": [
-        "刑事程序与宪法权利 (第4/5/6/8修正案)",
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)",
       "citations": {
         "precedents": [
           {
@@ -32554,7 +32624,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:51Z",
+      "updated_at": "2026-12-24T07:38:53Z",
+      "fingerprint": "fafc37f97f98716c",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)",
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2024-23-1275",
@@ -32724,8 +32804,7 @@
             "page": 42,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 64
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1275_ba7d.pdf",
@@ -32765,13 +32844,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:51Z",
-      "updated_at": "2026-12-24T07:38:52Z",
-      "fingerprint": "2c213ab1e4c4042c",
-      "issue_areas": [
-        "第十四修正案 · 平等保护与公民权"
-      ],
-      "issue_area": "第十四修正案 · 平等保护与公民权",
       "citations": {
         "precedents": [
           {
@@ -33033,7 +33105,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:51Z",
+      "updated_at": "2026-12-24T07:38:52Z",
+      "fingerprint": "2c213ab1e4c4042c",
+      "issue_areas": [
+        "第十四修正案 · 平等保护与公民权"
+      ],
+      "issue_area": "第十四修正案 · 平等保护与公民权"
     },
     {
       "id": "2024-23-1270",
@@ -33205,8 +33286,7 @@
             "page": 23,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 48
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1270_2feh.pdf",
@@ -33246,14 +33326,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:52Z",
-      "updated_at": "2026-12-24T07:38:53Z",
-      "fingerprint": "5c894f296633240b",
-      "issue_areas": [
-        "移民法与国家安全",
-        "选举法、枪支与宪法第二修正案"
-      ],
-      "issue_area": "移民法与国家安全",
       "citations": {
         "precedents": [
           {
@@ -33500,7 +33572,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:52Z",
+      "updated_at": "2026-12-24T07:38:53Z",
+      "fingerprint": "5c894f296633240b",
+      "issue_areas": [
+        "移民法与国家安全",
+        "选举法、枪支与宪法第二修正案"
+      ],
+      "issue_area": "移民法与国家安全"
     },
     {
       "id": "2024-23-1002",
@@ -33661,8 +33743,7 @@
             "page": 23,
             "justice": "Alito"
           }
-        ],
-        "page_count": 44
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1002_5h25.pdf",
@@ -33697,14 +33778,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:50Z",
-      "updated_at": "2026-12-24T07:38:51Z",
-      "fingerprint": "3518682e6dc09e1c",
-      "issue_areas": [
-        "刑事程序与宪法权利 (第4/5/6/8修正案)",
-        "选举法、枪支与宪法第二修正案"
-      ],
-      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)",
       "citations": {
         "precedents": [
           {
@@ -33915,7 +33988,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:50Z",
+      "updated_at": "2026-12-24T07:38:51Z",
+      "fingerprint": "3518682e6dc09e1c",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)",
+        "选举法、枪支与宪法第二修正案"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2024-24-7",
@@ -34082,8 +34165,7 @@
             "page": 30,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 48
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-7_7j7a.pdf",
@@ -34123,14 +34205,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:55Z",
-      "updated_at": "2026-12-24T07:38:57Z",
-      "fingerprint": "2c13ff1e34636339",
-      "issue_areas": [
-        "环境法、土地与自然资源",
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "环境法、土地与自然资源",
       "citations": {
         "precedents": [
           {
@@ -34317,7 +34391,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:55Z",
+      "updated_at": "2026-12-24T07:38:57Z",
+      "fingerprint": "2c13ff1e34636339",
+      "issue_areas": [
+        "环境法、土地与自然资源",
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "环境法、土地与自然资源"
     },
     {
       "id": "2024-24-20",
@@ -34477,8 +34561,7 @@
             "page": 26,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 47
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-20_k536.pdf",
@@ -34513,14 +34596,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:56Z",
-      "updated_at": "2026-12-24T07:38:58Z",
-      "fingerprint": "406021613c6359ad",
-      "issue_areas": [
-        "第十四修正案 · 平等保护与公民权",
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "第十四修正案 · 平等保护与公民权",
       "citations": {
         "precedents": [
           {
@@ -34792,7 +34867,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:56Z",
+      "updated_at": "2026-12-24T07:38:58Z",
+      "fingerprint": "406021613c6359ad",
+      "issue_areas": [
+        "第十四修正案 · 平等保护与公民权",
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "第十四修正案 · 平等保护与公民权"
     },
     {
       "id": "2024-23-997",
@@ -34970,8 +35055,7 @@
             "page": 31,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 56
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-997_cbi8.pdf",
@@ -35016,14 +35100,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:55Z",
-      "updated_at": "2026-12-24T07:38:57Z",
-      "fingerprint": "27932ccb087e7139",
-      "issue_areas": [
-        "第十四修正案 · 平等保护与公民权",
-        "商事、税务、知识产权与劳工"
-      ],
-      "issue_area": "第十四修正案 · 平等保护与公民权",
       "citations": {
         "precedents": [
           {
@@ -35253,7 +35329,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:55Z",
+      "updated_at": "2026-12-24T07:38:57Z",
+      "fingerprint": "27932ccb087e7139",
+      "issue_areas": [
+        "第十四修正案 · 平等保护与公民权",
+        "商事、税务、知识产权与劳工"
+      ],
+      "issue_area": "第十四修正案 · 平等保护与公民权"
     },
     {
       "id": "2024-23-7483",
@@ -35427,8 +35513,7 @@
             "page": 25,
             "justice": "Alito"
           }
-        ],
-        "page_count": 43
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-7483_p83l.pdf",
@@ -35473,14 +35558,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:54Z",
-      "updated_at": "2026-12-24T07:38:55Z",
-      "fingerprint": "032d9f8b6ad5c426",
-      "issue_areas": [
-        "刑事程序与宪法权利 (第4/5/6/8修正案)",
-        "选举法、枪支与宪法第二修正案"
-      ],
-      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)",
       "citations": {
         "precedents": [
           {
@@ -35668,7 +35745,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:54Z",
+      "updated_at": "2026-12-24T07:38:55Z",
+      "fingerprint": "032d9f8b6ad5c426",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)",
+        "选举法、枪支与宪法第二修正案"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2024-23-1226",
@@ -35830,8 +35917,7 @@
             "page": 25,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 41
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1226_94k8.pdf",
@@ -35866,14 +35952,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:54Z",
-      "updated_at": "2026-12-24T07:38:56Z",
-      "fingerprint": "33c49724ce51eaae",
-      "issue_areas": [
-        "权力分立与行政法",
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "权力分立与行政法",
       "citations": {
         "precedents": [
           {
@@ -36118,7 +36196,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:54Z",
+      "updated_at": "2026-12-24T07:38:56Z",
+      "fingerprint": "33c49724ce51eaae",
+      "issue_areas": [
+        "权力分立与行政法",
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "权力分立与行政法"
     },
     {
       "id": "2024-23-1187",
@@ -36280,8 +36368,7 @@
             "page": 17,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 35
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1187_h3cj.pdf",
@@ -36316,14 +36403,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:53Z",
-      "updated_at": "2026-12-24T07:38:54Z",
-      "fingerprint": "8cdbe59d72251f33",
-      "issue_areas": [
-        "权力分立与行政法",
-        "商事、税务、知识产权与劳工"
-      ],
-      "issue_area": "权力分立与行政法",
       "citations": {
         "precedents": [
           {
@@ -36577,7 +36656,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:53Z",
+      "updated_at": "2026-12-24T07:38:54Z",
+      "fingerprint": "8cdbe59d72251f33",
+      "issue_areas": [
+        "权力分立与行政法",
+        "商事、税务、知识产权与劳工"
+      ],
+      "issue_area": "权力分立与行政法"
     },
     {
       "id": "2024-23-477",
@@ -36769,8 +36858,7 @@
             "page": 113,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 116
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-477_hgdj.pdf",
@@ -36825,14 +36913,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:49:01Z",
-      "updated_at": "2026-12-24T07:39:00Z",
-      "fingerprint": "8ee09ae5edaebdfb",
-      "issue_areas": [
-        "第十四修正案 · 平等保护与公民权",
-        "刑事程序与宪法权利 (第4/5/6/8修正案)"
-      ],
-      "issue_area": "第十四修正案 · 平等保护与公民权",
       "citations": {
         "precedents": [
           {
@@ -37127,7 +37207,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:49:01Z",
+      "updated_at": "2026-12-24T07:39:00Z",
+      "fingerprint": "8ee09ae5edaebdfb",
+      "issue_areas": [
+        "第十四修正案 · 平等保护与公民权",
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
+      ],
+      "issue_area": "第十四修正案 · 平等保护与公民权"
     },
     {
       "id": "2024-23-1324",
@@ -37290,8 +37380,7 @@
             "page": 21,
             "justice": "Barrett"
           }
-        ],
-        "page_count": 37
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1324_7k5h.pdf",
@@ -37326,13 +37415,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:49:02Z",
-      "updated_at": "2026-12-24T07:39:01Z",
-      "fingerprint": "8f28b0aeeeebc54c",
-      "issue_areas": [
-        "其他联邦制定法与程序争议"
-      ],
-      "issue_area": "其他联邦制定法与程序争议",
       "citations": {
         "precedents": [
           {
@@ -37563,7 +37645,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:49:02Z",
+      "updated_at": "2026-12-24T07:39:01Z",
+      "fingerprint": "8f28b0aeeeebc54c",
+      "issue_areas": [
+        "其他联邦制定法与程序争议"
+      ],
+      "issue_area": "其他联邦制定法与程序争议"
     },
     {
       "id": "2024-23-1300",
@@ -37724,8 +37815,7 @@
             "page": 27,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 51
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1300_ifjm.pdf",
@@ -37760,14 +37850,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:57Z",
-      "updated_at": "2026-12-24T07:38:59Z",
-      "fingerprint": "7df7b5823cb1b5f6",
-      "issue_areas": [
-        "权力分立与行政法",
-        "环境法、土地与自然资源"
-      ],
-      "issue_area": "权力分立与行政法",
       "citations": {
         "precedents": [
           {
@@ -38005,7 +38087,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:57Z",
+      "updated_at": "2026-12-24T07:38:59Z",
+      "fingerprint": "7df7b5823cb1b5f6",
+      "issue_areas": [
+        "权力分立与行政法",
+        "环境法、土地与自然资源"
+      ],
+      "issue_area": "权力分立与行政法"
     },
     {
       "id": "2024-23-1229",
@@ -38168,8 +38260,7 @@
             "page": 24,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 40
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1229_3eah.pdf",
@@ -38204,14 +38295,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:58Z",
-      "updated_at": "2026-12-24T07:38:59Z",
-      "fingerprint": "2befceb3499e9877",
-      "issue_areas": [
-        "环境法、土地与自然资源",
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "环境法、土地与自然资源",
       "citations": {
         "precedents": [
           {
@@ -38388,7 +38471,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:58Z",
+      "updated_at": "2026-12-24T07:38:59Z",
+      "fingerprint": "2befceb3499e9877",
+      "issue_areas": [
+        "环境法、土地与自然资源",
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "环境法、土地与自然资源"
     },
     {
       "id": "2024-23-1067",
@@ -38538,8 +38631,7 @@
             "page": 19,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 20
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1067_3nb3.pdf",
@@ -38574,14 +38666,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:48:58Z",
-      "updated_at": "2026-12-24T07:39:00Z",
-      "fingerprint": "4221ecfb477a2049",
-      "issue_areas": [
-        "环境法、土地与自然资源",
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "环境法、土地与自然资源",
       "citations": {
         "precedents": [
           {
@@ -38627,7 +38711,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:48:58Z",
+      "updated_at": "2026-12-24T07:39:00Z",
+      "fingerprint": "4221ecfb477a2049",
+      "issue_areas": [
+        "环境法、土地与自然资源",
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "环境法、土地与自然资源"
     },
     {
       "id": "2024-24-416",
@@ -38790,8 +38884,7 @@
             "page": 12,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 23
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-416_m54f.pdf",
@@ -38826,14 +38919,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:49:04Z",
-      "updated_at": "2026-12-24T07:39:02Z",
-      "fingerprint": "af9d6a43449e1351",
-      "issue_areas": [
-        "商事、税务、知识产权与劳工",
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "商事、税务、知识产权与劳工",
       "citations": {
         "precedents": [
           {
@@ -38980,7 +39065,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:49:04Z",
+      "updated_at": "2026-12-24T07:39:02Z",
+      "fingerprint": "af9d6a43449e1351",
+      "issue_areas": [
+        "商事、税务、知识产权与劳工",
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "商事、税务、知识产权与劳工"
     },
     {
       "id": "2024-24-362",
@@ -39033,8 +39128,7 @@
             "page": 22,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 29
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-362_m7i2.pdf",
@@ -39069,14 +39163,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-24T07:39:03Z",
-      "updated_at": "2026-12-24T07:39:03Z",
-      "fingerprint": "3247c12411b6842c",
-      "issue_areas": [
-        "商事、税务、知识产权与劳工",
-        "刑事程序与宪法权利 (第4/5/6/8修正案)"
-      ],
-      "issue_area": "商事、税务、知识产权与劳工",
       "citations": {
         "precedents": [
           {
@@ -39265,7 +39351,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-24T07:39:03Z",
+      "updated_at": "2026-12-24T07:39:03Z",
+      "fingerprint": "3247c12411b6842c",
+      "issue_areas": [
+        "商事、税务、知识产权与劳工",
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
+      ],
+      "issue_area": "商事、税务、知识产权与劳工"
     },
     {
       "id": "2024-24-320",
@@ -39311,8 +39407,7 @@
             "page": 4,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 18
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-320_50e5.pdf",
@@ -39341,14 +39436,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-24T07:39:04Z",
-      "updated_at": "2026-12-24T07:39:04Z",
-      "fingerprint": "f5b82ae052b86ee4",
-      "issue_areas": [
-        "联邦民事程序、管辖权与仲裁",
-        "权力分立与行政法"
-      ],
-      "issue_area": "联邦民事程序、管辖权与仲裁",
       "citations": {
         "precedents": [
           {
@@ -39476,7 +39563,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-24T07:39:04Z",
+      "updated_at": "2026-12-24T07:39:04Z",
+      "fingerprint": "f5b82ae052b86ee4",
+      "issue_areas": [
+        "联邦民事程序、管辖权与仲裁",
+        "权力分立与行政法"
+      ],
+      "issue_area": "联邦民事程序、管辖权与仲裁"
     },
     {
       "id": "2024-24-275",
@@ -39644,8 +39741,7 @@
             "page": 19,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 21
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-275_8m59.pdf",
@@ -39685,13 +39781,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:49:06Z",
-      "updated_at": "2026-12-24T07:39:03Z",
-      "fingerprint": "a56fb0b0266476c2",
-      "issue_areas": [
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "联邦民事程序、管辖权与仲裁",
       "citations": {
         "precedents": [
           {
@@ -39845,7 +39934,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:49:06Z",
+      "updated_at": "2026-12-24T07:39:03Z",
+      "fingerprint": "a56fb0b0266476c2",
+      "issue_areas": [
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "联邦民事程序、管辖权与仲裁"
     },
     {
       "id": "2024-24-249",
@@ -39905,8 +40003,7 @@
             "page": 21,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 27
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-249_la7n.pdf",
@@ -39946,13 +40043,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-24T07:39:05Z",
-      "updated_at": "2026-12-24T07:39:05Z",
-      "fingerprint": "ee925983764b2004",
-      "issue_areas": [
-        "第十四修正案 · 平等保护与公民权"
-      ],
-      "issue_area": "第十四修正案 · 平等保护与公民权",
       "citations": {
         "precedents": [
           {
@@ -40192,7 +40282,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-24T07:39:05Z",
+      "updated_at": "2026-12-24T07:39:05Z",
+      "fingerprint": "ee925983764b2004",
+      "issue_areas": [
+        "第十四修正案 · 平等保护与公民权"
+      ],
+      "issue_area": "第十四修正案 · 平等保护与公民权"
     },
     {
       "id": "2024-23-1345",
@@ -40238,8 +40337,7 @@
             "page": 5,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 19
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1345_pok0.pdf",
@@ -40268,14 +40366,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-24T07:39:01Z",
-      "updated_at": "2026-12-24T07:39:01Z",
-      "fingerprint": "421629dd723c83d9",
-      "issue_areas": [
-        "刑事程序与宪法权利 (第4/5/6/8修正案)",
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)",
       "citations": {
         "precedents": [
           {
@@ -40429,7 +40519,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-24T07:39:01Z",
+      "updated_at": "2026-12-24T07:39:01Z",
+      "fingerprint": "421629dd723c83d9",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)",
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2024-24-304",
@@ -40479,8 +40579,7 @@
             "page": 3,
             "justice": "Kavanaugh"
           }
-        ],
-        "page_count": 10
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-304_4g15.pdf",
@@ -40514,14 +40613,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-24T07:39:06Z",
-      "updated_at": "2026-12-24T07:39:06Z",
-      "fingerprint": "5dedf5804e322c80",
-      "issue_areas": [
-        "联邦民事程序、管辖权与仲裁",
-        "第十四修正案 · 平等保护与公民权"
-      ],
-      "issue_area": "联邦民事程序、管辖权与仲裁",
       "citations": {
         "precedents": [
           {
@@ -40571,7 +40662,17 @@
           }
         ],
         "authorities": []
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-24T07:39:06Z",
+      "updated_at": "2026-12-24T07:39:06Z",
+      "fingerprint": "5dedf5804e322c80",
+      "issue_areas": [
+        "联邦民事程序、管辖权与仲裁",
+        "第十四修正案 · 平等保护与公民权"
+      ],
+      "issue_area": "联邦民事程序、管辖权与仲裁"
     },
     {
       "id": "2024-24-154",
@@ -40631,8 +40732,7 @@
             "page": 34,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 44
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-154_5f57.pdf",
@@ -40672,14 +40772,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-24T07:39:10Z",
-      "updated_at": "2026-12-24T07:39:10Z",
-      "fingerprint": "d9b9ca9a915f4234",
-      "issue_areas": [
-        "第一修正案 · 言论与宗教自由",
-        "商事、税务、知识产权与劳工"
-      ],
-      "issue_area": "第一修正案 · 言论与宗教自由",
       "citations": {
         "precedents": [
           {
@@ -40876,7 +40968,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-24T07:39:10Z",
+      "updated_at": "2026-12-24T07:39:10Z",
+      "fingerprint": "d9b9ca9a915f4234",
+      "issue_areas": [
+        "第一修正案 · 言论与宗教自由",
+        "商事、税务、知识产权与劳工"
+      ],
+      "issue_area": "第一修正案 · 言论与宗教自由"
     },
     {
       "id": "2024-23-1259",
@@ -41037,8 +41139,7 @@
             "page": 15,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 21
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1259_6k4c.pdf",
@@ -41073,13 +41174,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:49:11Z",
-      "updated_at": "2026-12-24T07:39:11Z",
-      "fingerprint": "873bb6a0b3a19d9e",
-      "issue_areas": [
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "联邦民事程序、管辖权与仲裁",
       "citations": {
         "precedents": [
           {
@@ -41234,7 +41328,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:49:11Z",
+      "updated_at": "2026-12-24T07:39:11Z",
+      "fingerprint": "873bb6a0b3a19d9e",
+      "issue_areas": [
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "联邦民事程序、管辖权与仲裁"
     },
     {
       "id": "2024-23-1201",
@@ -41280,8 +41383,7 @@
             "page": 4,
             "justice": "Alito"
           }
-        ],
-        "page_count": 17
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1201_5b35.pdf",
@@ -41310,14 +41412,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-24T07:39:10Z",
-      "updated_at": "2026-12-24T07:39:11Z",
-      "fingerprint": "9c1a94186d38059f",
-      "issue_areas": [
-        "联邦民事程序、管辖权与仲裁",
-        "第十四修正案 · 平等保护与公民权"
-      ],
-      "issue_area": "联邦民事程序、管辖权与仲裁",
       "citations": {
         "precedents": [
           {
@@ -41510,7 +41604,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-24T07:39:10Z",
+      "updated_at": "2026-12-24T07:39:11Z",
+      "fingerprint": "9c1a94186d38059f",
+      "issue_areas": [
+        "联邦民事程序、管辖权与仲裁",
+        "第十四修正案 · 平等保护与公民权"
+      ],
+      "issue_area": "联邦民事程序、管辖权与仲裁"
     },
     {
       "id": "2024-23-1141",
@@ -41570,8 +41674,7 @@
             "page": 22,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 25
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1141_8o6g.pdf",
@@ -41611,13 +41714,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-24T07:39:08Z",
-      "updated_at": "2026-12-24T07:39:08Z",
-      "fingerprint": "f9754fc8ab7c0a14",
-      "issue_areas": [
-        "选举法、枪支与宪法第二修正案"
-      ],
-      "issue_area": "选举法、枪支与宪法第二修正案",
       "citations": {
         "precedents": [
           {
@@ -41747,7 +41843,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-24T07:39:08Z",
+      "updated_at": "2026-12-24T07:39:08Z",
+      "fingerprint": "f9754fc8ab7c0a14",
+      "issue_areas": [
+        "选举法、枪支与宪法第二修正案"
+      ],
+      "issue_area": "选举法、枪支与宪法第二修正案"
     },
     {
       "id": "2024-23-1039",
@@ -41800,8 +41905,7 @@
             "page": 12,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 26
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1039_k86m.pdf",
@@ -41836,13 +41940,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-24T07:39:07Z",
-      "updated_at": "2026-12-24T07:39:07Z",
-      "fingerprint": "8aa9ecc517fde111",
-      "issue_areas": [
-        "第十四修正案 · 平等保护与公民权"
-      ],
-      "issue_area": "第十四修正案 · 平等保护与公民权",
       "citations": {
         "precedents": [
           {
@@ -42005,7 +42102,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-24T07:39:07Z",
+      "updated_at": "2026-12-24T07:39:07Z",
+      "fingerprint": "8aa9ecc517fde111",
+      "issue_areas": [
+        "第十四修正案 · 平等保护与公民权"
+      ],
+      "issue_area": "第十四修正案 · 平等保护与公民权"
     },
     {
       "id": "2024-23-975",
@@ -42153,8 +42259,7 @@
             "page": 25,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 38
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-975_5h26.pdf",
@@ -42189,14 +42294,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:49:12Z",
-      "updated_at": "2026-12-24T07:39:12Z",
-      "fingerprint": "1f5a3e6c04e3fa74",
-      "issue_areas": [
-        "环境法、土地与自然资源",
-        "权力分立与行政法"
-      ],
-      "issue_area": "环境法、土地与自然资源",
       "citations": {
         "precedents": [
           {
@@ -42399,7 +42496,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:49:12Z",
+      "updated_at": "2026-12-24T07:39:12Z",
+      "fingerprint": "1f5a3e6c04e3fa74",
+      "issue_areas": [
+        "环境法、土地与自然资源",
+        "权力分立与行政法"
+      ],
+      "issue_area": "环境法、土地与自然资源"
     },
     {
       "id": "2024-24-394",
@@ -42440,8 +42547,7 @@
             "page": 2,
             "justice": null
           }
-        ],
-        "page_count": 5
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-394_3135.pdf",
@@ -42469,17 +42575,19 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
+      "citations": {
+        "precedents": [],
+        "authorities": []
+      },
+      "is_landmark": false,
+      "landmark_note": null,
       "oyez_checked_at": "2026-12-24T07:39:13Z",
       "updated_at": "2026-12-24T07:39:13Z",
       "fingerprint": "5461e4267e56a3a7",
       "issue_areas": [
         "第一修正案 · 言论与宗教自由"
       ],
-      "issue_area": "第一修正案 · 言论与宗教自由",
-      "citations": {
-        "precedents": [],
-        "authorities": []
-      }
+      "issue_area": "第一修正案 · 言论与宗教自由"
     },
     {
       "id": "2024-23-909",
@@ -42650,8 +42758,7 @@
             "page": 45,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 53
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-909_6k4c.pdf",
@@ -42696,13 +42803,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:49:14Z",
-      "updated_at": "2026-12-24T07:39:13Z",
-      "fingerprint": "8dcc0b96353e056a",
-      "issue_areas": [
-        "商事、税务、知识产权与劳工"
-      ],
-      "issue_area": "商事、税务、知识产权与劳工",
       "citations": {
         "precedents": [
           {
@@ -42892,7 +42992,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:49:14Z",
+      "updated_at": "2026-12-24T07:39:13Z",
+      "fingerprint": "8dcc0b96353e056a",
+      "issue_areas": [
+        "商事、税务、知识产权与劳工"
+      ],
+      "issue_area": "商事、税务、知识产权与劳工"
     },
     {
       "id": "2024-24A1007",
@@ -42945,8 +43054,7 @@
             "page": 11,
             "justice": "Alito"
           }
-        ],
-        "page_count": 25
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -42981,13 +43089,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": null,
-      "updated_at": "2026-12-24T07:39:14Z",
-      "fingerprint": "14b350c688efd920",
-      "issue_areas": [
-        "移民法与国家安全"
-      ],
-      "issue_area": "移民法与国家安全",
       "citations": {
         "precedents": [
           {
@@ -43172,7 +43273,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": null,
+      "updated_at": "2026-12-24T07:39:14Z",
+      "fingerprint": "14b350c688efd920",
+      "issue_areas": [
+        "移民法与国家安全"
+      ],
+      "issue_area": "移民法与国家安全"
     },
     {
       "id": "2024-23-1239",
@@ -43225,8 +43335,7 @@
             "page": 13,
             "justice": "Kavanaugh"
           }
-        ],
-        "page_count": 20
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1239_09m1.pdf",
@@ -43261,14 +43370,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-24T07:39:15Z",
-      "updated_at": "2026-12-24T07:39:15Z",
-      "fingerprint": "0380d5dfb2790bcd",
-      "issue_areas": [
-        "刑事程序与宪法权利 (第4/5/6/8修正案)",
-        "选举法、枪支与宪法第二修正案"
-      ],
-      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)",
       "citations": {
         "precedents": [
           {
@@ -43406,7 +43507,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-24T07:39:15Z",
+      "updated_at": "2026-12-24T07:39:15Z",
+      "fingerprint": "0380d5dfb2790bcd",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)",
+        "选举法、枪支与宪法第二修正案"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2024-23-861",
@@ -43569,8 +43680,7 @@
             "page": 20,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 37
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-861_7k8b.pdf",
@@ -43605,13 +43715,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:49:16Z",
-      "updated_at": "2026-12-24T07:39:16Z",
-      "fingerprint": "ee2024e7284c5276",
-      "issue_areas": [
-        "移民法与国家安全"
-      ],
-      "issue_area": "移民法与国家安全",
       "citations": {
         "precedents": [
           {
@@ -43859,7 +43962,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:49:16Z",
+      "updated_at": "2026-12-24T07:39:16Z",
+      "fingerprint": "ee2024e7284c5276",
+      "issue_areas": [
+        "移民法与国家安全",
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "移民法与国家安全"
     },
     {
       "id": "2024-23-715",
@@ -44002,8 +44115,7 @@
             "page": 21,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 39
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-715_8837.pdf",
@@ -44038,14 +44150,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:49:17Z",
-      "updated_at": "2026-12-24T07:39:16Z",
-      "fingerprint": "52b71d6d0d7c564b",
-      "issue_areas": [
-        "商事、税务、知识产权与劳工",
-        "第十四修正案 · 平等保护与公民权"
-      ],
-      "issue_area": "商事、税务、知识产权与劳工",
       "citations": {
         "precedents": [
           {
@@ -44220,7 +44324,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:49:17Z",
+      "updated_at": "2026-12-24T07:39:16Z",
+      "fingerprint": "52b71d6d0d7c564b",
+      "issue_areas": [
+        "商事、税务、知识产权与劳工",
+        "第十四修正案 · 平等保护与公民权"
+      ],
+      "issue_area": "商事、税务、知识产权与劳工"
     },
     {
       "id": "2024-23-929",
@@ -44355,8 +44469,7 @@
             "page": 48,
             "justice": "Barrett"
           }
-        ],
-        "page_count": 51
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-929_3ebh.pdf",
@@ -44401,13 +44514,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:49:17Z",
-      "updated_at": "2026-12-24T07:39:17Z",
-      "fingerprint": "a34e7045c56f7da8",
-      "issue_areas": [
-        "移民法与国家安全"
-      ],
-      "issue_area": "移民法与国家安全",
       "citations": {
         "precedents": [
           {
@@ -44624,7 +44730,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:49:17Z",
+      "updated_at": "2026-12-24T07:39:17Z",
+      "fingerprint": "a34e7045c56f7da8",
+      "issue_areas": [
+        "移民法与国家安全"
+      ],
+      "issue_area": "移民法与国家安全"
     },
     {
       "id": "2024-23-1007",
@@ -44677,8 +44792,7 @@
             "page": 18,
             "justice": "Alito"
           }
-        ],
-        "page_count": 21
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1007_8ok0.pdf",
@@ -44713,14 +44827,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-24T07:39:17Z",
-      "updated_at": "2026-12-24T07:39:18Z",
-      "fingerprint": "e5295dbc7aade491",
-      "issue_areas": [
-        "商事、税务、知识产权与劳工",
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "商事、税务、知识产权与劳工",
       "citations": {
         "precedents": [
           {
@@ -44904,7 +45010,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-24T07:39:17Z",
+      "updated_at": "2026-12-24T07:39:18Z",
+      "fingerprint": "e5295dbc7aade491",
+      "issue_areas": [
+        "商事、税务、知识产权与劳工",
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "商事、税务、知识产权与劳工"
     },
     {
       "id": "2024-24A931",
@@ -44964,8 +45080,7 @@
             "page": 23,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 25
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -45005,14 +45120,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": null,
-      "updated_at": "2026-12-24T07:39:19Z",
-      "fingerprint": "2ada25f4c681b91f",
-      "issue_areas": [
-        "移民法与国家安全",
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "移民法与国家安全",
       "citations": {
         "precedents": [
           {
@@ -45214,7 +45321,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": null,
+      "updated_at": "2026-12-24T07:39:19Z",
+      "fingerprint": "2ada25f4c681b91f",
+      "issue_areas": [
+        "移民法与国家安全",
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
+      ],
+      "issue_area": "移民法与国家安全"
     },
     {
       "id": "2024-24A910",
@@ -45260,8 +45377,7 @@
             "page": 4,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 22
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -45296,14 +45412,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": null,
-      "updated_at": "2026-12-24T07:39:20Z",
-      "fingerprint": "d8a3a5fc6b347f94",
-      "issue_areas": [
-        "权力分立与行政法",
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "权力分立与行政法",
       "citations": {
         "precedents": [
           {
@@ -45497,7 +45605,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": null,
+      "updated_at": "2026-12-24T07:39:20Z",
+      "fingerprint": "d8a3a5fc6b347f94",
+      "issue_areas": [
+        "权力分立与行政法",
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "权力分立与行政法"
     },
     {
       "id": "2024-23-365",
@@ -45632,8 +45750,7 @@
             "page": 32,
             "justice": "Kavanaugh"
           }
-        ],
-        "page_count": 59
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-365_3307.pdf",
@@ -45678,13 +45795,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:49:20Z",
-      "updated_at": "2026-12-24T07:39:20Z",
-      "fingerprint": "5d224059a7c1d0ad",
-      "issue_areas": [
-        "商事、税务、知识产权与劳工"
-      ],
-      "issue_area": "商事、税务、知识产权与劳工",
       "citations": {
         "precedents": [
           {
@@ -45945,7 +46055,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:49:20Z",
+      "updated_at": "2026-12-24T07:39:20Z",
+      "fingerprint": "5d224059a7c1d0ad",
+      "issue_areas": [
+        "商事、税务、知识产权与劳工"
+      ],
+      "issue_area": "商事、税务、知识产权与劳工"
     },
     {
       "id": "2024-23-1038",
@@ -45998,8 +46117,7 @@
             "page": 52,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 53
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1038_l1gk.pdf",
@@ -46034,13 +46152,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-24T07:39:21Z",
-      "updated_at": "2026-12-24T07:39:22Z",
-      "fingerprint": "2093d1c5f326bfef",
-      "issue_areas": [
-        "权力分立与行政法"
-      ],
-      "issue_area": "权力分立与行政法",
       "citations": {
         "precedents": [
           {
@@ -46269,7 +46380,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-24T07:39:21Z",
+      "updated_at": "2026-12-24T07:39:22Z",
+      "fingerprint": "2093d1c5f326bfef",
+      "issue_areas": [
+        "权力分立与行政法"
+      ],
+      "issue_area": "权力分立与行政法"
     },
     {
       "id": "2024-23-852",
@@ -46440,8 +46560,7 @@
             "page": 57,
             "justice": "Alito"
           }
-        ],
-        "page_count": 62
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-852_h315.pdf",
@@ -46496,13 +46615,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:49:22Z",
-      "updated_at": "2026-12-24T07:39:23Z",
-      "fingerprint": "2f0880fa481e6bf2",
-      "issue_areas": [
-        "选举法、枪支与宪法第二修正案"
-      ],
-      "issue_area": "选举法、枪支与宪法第二修正案",
       "citations": {
         "precedents": [
           {
@@ -46724,7 +46836,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:49:22Z",
+      "updated_at": "2026-12-24T07:39:23Z",
+      "fingerprint": "2f0880fa481e6bf2",
+      "issue_areas": [
+        "选举法、枪支与宪法第二修正案"
+      ],
+      "issue_area": "选举法、枪支与宪法第二修正案"
     },
     {
       "id": "2024-23-824",
@@ -46878,8 +46999,7 @@
             "page": 23,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 26
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-824_hhdp.pdf",
@@ -46914,14 +47034,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:49:21Z",
-      "updated_at": "2026-12-24T07:39:22Z",
-      "fingerprint": "d84cdbfccc642546",
-      "issue_areas": [
-        "商事、税务、知识产权与劳工",
-        "联邦民事程序、管辖权与仲裁"
-      ],
-      "issue_area": "商事、税务、知识产权与劳工",
       "citations": {
         "precedents": [
           {
@@ -47099,7 +47211,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:49:21Z",
+      "updated_at": "2026-12-24T07:39:22Z",
+      "fingerprint": "d84cdbfccc642546",
+      "issue_areas": [
+        "商事、税务、知识产权与劳工",
+        "联邦民事程序、管辖权与仲裁"
+      ],
+      "issue_area": "商事、税务、知识产权与劳工"
     },
     {
       "id": "2024-23-825",
@@ -47242,8 +47364,7 @@
             "page": 18,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 37
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-825_2je3.pdf",
@@ -47278,14 +47399,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:49:24Z",
-      "updated_at": "2026-12-24T07:39:23Z",
-      "fingerprint": "f20ba359769bc274",
-      "issue_areas": [
-        "刑事程序与宪法权利 (第4/5/6/8修正案)",
-        "选举法、枪支与宪法第二修正案"
-      ],
-      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)",
       "citations": {
         "precedents": [
           {
@@ -47498,7 +47611,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:49:24Z",
+      "updated_at": "2026-12-24T07:39:23Z",
+      "fingerprint": "f20ba359769bc274",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)",
+        "选举法、枪支与宪法第二修正案"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2024-23-1095",
@@ -47558,8 +47681,7 @@
             "page": 15,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 17
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1095_1o8l.pdf",
@@ -47599,13 +47721,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-24T07:39:24Z",
-      "updated_at": "2026-12-24T07:39:24Z",
-      "fingerprint": "caec6cabd210786a",
-      "issue_areas": [
-        "其他联邦制定法与程序争议"
-      ],
-      "issue_area": "其他联邦制定法与程序争议",
       "citations": {
         "precedents": [
           {
@@ -47800,7 +47915,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-24T07:39:24Z",
+      "updated_at": "2026-12-24T07:39:24Z",
+      "fingerprint": "caec6cabd210786a",
+      "issue_areas": [
+        "其他联邦制定法与程序争议"
+      ],
+      "issue_area": "其他联邦制定法与程序争议"
     },
     {
       "id": "2024-23-713",
@@ -47963,8 +48087,7 @@
             "page": 21,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 41
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-713_5iel.pdf",
@@ -47999,13 +48122,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:49:25Z",
-      "updated_at": "2026-12-24T07:39:25Z",
-      "fingerprint": "7f763035432469dc",
-      "issue_areas": [
-        "其他联邦制定法与程序争议"
-      ],
-      "issue_area": "其他联邦制定法与程序争议",
       "citations": {
         "precedents": [
           {
@@ -48241,7 +48357,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:49:25Z",
+      "updated_at": "2026-12-24T07:39:25Z",
+      "fingerprint": "7f763035432469dc",
+      "issue_areas": [
+        "其他联邦制定法与程序争议"
+      ],
+      "issue_area": "其他联邦制定法与程序争议"
     },
     {
       "id": "2024-23-753",
@@ -48409,8 +48534,7 @@
             "page": 24,
             "justice": "Barrett"
           }
-        ],
-        "page_count": 37
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-753_5i26.pdf",
@@ -48445,14 +48569,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:49:26Z",
-      "updated_at": "2026-12-24T07:39:25Z",
-      "fingerprint": "19db0fdc9d373495",
-      "issue_areas": [
-        "环境法、土地与自然资源",
-        "权力分立与行政法"
-      ],
-      "issue_area": "环境法、土地与自然资源",
       "citations": {
         "precedents": [
           {
@@ -48670,7 +48786,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:49:26Z",
+      "updated_at": "2026-12-24T07:39:25Z",
+      "fingerprint": "19db0fdc9d373495",
+      "issue_areas": [
+        "环境法、土地与自然资源",
+        "权力分立与行政法"
+      ],
+      "issue_area": "环境法、土地与自然资源"
     },
     {
       "id": "2024-23-971",
@@ -48716,8 +48842,7 @@
             "page": 4,
             "justice": "Alito"
           }
-        ],
-        "page_count": 18
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-971_4mi5.pdf",
@@ -48746,14 +48871,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-24T07:39:27Z",
-      "updated_at": "2026-12-24T07:39:27Z",
-      "fingerprint": "e74a9dd245ad69e5",
-      "issue_areas": [
-        "联邦民事程序、管辖权与仲裁",
-        "第十四修正案 · 平等保护与公民权"
-      ],
-      "issue_area": "联邦民事程序、管辖权与仲裁",
       "citations": {
         "precedents": [
           {
@@ -48925,7 +49042,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-24T07:39:27Z",
+      "updated_at": "2026-12-24T07:39:27Z",
+      "fingerprint": "e74a9dd245ad69e5",
+      "issue_areas": [
+        "联邦民事程序、管辖权与仲裁",
+        "第十四修正案 · 平等保护与公民权"
+      ],
+      "issue_area": "联邦民事程序、管辖权与仲裁"
     },
     {
       "id": "2024-23-900",
@@ -48978,8 +49105,7 @@
             "page": 11,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 15
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-900_f2ah.pdf",
@@ -49014,13 +49140,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-24T07:39:26Z",
-      "updated_at": "2026-12-24T07:39:26Z",
-      "fingerprint": "17f8b460f5fa7c7f",
-      "issue_areas": [
-        "商事、税务、知识产权与劳工"
-      ],
-      "issue_area": "商事、税务、知识产权与劳工",
       "citations": {
         "precedents": [
           {
@@ -49102,7 +49221,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-24T07:39:26Z",
+      "updated_at": "2026-12-24T07:39:26Z",
+      "fingerprint": "17f8b460f5fa7c7f",
+      "issue_areas": [
+        "商事、税务、知识产权与劳工"
+      ],
+      "issue_area": "商事、税务、知识产权与劳工"
     },
     {
       "id": "2024-23-621",
@@ -49265,8 +49393,7 @@
             "page": 18,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 36
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-621_n7j3.pdf",
@@ -49301,14 +49428,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:49:29Z",
-      "updated_at": "2026-12-24T07:39:28Z",
-      "fingerprint": "4c67555628dafca6",
-      "issue_areas": [
-        "联邦民事程序、管辖权与仲裁",
-        "第十四修正案 · 平等保护与公民权"
-      ],
-      "issue_area": "联邦民事程序、管辖权与仲裁",
       "citations": {
         "precedents": [
           {
@@ -49536,7 +49655,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:49:29Z",
+      "updated_at": "2026-12-24T07:39:28Z",
+      "fingerprint": "4c67555628dafca6",
+      "issue_areas": [
+        "联邦民事程序、管辖权与仲裁",
+        "第十四修正案 · 平等保护与公民权"
+      ],
+      "issue_area": "联邦民事程序、管辖权与仲裁"
     },
     {
       "id": "2024-22-7466",
@@ -49704,8 +49833,7 @@
             "page": 37,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 81
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/22-7466_c9dh.pdf",
@@ -49745,14 +49873,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:49:28Z",
-      "updated_at": "2026-12-24T07:39:28Z",
-      "fingerprint": "9b4233253f6fb0bf",
-      "issue_areas": [
-        "刑事程序与宪法权利 (第4/5/6/8修正案)",
-        "第十四修正案 · 平等保护与公民权"
-      ],
-      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)",
       "citations": {
         "precedents": [
           {
@@ -49946,7 +50066,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:49:28Z",
+      "updated_at": "2026-12-24T07:39:28Z",
+      "fingerprint": "9b4233253f6fb0bf",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)",
+        "第十四修正案 · 平等保护与公民权"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2024-23-867",
@@ -50099,8 +50229,7 @@
             "page": 5,
             "justice": "Sotomayor"
           }
-        ],
-        "page_count": 27
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-867_4256.pdf",
@@ -50129,14 +50258,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:49:31Z",
-      "updated_at": "2026-12-24T07:39:30Z",
-      "fingerprint": "8e3c9850f15012dd",
-      "issue_areas": [
-        "联邦民事程序、管辖权与仲裁",
-        "权力分立与行政法"
-      ],
-      "issue_area": "联邦民事程序、管辖权与仲裁",
       "citations": {
         "precedents": [
           {
@@ -50304,7 +50425,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:49:31Z",
+      "updated_at": "2026-12-24T07:39:30Z",
+      "fingerprint": "8e3c9850f15012dd",
+      "issue_areas": [
+        "联邦民事程序、管辖权与仲裁",
+        "权力分立与行政法"
+      ],
+      "issue_area": "联邦民事程序、管辖权与仲裁"
     },
     {
       "id": "2024-23-191",
@@ -50466,8 +50597,7 @@
             "page": 13,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 26
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-191_q4lp.pdf",
@@ -50502,14 +50632,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:49:30Z",
-      "updated_at": "2026-12-24T07:39:29Z",
-      "fingerprint": "ae632395187f4f8d",
-      "issue_areas": [
-        "第十四修正案 · 平等保护与公民权",
-        "商事、税务、知识产权与劳工"
-      ],
-      "issue_area": "第十四修正案 · 平等保护与公民权",
       "citations": {
         "precedents": [
           {
@@ -50693,7 +50815,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:49:30Z",
+      "updated_at": "2026-12-24T07:39:29Z",
+      "fingerprint": "ae632395187f4f8d",
+      "issue_areas": [
+        "第十四修正案 · 平等保护与公民权",
+        "商事、税务、知识产权与劳工"
+      ],
+      "issue_area": "第十四修正案 · 平等保护与公民权"
     },
     {
       "id": "2024-23-1127",
@@ -50863,8 +50995,7 @@
             "page": 29,
             "justice": "Kavanaugh"
           }
-        ],
-        "page_count": 30
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1127_c2d4.pdf",
@@ -50904,14 +51035,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:49:31Z",
-      "updated_at": "2026-12-24T07:39:29Z",
-      "fingerprint": "4291d7e1ab952d3a",
-      "issue_areas": [
-        "商事、税务、知识产权与劳工",
-        "权力分立与行政法"
-      ],
-      "issue_area": "商事、税务、知识产权与劳工",
       "citations": {
         "precedents": [
           {
@@ -51090,7 +51213,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:49:31Z",
+      "updated_at": "2026-12-24T07:39:29Z",
+      "fingerprint": "4291d7e1ab952d3a",
+      "issue_areas": [
+        "商事、税务、知识产权与劳工",
+        "权力分立与行政法"
+      ],
+      "issue_area": "商事、税务、知识产权与劳工"
     },
     {
       "id": "2024-23-6573",
@@ -51143,8 +51276,7 @@
             "page": 13,
             "justice": "Thomas"
           }
-        ],
-        "page_count": 31
+        ]
       },
       "oral_arguments": null,
       "sources": {
@@ -51180,14 +51312,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": null,
-      "updated_at": "2026-12-24T07:39:31Z",
-      "fingerprint": "c181dc40f1f23e89",
-      "issue_areas": [
-        "刑事程序与宪法权利 (第4/5/6/8修正案)",
-        "第十四修正案 · 平等保护与公民权"
-      ],
-      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)",
       "citations": {
         "precedents": [
           {
@@ -51399,7 +51523,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": null,
+      "updated_at": "2026-12-24T07:39:31Z",
+      "fingerprint": "c181dc40f1f23e89",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)",
+        "第十四修正案 · 平等保护与公民权"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2024-24-656",
@@ -51545,8 +51679,7 @@
             "page": 27,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 32
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-656_pm02.pdf",
@@ -51586,13 +51719,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:49:32Z",
-      "updated_at": "2026-12-24T07:39:31Z",
-      "fingerprint": "96839e3439401b11",
-      "issue_areas": [
-        "第一修正案 · 言论与宗教自由"
-      ],
-      "issue_area": "第一修正案 · 言论与宗教自由",
       "citations": {
         "precedents": [
           {
@@ -51774,7 +51900,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:49:32Z",
+      "updated_at": "2026-12-24T07:39:31Z",
+      "fingerprint": "96839e3439401b11",
+      "issue_areas": [
+        "第一修正案 · 言论与宗教自由"
+      ],
+      "issue_area": "第一修正案 · 言论与宗教自由"
     },
     {
       "id": "2024-23-677",
@@ -51927,8 +52062,7 @@
             "page": 5,
             "justice": "Kagan"
           }
-        ],
-        "page_count": 25
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-677_a4l9.pdf",
@@ -51957,14 +52091,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:49:34Z",
-      "updated_at": "2026-12-24T07:39:32Z",
-      "fingerprint": "7dd7217668bae389",
-      "issue_areas": [
-        "联邦民事程序、管辖权与仲裁",
-        "商事、税务、知识产权与劳工"
-      ],
-      "issue_area": "联邦民事程序、管辖权与仲裁",
       "citations": {
         "precedents": [
           {
@@ -52150,7 +52276,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:49:34Z",
+      "updated_at": "2026-12-24T07:39:32Z",
+      "fingerprint": "7dd7217668bae389",
+      "issue_areas": [
+        "联邦民事程序、管辖权与仲裁",
+        "商事、税务、知识产权与劳工"
+      ],
+      "issue_area": "联邦民事程序、管辖权与仲裁"
     },
     {
       "id": "2024-23-217",
@@ -52311,8 +52447,7 @@
             "page": 11,
             "justice": "Gorsuch"
           }
-        ],
-        "page_count": 13
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-217_h21b.pdf",
@@ -52347,13 +52482,6 @@
         "generated_at": "2026-12-24T09:00:00Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:49:33Z",
-      "updated_at": "2026-12-24T07:39:32Z",
-      "fingerprint": "3f3ffa476979bc90",
-      "issue_areas": [
-        "商事、税务、知识产权与劳工"
-      ],
-      "issue_area": "商事、税务、知识产权与劳工",
       "citations": {
         "precedents": [
           {
@@ -52530,7 +52658,16 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:49:33Z",
+      "updated_at": "2026-12-24T07:39:32Z",
+      "fingerprint": "3f3ffa476979bc90",
+      "issue_areas": [
+        "商事、税务、知识产权与劳工"
+      ],
+      "issue_area": "商事、税务、知识产权与劳工"
     },
     {
       "id": "2024-23-970",
@@ -52565,8 +52702,7 @@
         "filename": "2024_604us1r04_k5fm.pdf",
         "size_bytes": 172406,
         "downloaded": true,
-        "sections": [],
-        "page_count": 4
+        "sections": []
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-970_1b82.pdf",
@@ -52594,6 +52730,12 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
+      "citations": {
+        "precedents": [],
+        "authorities": []
+      },
+      "is_landmark": false,
+      "landmark_note": null,
       "oyez_checked_at": "2026-12-24T07:39:33Z",
       "updated_at": "2026-12-24T07:39:33Z",
       "fingerprint": "d721fe31be5f7663",
@@ -52601,11 +52743,7 @@
         "商事、税务、知识产权与劳工",
         "联邦民事程序、管辖权与仲裁"
       ],
-      "issue_area": "商事、税务、知识产权与劳工",
-      "citations": {
-        "precedents": [],
-        "authorities": []
-      }
+      "issue_area": "商事、税务、知识产权与劳工"
     },
     {
       "id": "2024-23-583",
@@ -52758,8 +52896,7 @@
             "page": 4,
             "justice": "Jackson"
           }
-        ],
-        "page_count": 16
+        ]
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-583_869c.pdf",
@@ -52788,14 +52925,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": "2026-12-15T08:49:35Z",
-      "updated_at": "2026-12-24T07:39:34Z",
-      "fingerprint": "0d13e2abff4f62f6",
-      "issue_areas": [
-        "移民法与国家安全",
-        "权力分立与行政法"
-      ],
-      "issue_area": "移民法与国家安全",
       "citations": {
         "precedents": [
           {
@@ -52896,7 +53025,17 @@
             ]
           }
         ]
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": "2026-12-15T08:49:35Z",
+      "updated_at": "2026-12-24T07:39:34Z",
+      "fingerprint": "0d13e2abff4f62f6",
+      "issue_areas": [
+        "移民法与国家安全",
+        "权力分立与行政法"
+      ],
+      "issue_area": "移民法与国家安全"
     },
     {
       "id": "2024-23-980",
@@ -52931,8 +53070,7 @@
         "filename": "2024_604us1r02_o290.pdf",
         "size_bytes": 171625,
         "downloaded": true,
-        "sections": [],
-        "page_count": 4
+        "sections": []
       },
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-980_p702.pdf",
@@ -52960,6 +53098,12 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
+      "citations": {
+        "precedents": [],
+        "authorities": []
+      },
+      "is_landmark": false,
+      "landmark_note": null,
       "oyez_checked_at": "2026-12-24T07:39:34Z",
       "updated_at": "2026-12-24T07:39:35Z",
       "fingerprint": "34d1d7174f0d5bc2",
@@ -52967,11 +53111,7 @@
         "权力分立与行政法",
         "商事、税务、知识产权与劳工"
       ],
-      "issue_area": "权力分立与行政法",
-      "citations": {
-        "precedents": [],
-        "authorities": []
-      }
+      "issue_area": "权力分立与行政法"
     },
     {
       "id": "2024-23-167",
@@ -53002,8 +53142,7 @@
         "filename": "2024_604us1r01_5436.pdf",
         "size_bytes": 209105,
         "downloaded": true,
-        "sections": [],
-        "page_count": 5
+        "sections": []
       },
       "oral_arguments": null,
       "sources": {
@@ -53027,13 +53166,6 @@
         "generated_at": "2026-12-24T07:49:30Z",
         "model": "Antigravity"
       },
-      "oyez_checked_at": null,
-      "updated_at": "2026-12-24T07:39:36Z",
-      "fingerprint": "86a451940f70aed2",
-      "issue_areas": [
-        "刑事程序与宪法权利 (第4/5/6/8修正案)"
-      ],
-      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)",
       "citations": {
         "precedents": [
           {
@@ -53074,7 +53206,16 @@
           }
         ],
         "authorities": []
-      }
+      },
+      "is_landmark": false,
+      "landmark_note": null,
+      "oyez_checked_at": null,
+      "updated_at": "2026-12-24T07:39:36Z",
+      "fingerprint": "86a451940f70aed2",
+      "issue_areas": [
+        "刑事程序与宪法权利 (第4/5/6/8修正案)"
+      ],
+      "issue_area": "刑事程序与宪法权利 (第4/5/6/8修正案)"
     },
     {
       "id": "2023-22-451",
