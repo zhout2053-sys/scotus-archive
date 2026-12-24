@@ -41,6 +41,7 @@ export default function PdfQuickModal({ pdfDoc, onClose }) {
         </div>
         <div className="flex-1 overflow-y-auto p-3 sm:p-4">
           <PdfViewer
+            caseId={pdfDoc.caseId || null}
             title={pdfDoc.title}
             localPath={pdfDoc.localPath}
             sourceUrl={pdfDoc.sourceUrl}

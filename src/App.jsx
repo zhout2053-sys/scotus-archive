@@ -12,6 +12,7 @@ import {
   BookOpen,
   ChevronLeft,
   ChevronRight,
+  Landmark,
 } from 'lucide-react'
 import Header from './components/Header'
 import UpdatesTimeline from './components/UpdatesTimeline'
@@ -20,6 +21,7 @@ import CaseCard from './components/CaseCard'
 import CaseDetail from './components/CaseDetail'
 import PdfQuickModal from './components/PdfQuickModal'
 import PdfFullTextSearch from './components/PdfFullTextSearch'
+import CitationLookupModal from './components/CitationLookupModal'
 import { formatBytes, formatDate, resolveLocalAsset } from './utils/formatters'
 
 const PAGE_SIZE = 24
@@ -107,8 +109,9 @@ export default function App() {
   const [voteFilter, setVoteFilter] = useState('all') // 'all' | 'unanimous' | 'split'
   const [currentPage, setCurrentPage] = useState(1)
 
-  // Quick PDF preview modal state
+  // Quick PDF preview modal & cross-case citation lookup modal state
   const [quickPdf, setQuickPdf] = useState(null)
+  const [citationLookup, setCitationLookup] = useState(null)
 
   useEffect(() => {
     let cancelled = false
@@ -209,8 +212,18 @@ export default function App() {
   }, [cases])
 
   const availableTerms = useMemo(() => {
-    return [...new Set(cases.map((c) => c.term).filter(Boolean))].sort((a, b) => b.localeCompare(a))
+    return [...new Set(cases.filter((c) => !c.is_landmark).map((c) => c.term).filter(Boolean))].sort((a, b) =>
+      b.localeCompare(a)
+    )
   }, [cases])
+
+  const landmarkCases = useMemo(() => {
+    return cases
+      .filter((c) => c.is_landmark)
+      .sort((a, b) => (b.decided_date || b.term || '').localeCompare(a.decided_date || a.term || ''))
+  }, [cases])
+
+  const rollingCases = useMemo(() => cases.filter((c) => !c.is_landmark), [cases])
 
   // Collect all Justices appearing as majority author OR separate opinion author (deduplicated by last name)
   const availableAuthors = useMemo(() => {
@@ -443,15 +456,16 @@ export default function App() {
     setCurrentPage(1)
   }
 
+  const rollingDecidedCount = rollingCases.filter((c) => c.status === 'decided').length
   const decidedCount = meta.decided_count ?? cases.filter((c) => c.status === 'decided').length
   const pendingCount = meta.pending_count ?? cases.filter((c) => c.status === 'pending').length
   const dismissedCount = meta.dismissed_count ?? cases.filter((c) => c.status === 'dismissed').length
 
   const featuredMeritsCases = useMemo(() => {
-    return cases
+    return rollingCases
       .filter((c) => c.status === 'decided' && (c.decision?.vote_ratio || c.facts))
       .slice(0, 5)
-  }, [cases])
+  }, [rollingCases])
 
   const grantedPdfs = meta.granted_noted_pdfs || []
 
@@ -490,6 +504,7 @@ export default function App() {
             caseItem={selectedCase}
             initialPdfPage={route.pdfPage}
             onBack={() => navigateToTab(lastListView)}
+            onLookupCitation={setCitationLookup}
           />
         ) : route.view === 'home' ? (
           <div className="space-y-8">
@@ -509,8 +524,8 @@ export default function App() {
                 </div>
                 <div className="mt-2 font-serif-legal text-2xl font-bold text-[#1c1f24]">{cases.length}</div>
                 <div className="mt-1 text-xs text-[#656b76]">
-                  覆盖 {availableTerms.map((t) => `OT ${t}`).join(' · ')}
-                  {dismissedCount > 0 ? ` · 含 ${dismissedCount} 案已驳回/撤案` : ''}
+                  近三季 {rollingCases.length} 案{landmarkCases.length > 0 ? ` + 经典先例 ${landmarkCases.length} 案` : ''}
+                  {dismissedCount > 0 ? `（含 ${dismissedCount} 案撤案）` : ''}
                 </div>
               </button>
 
@@ -518,18 +533,19 @@ export default function App() {
                 type="button"
                 onClick={() => {
                   resetFilters()
+                  setDirectoryMode('metadata')
                   setSelectedStatus('decided')
                   navigateToTab('cases')
                 }}
                 className="group rounded-xl border border-[#e2dcd0] bg-white p-4 text-left shadow-2xs transition hover:border-[#8c1d24]"
               >
                 <div className="flex items-center justify-between text-xs text-[#656b76]">
-                  <span>已宣判 Slip Opinions</span>
+                  <span>已宣判判决书（含经典先例）</span>
                   <FileText className="h-4 w-4 text-[#8c1d24]" />
                 </div>
                 <div className="mt-2 font-serif-legal text-2xl font-bold text-[#1c1f24]">{decidedCount}</div>
                 <div className="mt-1 text-xs text-[#2c5e3b]">
-                  已本地缓存 {meta.pdf_cached_count ?? 0} 份官方判决书 PDF
+                  近三季 {rollingDecidedCount} + 先例 {landmarkCases.length} · 均已本地缓存 PDF
                 </div>
               </button>
 
@@ -575,6 +591,47 @@ export default function App() {
 
               {/* Right scholarly sidebar */}
               <aside className="space-y-6 lg:col-span-4">
+                {/* Landmark Precedents Shelf Shortcut */}
+                {landmarkCases.length > 0 && (
+                  <section className="rounded-xl border border-[#e4d3a7] bg-gradient-to-br from-[#fffdf7] to-[#faf4e4] p-5 shadow-2xs">
+                    <div className="flex items-center justify-between border-b border-[#eadcb8] pb-3">
+                      <div className="flex items-center gap-1.5">
+                        <Landmark className="h-4 w-4 text-[#b48a3e]" />
+                        <h3 className="font-serif-legal text-base font-bold text-[#1c1f24]">
+                          经典先例库 ({landmarkCases.length})
+                        </h3>
+                      </div>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setDirectoryMode('landmarks')
+                          navigateToTab('cases')
+                        }}
+                        className="inline-flex items-center gap-0.5 text-xs font-semibold text-[#8c1d24] hover:underline"
+                      >
+                        <span>进入先例区</span>
+                        <ArrowRight className="h-3 w-3" />
+                      </button>
+                    </div>
+                    <p className="mt-2 text-xs leading-relaxed text-[#5c4a24]">
+                      收录与当下开庭期高频对照的宪法与行政法基石先例，均含本地官方 PDF 与先例反向引证。
+                    </p>
+                    <div className="mt-3 flex flex-wrap gap-1.5">
+                      {landmarkCases.map((lm) => (
+                        <button
+                          key={lm.id}
+                          type="button"
+                          onClick={() => navigateToCase(lm.id)}
+                          className="rounded-md border border-[#dfcfab] bg-white px-2 py-1 text-left text-[11.5px] font-medium text-[#1c1f24] transition hover:border-[#8c1d24] hover:text-[#8c1d24]"
+                        >
+                          {lm.summary_zh?.title_zh || lm.name}
+                          <span className="ml-1 font-mono-legal text-[10px] text-[#7d5a16]">({lm.citation})</span>
+                        </button>
+                      ))}
+                    </div>
+                  </section>
+                )}
+
                 {/* Featured Merits Decisions */}
                 <section className="rounded-xl border border-[#e2dcd0] bg-white p-5 shadow-2xs">
                   <div className="flex items-center justify-between border-b border-[#efeae0] pb-3">
@@ -705,9 +762,9 @@ export default function App() {
         ) : (
           /* Case Directory & Full-Text Search View */
           <div className="space-y-5">
-            {/* Mode switcher: Case Metadata Search vs Lazy PDF Full-Text Search */}
+            {/* Mode switcher: Case Metadata Search vs Landmark Precedents vs Lazy PDF Full-Text Search */}
             <div className="flex flex-wrap items-center justify-between gap-3">
-              <div className="inline-flex items-center gap-1 rounded-xl border border-[#e2dcd0] bg-[#f3efe6] p-1">
+              <div className="inline-flex flex-wrap items-center gap-1 rounded-xl border border-[#e2dcd0] bg-[#f3efe6] p-1">
                 <button
                   type="button"
                   onClick={() => setDirectoryMode('metadata')}
@@ -720,6 +777,20 @@ export default function App() {
                   <BookOpen className="h-4 w-4" />
                   <span>案例检索库 ({cases.length} 案)</span>
                 </button>
+                {landmarkCases.length > 0 && (
+                  <button
+                    type="button"
+                    onClick={() => setDirectoryMode('landmarks')}
+                    className={`inline-flex items-center gap-1.5 rounded-lg px-3.5 py-1.5 text-xs font-semibold transition sm:text-sm ${
+                      directoryMode === 'landmarks'
+                        ? 'bg-white text-[#7d5a16] shadow-2xs'
+                        : 'text-[#5a606b] hover:text-[#1c1f24]'
+                    }`}
+                  >
+                    <Landmark className="h-4 w-4" />
+                    <span>经典先例库 ({landmarkCases.length} 案)</span>
+                  </button>
+                )}
                 <button
                   type="button"
                   onClick={() => setDirectoryMode('pdf_fulltext')}
@@ -730,13 +801,44 @@ export default function App() {
                   }`}
                 >
                   <FileText className="h-4 w-4" />
-                  <span>判决书全文检索 ({meta.pdf_indexed_count ?? meta.pdf_cached_count ?? 144} 份 PDF)</span>
+                  <span>判决书全文检索 ({meta.pdf_indexed_count ?? meta.pdf_cached_count ?? 152} 份 PDF)</span>
                 </button>
               </div>
             </div>
 
             {directoryMode === 'pdf_fulltext' ? (
               <PdfFullTextSearch onOpenCasePage={(id, pg) => navigateToCase(id, pg)} />
+            ) : directoryMode === 'landmarks' ? (
+              <div className="space-y-4">
+                <div className="rounded-xl border border-[#e4d3a7] bg-gradient-to-br from-[#fffdf7] to-[#faf4e4] p-5">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <div className="flex items-center gap-2">
+                      <Landmark className="h-5 w-5 text-[#b48a3e]" />
+                      <h2 className="font-serif-legal text-lg font-bold text-[#1c1f24]">
+                        历史经典先例库 (Landmark Cases · {landmarkCases.length} 案)
+                      </h2>
+                    </div>
+                    <span className="rounded-full bg-white/80 px-2.5 py-0.5 font-mono-legal text-[11px] text-[#705014] ring-1 ring-[#e4d3a7]">
+                      python scripts/import_landmark.py
+                    </span>
+                  </div>
+                  <p className="mt-2 text-xs leading-relaxed text-[#5c4a24]">
+                    收录美国宪法与行政法核心里程碑判例（均已本地缓存官方 U.S. Reports / Slip Opinion PDF、中文精要与协同/异议交锋，并全面接入跨案先例反查与 PDF 全文检索）。
+                    如需收录更多历史先例，只需在 <code className="rounded bg-white px-1 py-0.5 font-mono-legal">data/landmark_list.json</code> 中新增案号或卷期，或直接运行{' '}
+                    <code className="rounded bg-white px-1 py-0.5 font-mono-legal">python scripts/import_landmark.py --citation &quot;347 U.S. 483&quot;</code> 即可自动归档。
+                  </p>
+                </div>
+                <div className="grid gap-4 md:grid-cols-2">
+                  {landmarkCases.map((c) => (
+                    <CaseCard
+                      key={c.id}
+                      caseItem={c}
+                      onSelectCase={(id) => navigateToCase(id)}
+                      onQuickPdf={setQuickPdf}
+                    />
+                  ))}
+                </div>
+              </div>
             ) : (
               <>
                 <CaseFilters
@@ -867,6 +969,12 @@ export default function App() {
       </footer>
 
       <PdfQuickModal pdfDoc={quickPdf} onClose={() => setQuickPdf(null)} />
+      <CitationLookupModal
+        lookupTarget={citationLookup}
+        currentCaseId={selectedCase?.id || null}
+        onClose={() => setCitationLookup(null)}
+        onOpenCasePage={(id, pg) => navigateToCase(id, pg)}
+      />
     </div>
   )
 }

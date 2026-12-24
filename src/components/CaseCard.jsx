@@ -31,9 +31,15 @@ export default function CaseCard({ caseItem, onSelectCase, onQuickPdf }) {
       <div>
         {/* Top meta row */}
         <div className="flex flex-wrap items-center gap-2 text-xs">
-          <span className="rounded bg-[#1c3557] px-2 py-0.5 font-mono-legal font-semibold text-[#f7f1e3]">
-            OT {caseItem.term}
-          </span>
+          {caseItem.is_landmark ? (
+            <span className="rounded bg-[#b48a3e] px-2 py-0.5 font-mono-legal font-semibold text-white">
+              ★ 经典先例 · OT {caseItem.term}
+            </span>
+          ) : (
+            <span className="rounded bg-[#1c3557] px-2 py-0.5 font-mono-legal font-semibold text-[#f7f1e3]">
+              OT {caseItem.term}
+            </span>
+          )}
           <span className="rounded border border-[#ded8cc] bg-[#f7f4ed] px-2 py-0.5 font-mono-legal text-[#3d424b]">
             No. {caseItem.docket_number}
           </span>
@@ -77,6 +83,11 @@ export default function CaseCard({ caseItem, onSelectCase, onQuickPdf }) {
         </button>
 
         {/* Excerpt */}
+        {caseItem.is_landmark && caseItem.landmark_note && (
+          <p className="mt-2 rounded-md border border-[#e8d9b5] bg-[#fdf9ee] px-2.5 py-1.5 text-xs font-medium text-[#705014]">
+            {caseItem.landmark_note}
+          </p>
+        )}
         {excerpt && (
           <p className="mt-2.5 line-clamp-3 text-sm leading-relaxed text-[#464c56]">{excerpt}</p>
         )}
@@ -110,6 +121,7 @@ export default function CaseCard({ caseItem, onSelectCase, onQuickPdf }) {
               type="button"
               onClick={() =>
                 onQuickPdf({
+                  caseId: caseItem.id,
                   title: `${caseItem.name} (No. ${caseItem.docket_number})`,
                   localPath: caseItem.pdf.local_path,
                   sourceUrl: caseItem.pdf.source_url,

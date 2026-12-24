@@ -3,11 +3,14 @@
 Optional Chinese legal summary generator for SCOTUS Archive.
 
 Reads LLM_API_KEY and LLM_BASE_URL (plus optional LLM_MODEL) from environment
-variables or project .env file. If unconfigured, exits cleanly (code 0) without error.
+variables or project .env file. Supports any OpenAI-compatible API
+(DeepSeek, OpenAI, Qwen/DashScope, Zhipu GLM, Moonshot, OpenRouter, etc.).
+If unconfigured, exits cleanly (code 0) without error.
 
-Generates high-precision structured Chinese legal briefs (中文译名、案情简介、
-核心宪法/法律争议、多数意见要点、协同与异议意见交锋、判决意义简评)
-and caches them incrementally in data/cases.json.
+Automatically extracts grounded Syllabus & separate-opinion excerpts directly
+from locally cached Slip Opinion PDFs via PyMuPDF when available, so even
+brand-new opinions (before Oyez updates) receive accurate Chinese legal briefs
+and `separate_opinions_zh` summaries.
 """
 
 from __future__ import annotations
@@ -23,6 +26,11 @@ from pathlib import Path
 from typing import Any
 
 import requests
+
+try:
+    import pymupdf
+except ImportError:
+    pymupdf = None  # type: ignore[assignment]
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_PATH = ROOT_DIR / "data" / "cases.json"
@@ -64,6 +72,58 @@ def normalize_zh_quotes(text: str) -> str:
     return "".join(out)
 
 
+def extract_pdf_context_excerpts(case: dict[str, Any]) -> tuple[str, list[str]]:
+    """
+    Extract Syllabus/first-pages text and per-Justice separate-opinion excerpts
+    directly from the locally cached Slip Opinion PDF using PyMuPDF.
+    """
+    if pymupdf is None:
+        return "", []
+    pdf_meta = case.get("pdf") or {}
+    rel = pdf_meta.get("local_path")
+    if not rel or not pdf_meta.get("downloaded"):
+        return "", []
+    pdf_path = ROOT_DIR / "public" / rel
+    if not pdf_path.exists():
+        return "", []
+
+    syllabus_excerpt = ""
+    sep_excerpts: list[str] = []
+    try:
+        doc = pymupdf.open(str(pdf_path))
+        sections = pdf_meta.get("sections") or []
+
+        # 1. Syllabus excerpt (useful for brand-new slip opinions before Oyez facts/conclusion exist)
+        syl_sec = next((s for s in sections if s.get("type") == "syllabus"), None)
+        start_idx = max(0, (syl_sec["page"] - 1) if syl_sec else 0)
+        syl_chunks = []
+        for idx in range(start_idx, min(len(doc), start_idx + 3)):
+            t = re.sub(r"[-\u00ad]\s*\n\s*", "", doc[idx].get_text("text") or "")
+            t = re.sub(r"\s+", " ", t).strip()
+            if t:
+                syl_chunks.append(t)
+        syllabus_excerpt = " ".join(syl_chunks)[:3200]
+
+        # 2. Separate concurring / partial / dissenting opinion excerpts
+        sep_secs = [s for s in sections if s.get("type") in ("concurrence", "partial", "dissent")]
+        for s in sep_secs[:6]:
+            pg_idx = max(0, int(s.get("page", 1)) - 1)
+            chunks = []
+            for p_i in range(pg_idx, min(len(doc), pg_idx + 2)):
+                t = re.sub(r"[-\u00ad]\s*\n\s*", "", doc[p_i].get_text("text") or "")
+                t = re.sub(r"\s+", " ", t).strip()
+                if t:
+                    chunks.append(t)
+            joined = " ".join(chunks)[:1600]
+            if joined:
+                sep_excerpts.append(f"[{s.get('label')} — P.{s.get('page')}]:\n{joined}")
+        doc.close()
+    except Exception as exc:
+        logger.debug("PDF excerpt extraction skipped for %s: %s", case.get("id"), exc)
+
+    return syllabus_excerpt, sep_excerpts
+
+
 def build_prompt(case: dict[str, Any]) -> str:
     status = case.get("status", "unknown")
     decision = case.get("decision") or {}
@@ -99,6 +159,13 @@ def build_prompt(case: dict[str, Any]) -> str:
     elif case.get("description"):
         parts.append(f"Description:\n{case['description'][:1200]}")
 
+    # Enrich with real PyMuPDF Syllabus & separate opinion excerpts for decided PDFs
+    syl_excerpt, sep_excerpts = extract_pdf_context_excerpts(case)
+    if syl_excerpt and (not case.get("facts") or not case.get("conclusion")):
+        parts.append(f"Official Slip Opinion Syllabus Excerpt:\n{syl_excerpt}")
+    if sep_excerpts:
+        parts.append("Separate Opinions PDF Excerpts:\n" + "\n\n".join(sep_excerpts))
+
     context = "\n\n".join(parts)
     return (
         "你是一位精通美国宪法、联邦制定法与美国联邦最高法院判例的法学研究者。请根据以下官方与 Oyez 英文材料，"
@@ -124,7 +191,7 @@ def build_prompt(case: dict[str, Any]) -> str:
         '    {\n'
         '      "justice": "大法官中文名（英文姓氏）",\n'
         '      "type": "协同意见 | 部分协同/部分异议 | 异议意见",\n'
-        '      "summary": "概括该大法官的核心学理分歧、论证路径及联署情况"\n'
+        '      "summary": "概括该大法官的核心学理分歧、论证路径及联署情况（70-150字）"\n'
         "    }\n"
         "  ],\n"
         '  "significance_zh": "裁判影响与法学意义简评（60-140字）"\n'
@@ -160,8 +227,23 @@ def normalize_separate_opinions(raw: Any) -> list[dict[str, str]]:
     return out
 
 
-def call_llm(base_url: str, api_key: str, model: str, prompt: str, timeout: int = 60) -> dict[str, Any]:
-    endpoint = base_url.rstrip("/") + "/chat/completions"
+def resolve_chat_endpoint(base_url: str) -> str:
+    url = base_url.rstrip("/")
+    if url.endswith("/chat/completions"):
+        return url
+    return url + "/chat/completions"
+
+
+def call_llm(
+    base_url: str,
+    api_key: str,
+    model: str,
+    prompt: str,
+    source_status: str,
+    timeout: int = 90,
+    max_retries: int = 3,
+) -> dict[str, Any]:
+    endpoint = resolve_chat_endpoint(base_url)
     headers = {
         "Authorization": f"Bearer {api_key}",
         "Content-Type": "application/json",
@@ -180,23 +262,41 @@ def call_llm(base_url: str, api_key: str, model: str, prompt: str, timeout: int 
             {"role": "user", "content": prompt},
         ],
     }
-    resp = requests.post(endpoint, headers=headers, json=payload, timeout=timeout)
-    resp.raise_for_status()
-    data = resp.json()
-    content = data["choices"][0]["message"]["content"]
-    parsed = extract_json_object(content)
-    return {
-        "title_zh": normalize_zh_quotes(str(parsed.get("title_zh") or "").strip()),
-        "facts_zh": normalize_zh_quotes(str(parsed.get("facts_zh") or "").strip()),
-        "issue_zh": normalize_zh_quotes(str(parsed.get("issue_zh") or "").strip()),
-        "majority_points_zh": [
-            normalize_zh_quotes(str(x).strip()) for x in (parsed.get("majority_points_zh") or []) if str(x).strip()
-        ],
-        "separate_opinions_zh": normalize_separate_opinions(parsed.get("separate_opinions_zh")),
-        "significance_zh": normalize_zh_quotes(str(parsed.get("significance_zh") or "").strip()),
-        "model": model,
-        "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-    }
+
+    last_exc: Exception | None = None
+    for attempt in range(1, max_retries + 1):
+        try:
+            resp = requests.post(endpoint, headers=headers, json=payload, timeout=timeout)
+            if resp.status_code in (429, 500, 502, 503, 504) and attempt < max_retries:
+                wait = 2.5 * attempt
+                logger.warning("LLM HTTP %d (attempt %d/%d), retrying in %.1fs...", resp.status_code, attempt, max_retries, wait)
+                time.sleep(wait)
+                continue
+            resp.raise_for_status()
+            data = resp.json()
+            content = data["choices"][0]["message"]["content"]
+            parsed = extract_json_object(content)
+            return {
+                "title_zh": normalize_zh_quotes(str(parsed.get("title_zh") or "").strip()),
+                "facts_zh": normalize_zh_quotes(str(parsed.get("facts_zh") or "").strip()),
+                "issue_zh": normalize_zh_quotes(str(parsed.get("issue_zh") or "").strip()),
+                "majority_points_zh": [
+                    normalize_zh_quotes(str(x).strip()) for x in (parsed.get("majority_points_zh") or []) if str(x).strip()
+                ],
+                "separate_opinions_zh": normalize_separate_opinions(parsed.get("separate_opinions_zh")),
+                "significance_zh": normalize_zh_quotes(str(parsed.get("significance_zh") or "").strip()),
+                "source_status": source_status,
+                "model": model,
+                "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            }
+        except Exception as exc:
+            last_exc = exc
+            if attempt < max_retries:
+                wait = 2.5 * attempt
+                logger.warning("LLM call error (%s), retry %d/%d in %.1fs...", exc, attempt, max_retries, wait)
+                time.sleep(wait)
+    assert last_exc is not None
+    raise last_exc
 
 
 def save_cases(payload: dict[str, Any]) -> None:
@@ -215,7 +315,7 @@ def main() -> None:
     load_dotenv_file(ROOT_DIR / ".env")
     api_key = (os.environ.get("LLM_API_KEY") or "").strip()
     base_url = (os.environ.get("LLM_BASE_URL") or "").strip()
-    model = (os.environ.get("LLM_MODEL") or "gpt-4o-mini").strip()
+    model = (os.environ.get("LLM_MODEL") or "deepseek-chat").strip()
 
     if not api_key or not base_url:
         logger.info("LLM_API_KEY or LLM_BASE_URL not configured; skipping Chinese summarization silently.")
@@ -230,11 +330,11 @@ def main() -> None:
 
     targets = []
     for c in cases:
-        has_context = bool(c.get("holding_summary") or c.get("facts") or c.get("question") or c.get("conclusion"))
+        has_pdf = bool((c.get("pdf") or {}).get("downloaded"))
+        has_context = bool(c.get("holding_summary") or c.get("facts") or c.get("question") or c.get("conclusion") or has_pdf)
         if not has_context:
             continue
         existing = c.get("summary_zh")
-        # Re-summarize if forced, missing, previously pending now decided, or decided case missing separate_opinions_zh key
         needs_update = (
             args.force
             or not existing
@@ -248,28 +348,27 @@ def main() -> None:
         logger.info("All %d cases already have up-to-date Chinese summaries.", len(cases))
         return
 
-    targets = targets[: args.limit]
-    logger.info("Generating Chinese summaries for %d cases using model=%s", len(targets), model)
+    targets = targets[: max(1, args.limit)]
+    logger.info("Generating Chinese summaries for %d cases using model %s...", len(targets), model)
 
-    succeeded = 0
-    for idx, case in enumerate(targets, 1):
+    updated = 0
+    for idx, c in enumerate(targets, 1):
         try:
-            prompt = build_prompt(case)
-            summary = call_llm(base_url, api_key, model, prompt)
-            summary["source_status"] = case.get("status")
-            case["summary_zh"] = summary
-            succeeded += 1
-            logger.info("[%d/%d] Summarized: %s -> %s", idx, len(targets), case["name"], summary.get("title_zh"))
-            payload.setdefault("meta", {})["zh_summarized_count"] = sum(
-                1 for x in cases if x.get("summary_zh")
-            )
+            prompt = build_prompt(c)
+            summary = call_llm(base_url, api_key, model, prompt, source_status=c.get("status", "unknown"))
+            c["summary_zh"] = summary
+            updated += 1
+            logger.info("[%d/%d] Summarized %s (%s)", idx, len(targets), c["id"], summary.get("title_zh", ""))
             save_cases(payload)
-            if idx < len(targets):
-                time.sleep(args.delay)
         except Exception as exc:
-            logger.error("Failed to summarize %s (%s): %s", case.get("name"), case.get("id"), exc)
+            logger.error("[%d/%d] Failed to summarize %s: %s", idx, len(targets), c["id"], exc)
+        if idx < len(targets):
+            time.sleep(args.delay)
 
-    logger.info("Chinese summarization done (%d/%d succeeded).", succeeded, len(targets))
+    if updated > 0:
+        payload.setdefault("meta", {})["zh_summarized_count"] = sum(1 for c in cases if c.get("summary_zh"))
+        save_cases(payload)
+        logger.info("Successfully generated %d Chinese summaries.", updated)
 
 
 if __name__ == "__main__":

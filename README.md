@@ -148,14 +148,34 @@ LLM_MODEL=deepseek-chat
 python scripts/summarize_zh.py --limit 20
 ```
 
-### GitHub Actions 中开启
+### GitHub Actions 中开启新增案件自动中文精要（零人工干预）
 
-在 GitHub 仓库的 **Settings → Secrets and variables → Actions** 中添加：
-- **Repository secret**: `LLM_API_KEY`
-- **Repository variable**（或 secret）: `LLM_BASE_URL`（例如 `https://api.deepseek.com/v1`）
-- **Repository variable**（可选）: `LLM_MODEL`（默认 `gpt-4o-mini`）
+在 GitHub 仓库的 **Settings → Secrets and variables → Actions** 中添加以下配置，此后每次新宣判案件入库时，`scripts/summarize_zh.py` 会自动读取本地 PDF 的 Syllabus 与协同/异议意见原文节选并生成中文精要：
 
-未配置时，GitHub Actions 中的 `summarize_zh.py` 步骤会自动静默跳过。
+- **Repository secret**: `LLM_API_KEY`（例如 DeepSeek / 智谱 / 通义千问 / OpenAI 密钥）
+- **Repository variable**（或 secret）: `LLM_BASE_URL`（例如 DeepSeek 填 `https://api.deepseek.com/v1`，智谱填 `https://open.bigmodel.cn/api/paas/v4`，OpenAI 填 `https://api.openai.com/v1`）
+- **Repository variable**（可选）: `LLM_MODEL`（例如 `deepseek-chat` / `gpt-4o-mini`）
+
+未配置时，GitHub Actions 中的 `summarize_zh.py` 步骤会自动静默跳过（退出码 `0`），不影响数据抓取与部署。
+
+---
+
+## 二之二、历史经典先例库（Landmark Cases）按案号 / 卷期手动收录
+
+除每日自动追踪的近 3 个开庭期外，可通过 `scripts/import_landmark.py` 随时按案号或 U.S. Reports 卷期收录历史里程碑判例（自动从 Oyez 抓取结构化案情/投票、从最高法院官网或美国国会图书馆 `tile.loc.gov` 缓存官方 PDF，并自动重建跨案先例引用索引与 PDF 全文检索分片）：
+
+```bash
+# 方式 1：批量导入 data/landmark_list.json 清单中的经典先例
+python scripts/import_landmark.py
+
+# 方式 2：按 U.S. Reports 卷期收录单案（适合 1790–2013 历史判例）
+python scripts/import_landmark.py --citation "347 U.S. 483" --note "布朗诉教育局案：推翻隔离但平等原则"
+
+# 方式 3：按开庭期与案号收录单案（适合 OT 2017+ 近年判例）
+python scripts/import_landmark.py --term 2023 --docket 22-451
+```
+
+收录的经典先例会被标记 `is_landmark: true`，每日定时同步（`sync_scotus.py`）会自动保留它们并在前端「经典先例库」与「先例援引反查」中自动关联。
 
 ---
 

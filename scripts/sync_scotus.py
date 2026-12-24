@@ -1423,6 +1423,9 @@ def sync(args: argparse.Namespace) -> bool:
                 "courtlistener_url": (base.get("sources") or {}).get("courtlistener_url"),
             },
             "summary_zh": base.get("summary_zh"),
+            "citations": base.get("citations"),
+            "is_landmark": base.get("is_landmark", False),
+            "landmark_note": base.get("landmark_note"),
             "oyez_checked_at": oyez_checked_now or base.get("oyez_checked_at"),
             "updated_at": base.get("updated_at") or utc_now_iso(),
         }
@@ -1661,6 +1664,7 @@ def sync(args: argparse.Namespace) -> bool:
     sorted_cases = sorted(
         merged_cases.values(),
         key=lambda c: (
+            0 if c.get("is_landmark") else 1,
             c.get("decided_date") or c.get("argued_date") or c.get("granted_date") or "",
             c.get("term") or "",
             c.get("docket_number") or "",
@@ -1674,24 +1678,34 @@ def sync(args: argparse.Namespace) -> bool:
         reverse=True,
     )
 
+    recent_cases = [c for c in sorted_cases if not c.get("is_landmark")]
+    landmark_cases = [c for c in sorted_cases if c.get("is_landmark")]
     decided_count = sum(1 for c in sorted_cases if c.get("status") == "decided")
     pending_count = sum(1 for c in sorted_cases if c.get("status") == "pending")
     dismissed_count = sum(1 for c in sorted_cases if c.get("status") == "dismissed")
     pdf_cached_count = sum(1 for c in sorted_cases if (c.get("pdf") or {}).get("downloaded"))
     zh_count = sum(1 for c in sorted_cases if c.get("summary_zh"))
 
-    # Ensure every case carries canonical issue_areas tags
+    # Ensure every case carries canonical issue_areas tags and official SCOTUS public docket link
     for c in sorted_cases:
         areas = classify_issue_areas(c)
         c["issue_areas"] = areas
         c["issue_area"] = areas[0] if areas else None
+        docket_no = (c.get("docket_number") or "").strip()
+        term_str = str(c.get("term") or "")
+        if term_str.isdigit() and int(term_str) >= 2017 and re.match(r"^\d{2}[A-Z]?-\d+$", docket_no):
+            c.setdefault("sources", {})["scotus_docket_url"] = (
+                f"{SCOTUS_BASE}/docket/docketfiles/html/public/{docket_no}.html"
+            )
 
     now_iso = utc_now_iso()
     cases_payload = {
         "meta": {
             "generated_at": now_iso,
-            "terms": sorted({c["term"] for c in sorted_cases if c.get("term")}, reverse=True),
+            "terms": sorted({c["term"] for c in recent_cases if c.get("term")}, reverse=True),
             "total_cases": len(sorted_cases),
+            "recent_cases_count": len(recent_cases),
+            "landmark_count": len(landmark_cases),
             "decided_count": decided_count,
             "pending_count": pending_count,
             "dismissed_count": dismissed_count,

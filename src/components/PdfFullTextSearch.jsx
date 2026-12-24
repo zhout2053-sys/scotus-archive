@@ -1,14 +1,15 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react'
 import { Search, FileText, Loader2, ArrowRight, BookOpen } from 'lucide-react'
 import { formatBytes } from '../utils/formatters'
+import { loadPdfManifest, loadPdfShard } from '../utils/pdfIndexClient'
 
 const EXAMPLE_QUERIES = [
   'strict scrutiny',
   'major questions',
-  'Groff',
+  'Wong Kim Ark',
   'Loper Bright',
-  'certiorari before judgment',
-  'geofence',
+  'Youngstown',
+  'Groff',
 ]
 
 function escapeRegex(str) {
@@ -64,9 +65,7 @@ export default function PdfFullTextSearch({ onOpenCasePage }) {
     async function loadManifest() {
       try {
         setLoadingManifest(true)
-        const res = await fetch('./data/pdf_index/manifest.json')
-        if (!res.ok) throw new Error(`无法加载 PDF 全文索引清单 (HTTP ${res.status})`)
-        const json = await res.json()
+        const json = await loadPdfManifest()
         if (!cancelled) {
           setManifest(json)
           setError(null)
@@ -98,9 +97,7 @@ export default function PdfFullTextSearch({ onOpenCasePage }) {
       let done = 0
       await Promise.all(
         missing.map(async (sh) => {
-          const res = await fetch(`./data/pdf_index/${sh.file}`)
-          if (!res.ok) throw new Error(`分片 ${sh.file} 加载失败`)
-          const docs = await res.json()
+          const docs = await loadPdfShard(sh.file)
           shardCacheRef.current.set(sh.file, docs)
           done += 1
           setLoadProgress({ loaded: done, total: missing.length })
@@ -169,7 +166,10 @@ export default function PdfFullTextSearch({ onOpenCasePage }) {
 
   const terms = useMemo(() => {
     if (!manifest?.shards) return []
-    return [...new Set(manifest.shards.map((s) => s.term))].sort((a, b) => b.localeCompare(a))
+    const uniq = [...new Set(manifest.shards.map((s) => s.term))]
+    const rolling = uniq.filter((t) => t !== 'landmarks').sort((a, b) => b.localeCompare(a))
+    if (uniq.includes('landmarks')) rolling.push('landmarks')
+    return rolling
   }, [manifest])
 
   return (
@@ -215,10 +215,10 @@ export default function PdfFullTextSearch({ onOpenCasePage }) {
             aria-label="全文检索开庭期范围"
             className="rounded-lg border border-[#d9d2c5] bg-[#faf8f4] px-3 py-2.5 text-sm text-[#1c1f24] focus:border-[#1c3557] focus:bg-white focus:outline-none"
           >
-            <option value="all">全部开庭期 ({manifest?.total_pdfs || 144} 份)</option>
+            <option value="all">全部判决书 ({manifest?.total_pdfs || 152} 份)</option>
             {terms.map((t) => (
               <option key={t} value={t}>
-                October Term {t}
+                {t === 'landmarks' ? '经典先例库 (Landmark Cases)' : `October Term ${t}`}
               </option>
             ))}
           </select>

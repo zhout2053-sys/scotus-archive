@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react'
-import { FileText, Download, ExternalLink, ShieldCheck, Bookmark } from 'lucide-react'
+import { FileText, Download, ExternalLink, ShieldCheck, Bookmark, Search, Loader2, X } from 'lucide-react'
 import { formatBytes, resolveLocalAsset } from '../utils/formatters'
+import { loadCasePdfPages } from '../utils/pdfIndexClient'
 
 function getSectionPillStyle(type, isActive) {
   if (isActive) {
@@ -15,7 +16,38 @@ function getSectionPillStyle(type, isActive) {
   return 'border-[#d6cfc0] bg-white text-[#1c3557] hover:border-[#1c3557]'
 }
 
+function escapeRegExp(str) {
+  return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+}
+
+function makeSnippet(text, query) {
+  const lower = text.toLowerCase()
+  const idx = lower.indexOf(query.toLowerCase())
+  if (idx === -1) return text.slice(0, 140)
+  const start = Math.max(0, idx - 60)
+  const end = Math.min(text.length, idx + query.length + 90)
+  return `${start > 0 ? '…' : ''}${text.slice(start, end)}${end < text.length ? '…' : ''}`
+}
+
+function HighlightSnippet({ snippet, query }) {
+  const parts = snippet.split(new RegExp(`(${escapeRegExp(query)})`, 'ig'))
+  return (
+    <span>
+      {parts.map((p, idx) =>
+        p.toLowerCase() === query.toLowerCase() ? (
+          <mark key={idx} className="rounded bg-[#b48a3e]/25 px-0.5 font-semibold text-[#5c3d09]">
+            {p}
+          </mark>
+        ) : (
+          <React.Fragment key={idx}>{p}</React.Fragment>
+        )
+      )}
+    </span>
+  )
+}
+
 export default function PdfViewer({
+  caseId = null,
   localPath,
   sourceUrl,
   filename,
@@ -30,10 +62,25 @@ export default function PdfViewer({
   const [activePage, setActivePage] = useState(initialPage || null)
   const [frameKey, setFrameKey] = useState(0)
 
+  // In-case local PDF search state
+  const [inPdfQuery, setInPdfQuery] = useState('')
+  const [submittedQuery, setSubmittedQuery] = useState('')
+  const [searching, setSearching] = useState(false)
+  const [searchError, setSearchError] = useState(null)
+  const [searchHits, setSearchHits] = useState([]) // [{ page, count, snippet }]
+
   useEffect(() => {
     setActivePage(initialPage || null)
     setFrameKey((k) => k + 1)
   }, [localHref, initialPage])
+
+  useEffect(() => {
+    // Reset in-PDF search whenever case switches
+    setInPdfQuery('')
+    setSubmittedQuery('')
+    setSearchHits([])
+    setSearchError(null)
+  }, [caseId, localHref])
 
   if (!localHref && !sourceUrl) {
     return (
@@ -49,6 +96,51 @@ export default function PdfViewer({
     setActivePage(pageNum)
     setFrameKey((k) => k + 1)
   }
+
+  const handleInPdfSearch = async (e) => {
+    e.preventDefault()
+    const q = inPdfQuery.trim()
+    setSubmittedQuery(q)
+    if (q.length < 2 || !caseId) {
+      setSearchHits([])
+      return
+    }
+    try {
+      setSearching(true)
+      setSearchError(null)
+      const pages = await loadCasePdfPages(caseId)
+      const qLower = q.toLowerCase()
+      const rx = new RegExp(escapeRegExp(q), 'gi')
+      const hits = []
+      for (const [pgNum, pgText] of pages) {
+        if (pgText.toLowerCase().includes(qLower)) {
+          const matches = pgText.match(rx)
+          hits.push({
+            page: pgNum,
+            count: matches ? matches.length : 1,
+            snippet: makeSnippet(pgText, q),
+          })
+        }
+      }
+      setSearchHits(hits)
+      if (hits.length > 0) {
+        handleJumpPage(hits[0].page)
+      }
+    } catch (err) {
+      setSearchError(err.message || '本案文本检索失败')
+    } finally {
+      setSearching(false)
+    }
+  }
+
+  const clearInPdfSearch = () => {
+    setInPdfQuery('')
+    setSubmittedQuery('')
+    setSearchHits([])
+    setSearchError(null)
+  }
+
+  const totalMentions = searchHits.reduce((acc, h) => acc + h.count, 0)
 
   return (
     <div className="overflow-hidden rounded-xl border border-[#ded8cc] bg-white shadow-2xs">
@@ -145,6 +237,100 @@ export default function PdfViewer({
         </div>
       )}
 
+      {/* Single-Case In-PDF Local Search Bar */}
+      {localHref && caseId && (
+        <div className="border-b border-[#e6e1d6] bg-white px-4 py-2.5">
+          <form onSubmit={handleInPdfSearch} className="flex flex-wrap items-center gap-2">
+            <div className="relative min-w-[220px] flex-1">
+              <Search className="pointer-events-none absolute top-1/2 left-3 h-3.5 w-3.5 -translate-y-1/2 text-[#7a7f89]" />
+              <input
+                type="search"
+                value={inPdfQuery}
+                onChange={(e) => setInPdfQuery(e.target.value)}
+                placeholder="在本案 PDF 内搜词并列出命中页码（如 Wong Kim Ark、1401、standing）..."
+                aria-label="本案 PDF 内局部搜词"
+                className="w-full rounded-lg border border-[#d9d2c5] bg-[#faf8f4] py-1.5 pr-8 pl-8 text-xs text-[#1c1f24] focus:border-[#1c3557] focus:bg-white focus:outline-none"
+              />
+              {inPdfQuery && (
+                <button
+                  type="button"
+                  onClick={clearInPdfSearch}
+                  aria-label="清空本案搜索"
+                  className="absolute top-1/2 right-2 -translate-y-1/2 text-[#7a7f89] hover:text-[#1c1f24]"
+                >
+                  <X className="h-3.5 w-3.5" />
+                </button>
+              )}
+            </div>
+            <button
+              type="submit"
+              disabled={searching || inPdfQuery.trim().length < 2}
+              className="inline-flex items-center gap-1 rounded-lg border border-[#1c3557] bg-[#1c3557] px-3 py-1.5 text-xs font-medium text-white transition hover:bg-[#142742] disabled:opacity-50"
+            >
+              {searching ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <Search className="h-3.5 w-3.5" />}
+              <span>本案搜词</span>
+            </button>
+          </form>
+
+          {searchError && <p className="mt-2 text-xs text-[#8c1d24]">{searchError}</p>}
+
+          {submittedQuery.length >= 2 && !searching && !searchError && (
+            <div className="mt-2.5 space-y-2">
+              {searchHits.length === 0 ? (
+                <p className="text-xs text-[#656b76]">
+                  本案判决书全文未检索到 <strong className="font-mono-legal text-[#1c1f24]">“{submittedQuery}”</strong>。
+                </p>
+              ) : (
+                <>
+                  <div className="flex flex-wrap items-center gap-1.5 text-xs">
+                    <span className="text-[#545963]">
+                      命中 <strong className="text-[#8c1d24]">{searchHits.length}</strong> 页（共{' '}
+                      <strong>{totalMentions}</strong> 处）：
+                    </span>
+                    {searchHits.slice(0, 24).map((h) => {
+                      const isActive = activePage === h.page
+                      return (
+                        <button
+                          key={h.page}
+                          type="button"
+                          onClick={() => handleJumpPage(h.page)}
+                          className={`rounded border px-2 py-0.5 font-mono-legal text-[11px] font-medium transition ${
+                            isActive
+                              ? 'border-[#8c1d24] bg-[#8c1d24] text-white'
+                              : 'border-[#d6cfc0] bg-[#faf8f4] text-[#1c3557] hover:border-[#1c3557]'
+                          }`}
+                        >
+                          P.{h.page}
+                          {h.count > 1 ? ` ×${h.count}` : ''}
+                        </button>
+                      )
+                    })}
+                    {searchHits.length > 24 && (
+                      <span className="font-mono-legal text-[11px] text-[#7a7f89]">
+                        +{searchHits.length - 24} 页
+                      </span>
+                    )}
+                  </div>
+
+                  {/* Active or first hit snippet preview */}
+                  {(() => {
+                    const activeHit = searchHits.find((h) => h.page === activePage) || searchHits[0]
+                    return (
+                      <div className="rounded-lg border border-[#ebe6dc] bg-[#faf8f4] px-3 py-2 text-xs leading-relaxed text-[#3d424b]">
+                        <span className="mr-1.5 font-mono-legal font-semibold text-[#8c1d24]">
+                          [P.{activeHit.page}]
+                        </span>
+                        <HighlightSnippet snippet={activeHit.snippet} query={submittedQuery} />
+                      </div>
+                    )
+                  })()}
+                </>
+              )}
+            </div>
+          )}
+        </div>
+      )}
+
       {/* Embedded viewer */}
       {localHref ? (
         <div className="relative bg-[#525659]">
@@ -155,12 +341,12 @@ export default function PdfViewer({
             className={`w-full border-0 ${heightClass}`}
           />
           <div className="border-t border-[#e6e1d6] bg-[#faf8f4] px-4 py-2 text-xs text-[#656b76]">
-            点击上方目录锚点可直达对应大法官意见起始页；如移动端浏览器无法内嵌预览 PDF，请点击右上角「新标签页打开」或「下载本地 PDF」阅读。
+            点击上方目录锚点或使用「本案搜词」可直达指定页码；如移动端浏览器无法内嵌预览 PDF，请点击右上角「新标签页打开」或「下载本地 PDF」阅读。
           </div>
         </div>
       ) : (
-        <div className="p-6 text-center text-sm text-[#656b76]">
-          该文档尚未缓存到本地目录，可通过上方官方源链接查看，或运行增量同步脚本下载到本地。
+        <div className="bg-[#faf8f4] p-6 text-center text-sm text-[#545963]">
+          该 PDF 暂未缓存到本地，您可点击右上角按钮查看官方源文档。
         </div>
       )}
     </div>

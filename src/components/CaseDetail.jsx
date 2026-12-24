@@ -14,6 +14,11 @@ import {
   Check,
   Mic,
   MessageSquareQuote,
+  FolderOpen,
+  Link2,
+  CheckCircle2,
+  Circle,
+  BookMarked,
 } from 'lucide-react'
 import VoteBreakdown, { hasPartialDecision } from './VoteBreakdown'
 import PdfViewer from './PdfViewer'
@@ -56,7 +61,102 @@ function getSeparateBadgeClass(typeStr) {
   return 'bg-[#2b6b7a]/12 text-[#1f525e] border-[#2b6b7a]/25'
 }
 
-export default function CaseDetail({ caseItem, initialPdfPage = null, onBack }) {
+function normalizeSelfCitation(raw) {
+  const m = (raw || '').match(/\b(\d{1,3})\s+U\.\s*S\.\s+(\d{1,4})\b/)
+  return m ? `${parseInt(m[1], 10)} U.S. ${parseInt(m[2], 10)}` : null
+}
+
+function ProceduralProgressBar({ caseItem }) {
+  const isDecided = caseItem.status === 'decided'
+  const isDismissed = caseItem.status === 'dismissed'
+  const hasArgued = Boolean(caseItem.argued_date || caseItem.oral_arguments?.transcript_url)
+  const hasGranted = Boolean(caseItem.granted_date || isDecided || hasArgued)
+
+  const steps = [
+    {
+      label: '调卷受理',
+      en: 'Cert. Granted',
+      date: caseItem.granted_date ? formatDate(caseItem.granted_date) : isDecided ? '已完成' : '待确认',
+      done: hasGranted,
+      active: !hasArgued && !isDecided && !isDismissed && hasGranted,
+    },
+    {
+      label: '诉状与法庭之友',
+      en: 'Merits & Amicus',
+      date: hasArgued || isDecided ? '已完成交换' : '诉状审阅阶段',
+      done: hasArgued || isDecided,
+      active: !hasArgued && !isDecided && !isDismissed,
+    },
+    {
+      label: '口头辩论',
+      en: 'Oral Argument',
+      date: caseItem.argued_date ? formatDate(caseItem.argued_date) : isDecided ? '已审结' : '待排期',
+      done: hasArgued || isDecided,
+      active: hasArgued && !isDecided && !isDismissed,
+    },
+    {
+      label: isDismissed ? '已驳回 / 撤案' : '宣判发布',
+      en: isDismissed ? 'Dismissed' : 'Opinion Issued',
+      date: caseItem.decided_date ? formatDate(caseItem.decided_date) : isDismissed ? '已终结' : '待宣判',
+      done: isDecided || isDismissed,
+      active: false,
+    },
+  ]
+
+  const docketUrl = caseItem.sources?.scotus_docket_url
+
+  return (
+    <div className="mt-4 rounded-xl border border-[#e6e1d6] bg-[#faf8f4] px-4 py-3.5">
+      <div className="flex flex-wrap items-center justify-between gap-2 pb-3">
+        <span className="text-xs font-semibold text-[#1c3557]">
+          审理程序节点进度 (Procedural Posture)
+        </span>
+        {docketUrl && (
+          <a
+            href={docketUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 rounded-md border border-[#1c3557]/30 bg-white px-2.5 py-1 text-xs font-semibold text-[#1c3557] transition hover:bg-[#1c3557] hover:text-white"
+            title="直达美国联邦最高法院官网公开卷宗页（含双方 Merits 诉状、总检察长意见及全部 Amicus 法庭之友意见书）"
+          >
+            <FolderOpen className="h-3.5 w-3.5 text-[#8c1d24]" />
+            <span>最高法院官方公开卷宗 (Docket &amp; Amicus Briefs)</span>
+            <ExternalLink className="h-3 w-3" />
+          </a>
+        )}
+      </div>
+
+      <ol className="grid gap-2 sm:grid-cols-4">
+        {steps.map((st, idx) => (
+          <li
+            key={idx}
+            className={`flex items-start gap-2 rounded-lg border px-2.5 py-2 text-xs ${
+              st.done
+                ? 'border-[#2c5e3b]/25 bg-white text-[#1c1f24]'
+                : st.active
+                  ? 'border-[#b48a3e]/50 bg-[#fdf8ed] text-[#6c4b14]'
+                  : 'border-[#e6e1d6] bg-white/60 text-[#7a7f89]'
+            }`}
+          >
+            {st.done ? (
+              <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#2c5e3b]" />
+            ) : (
+              <Circle
+                className={`mt-0.5 h-3.5 w-3.5 shrink-0 ${st.active ? 'text-[#b48a3e]' : 'text-[#c4bdb0]'}`}
+              />
+            )}
+            <div className="min-w-0">
+              <div className="font-semibold leading-tight">{st.label}</div>
+              <div className="mt-0.5 font-mono-legal text-[10.5px] opacity-80">{st.date}</div>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  )
+}
+
+export default function CaseDetail({ caseItem, initialPdfPage = null, onBack, onLookupCitation }) {
   const [langMode, setLangMode] = useState('bilingual') // 'bilingual' | 'zh' | 'en'
   const [copiedType, setCopiedType] = useState(null) // 'bluebook' | 'zh' | null
 
@@ -124,6 +224,10 @@ export default function CaseDetail({ caseItem, initialPdfPage = null, onBack }) 
   const hasOralArgs = Boolean(
     oralArgs && (oralArgs.transcript_url || oralArgs.audio_url || (oralArgs.oyez_audio && oralArgs.oyez_audio.length > 0))
   )
+  const selfUsCite = normalizeSelfCitation(caseItem.citation)
+  const citedPrecedents = caseItem.citations?.precedents || []
+  const citedAuthorities = caseItem.citations?.authorities || []
+  const hasCitationsPanel = citedPrecedents.length > 0 || citedAuthorities.length > 0
 
   return (
     <div className="mx-auto max-w-5xl space-y-6">
@@ -152,6 +256,14 @@ export default function CaseDetail({ caseItem, initialPdfPage = null, onBack }) 
 
       {/* Editorial Case Header */}
       <header className="rounded-2xl border border-[#ded8cc] bg-white p-6 shadow-2xs sm:p-8">
+        {caseItem.is_landmark && (
+          <div className="mb-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[#e4d3a7] bg-[#fdf8eb] px-3.5 py-2 text-xs text-[#6d4e15]">
+            <span className="font-semibold">
+              ★ 历史经典先例库 (Landmark Precedent)
+              {caseItem.landmark_note ? ` · ${caseItem.landmark_note}` : ''}
+            </span>
+          </div>
+        )}
         <div className="flex flex-wrap items-center gap-2 text-xs">
           <span className="rounded bg-[#1c3557] px-2.5 py-0.5 font-mono-legal font-semibold text-[#f7f1e3]">
             October Term {caseItem.term}
@@ -231,6 +343,24 @@ export default function CaseDetail({ caseItem, initialPdfPage = null, onBack }) 
               </>
             )}
           </button>
+
+          {selfUsCite && onLookupCitation && (
+            <button
+              type="button"
+              onClick={() =>
+                onLookupCitation({
+                  mode: 'precedent',
+                  key: selfUsCite,
+                  label: caseItem.name,
+                  sublabel: selfUsCite,
+                })
+              }
+              className="ml-auto inline-flex items-center gap-1.5 rounded-md border border-[#b48a3e]/40 bg-[#fdf8ed] px-2.5 py-1 font-semibold text-[#705014] transition hover:border-[#b48a3e] hover:bg-[#f7eccf]"
+            >
+              <Link2 className="h-3.5 w-3.5" />
+              <span>反向引证：本库援引本案的判例</span>
+            </button>
+          )}
         </div>
 
         {/* Structured metadata grid */}
@@ -284,6 +414,9 @@ export default function CaseDetail({ caseItem, initialPdfPage = null, onBack }) 
             </dd>
           </div>
         </dl>
+
+        {/* Procedural Progress Stepper + Official SCOTUS Public Docket (Merits & Amicus Briefs) */}
+        {!caseItem.is_landmark && <ProceduralProgressBar caseItem={caseItem} />}
 
         {/* Oral Argument Transcript & Audio direct access (especially valuable for Pending cases) */}
         {hasOralArgs && (
@@ -497,6 +630,94 @@ export default function CaseDetail({ caseItem, initialPdfPage = null, onBack }) 
         </div>
       )}
 
+      {/* Precedent & Statutory Authorities Cross-Reference Panel (Lightweight Shepard's / KeyCite) */}
+      {hasCitationsPanel && (
+        <section className="rounded-xl border border-[#e2dcd0] bg-white p-5 shadow-2xs sm:p-6">
+          <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[#efeae0] pb-3">
+            <div className="flex items-center gap-2">
+              <Link2 className="h-4 w-4 text-[#8c1d24]" />
+              <h2 className="font-serif-legal text-base font-bold text-[#1c1f24]">
+                先例援引与法条索引（点击反查本库跨案引用）
+              </h2>
+            </div>
+            <span className="text-xs text-[#7a7f89]">
+              自动提取自本案判决书全文 PDF · 标注 ★ 表示本资料库已收录原案
+            </span>
+          </div>
+
+          {citedPrecedents.length > 0 && (
+            <div className="mt-4">
+              <h3 className="flex items-center gap-1.5 text-xs font-bold tracking-wide text-[#1c3557] uppercase">
+                <Scale className="h-3.5 w-3.5" />
+                <span>高频援引先例 (U.S. Reports Precedents)</span>
+              </h3>
+              <div className="mt-2.5 flex flex-wrap gap-2">
+                {citedPrecedents.map((p) => (
+                  <button
+                    key={p.cite}
+                    type="button"
+                    onClick={() =>
+                      onLookupCitation?.({
+                        mode: 'precedent',
+                        key: p.cite,
+                        label: p.name || p.cite,
+                        sublabel: p.cite,
+                      })
+                    }
+                    title={`点击反查本库所有援引 ${p.name ? `${p.name} (${p.cite})` : p.cite} 的案件与页码`}
+                    className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-left text-xs transition ${
+                      p.internal_id
+                        ? 'border-[#b48a3e]/50 bg-[#fdf8ed] text-[#5e410d] hover:border-[#8c1d24] hover:bg-[#faf0d7]'
+                        : 'border-[#ded8cc] bg-[#faf8f4] text-[#2c313a] hover:border-[#1c3557] hover:bg-white'
+                    }`}
+                  >
+                    {p.internal_id && <span className="font-bold text-[#b48a3e]">★</span>}
+                    <span className="font-mono-legal font-semibold text-[#8c1d24]">{p.cite}</span>
+                    {p.name && <span className="max-w-[230px] truncate font-medium">{p.name}</span>}
+                    <span className="rounded bg-black/5 px-1.5 py-0.2 font-mono-legal text-[10.5px] text-[#545963]">
+                      ×{p.count}
+                    </span>
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {citedAuthorities.length > 0 && (
+            <div className="mt-4 border-t border-[#f2eee6] pt-4">
+              <h3 className="flex items-center gap-1.5 text-xs font-bold tracking-wide text-[#8c1d24] uppercase">
+                <BookMarked className="h-3.5 w-3.5" />
+                <span>高频援引宪法条款与联邦法典 (Constitution &amp; U.S.C.)</span>
+              </h3>
+              <div className="mt-2.5 flex flex-wrap gap-2">
+                {citedAuthorities.map((a) => (
+                  <button
+                    key={a.key}
+                    type="button"
+                    onClick={() =>
+                      onLookupCitation?.({
+                        mode: 'authority',
+                        key: a.key,
+                        label: a.label,
+                      })
+                    }
+                    title={`点击反查本库所有援引 ${a.label} 的判决书`}
+                    className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-medium transition ${
+                      a.kind === 'constitution'
+                        ? 'border-[#1c3557]/25 bg-[#1c3557]/[0.05] text-[#1c3557] hover:border-[#1c3557] hover:bg-[#1c3557] hover:text-white'
+                        : 'border-[#2c5e3b]/25 bg-[#2c5e3b]/[0.05] text-[#244f32] hover:border-[#2c5e3b] hover:bg-[#2c5e3b] hover:text-white'
+                    }`}
+                  >
+                    <span>{a.label}</span>
+                    <span className="font-mono-legal text-[10.5px] opacity-80">×{a.count}</span>
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
+        </section>
+      )}
+
       {/* Embedded Local PDF Reader */}
       <section id="pdf-reader" className="scroll-mt-24 space-y-2.5">
         <div className="flex items-center gap-2">
@@ -504,6 +725,7 @@ export default function CaseDetail({ caseItem, initialPdfPage = null, onBack }) 
           <h2 className="font-serif-legal text-lg font-bold text-[#1c1f24]">官方判决书全文归档 (本地 PDF)</h2>
         </div>
         <PdfViewer
+          caseId={caseItem.id}
           title={`${caseItem.name} · Official Opinion PDF`}
           localPath={caseItem.pdf?.local_path}
           sourceUrl={caseItem.pdf?.source_url}
@@ -520,6 +742,17 @@ export default function CaseDetail({ caseItem, initialPdfPage = null, onBack }) 
         <div className="flex flex-wrap items-center justify-between gap-3">
           <span className="font-medium text-[#3d424b]">原始公开信息来源（备查）：</span>
           <div className="flex flex-wrap items-center gap-3">
+            {caseItem.sources?.scotus_docket_url && (
+              <a
+                href={caseItem.sources.scotus_docket_url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 font-medium text-[#8c1d24] hover:underline"
+              >
+                <span>SCOTUS 官方公开卷宗 (Docket)</span>
+                <ExternalLink className="h-3 w-3" />
+              </a>
+            )}
             {caseItem.sources?.scotus_slip_url && (
               <a
                 href={caseItem.sources.scotus_slip_url}
@@ -531,9 +764,9 @@ export default function CaseDetail({ caseItem, initialPdfPage = null, onBack }) 
                 <ExternalLink className="h-3 w-3" />
               </a>
             )}
-            {caseItem.sources?.oyez_url && (
+            {(caseItem.sources?.oyez_url || caseItem.sources?.oyez_web_url) && (
               <a
-                href={caseItem.sources.oyez_url}
+                href={caseItem.sources.oyez_url || caseItem.sources.oyez_web_url}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1 text-[#1c3557] hover:underline"
