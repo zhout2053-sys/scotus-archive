@@ -879,7 +879,7 @@ def fetch_oral_argument_links(client: PoliteHttpClient, term_full: str) -> dict[
             if "argument_transcripts/" in href and href.lower().endswith(".pdf"):
                 docket = a.get_text(strip=True)
                 if re.match(r"^\d{2}[A-Z]?-\d+$", docket):
-                    full_href = urljoin(t_url + "/", href)
+                    full_href = urljoin(t_url, href)
                     result.setdefault(docket, {})["transcript_url"] = full_href
     except Exception as exc:
         logger.debug("Transcript index unavailable for OT %s: %s", term_full, exc)
@@ -894,7 +894,7 @@ def fetch_oral_argument_links(client: PoliteHttpClient, term_full: str) -> dict[
             if "/audio/" in href:
                 docket = a.get_text(strip=True)
                 if re.match(r"^\d{2}[A-Z]?-\d+$", docket):
-                    full_href = urljoin(a_url + "/", href)
+                    full_href = urljoin(a_url, href)
                     result.setdefault(docket, {})["audio_url"] = full_href
     except Exception as exc:
         logger.debug("Audio index unavailable for OT %s: %s", term_full, exc)
