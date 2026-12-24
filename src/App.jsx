@@ -44,9 +44,10 @@ export default function App() {
   const [selectedTerm, setSelectedTerm] = useState('all')
   const [selectedStatus, setSelectedStatus] = useState('all')
   const [selectedAuthor, setSelectedAuthor] = useState('all')
+  const [selectedIssueArea, setSelectedIssueArea] = useState('all')
   const [sortBy, setSortBy] = useState('date_desc')
   const [onlyPdf, setOnlyPdf] = useState(false)
-  const [onlyZh, setOnlyZh] = useState(false)
+  const [voteFilter, setVoteFilter] = useState('all') // 'all' | 'unanimous' | 'split'
 
   // Quick PDF preview modal state
   const [quickPdf, setQuickPdf] = useState(null)
@@ -136,9 +137,18 @@ export default function App() {
         { name: 'facts', weight: 1.0 },
         { name: 'conclusion', weight: 1.1 },
         { name: 'lower_court', weight: 1.0 },
+        { name: 'issue_areas', weight: 1.2 },
         { name: 'term', weight: 1.0 },
       ],
     })
+  }, [cases])
+
+  const casesById = useMemo(() => {
+    const map = new Map()
+    for (const c of cases) {
+      if (c?.id) map.set(c.id, c)
+    }
+    return map
   }, [cases])
 
   const availableTerms = useMemo(() => {
@@ -147,6 +157,18 @@ export default function App() {
 
   const availableAuthors = useMemo(() => {
     return [...new Set(cases.map((c) => c.author).filter(Boolean))].sort((a, b) => a.localeCompare(b))
+  }, [cases])
+
+  const availableIssueAreas = useMemo(() => {
+    const counts = new Map()
+    for (const c of cases) {
+      for (const area of c.issue_areas || []) {
+        counts.set(area, (counts.get(area) || 0) + 1)
+      }
+    }
+    return [...counts.entries()]
+      .map(([label, count]) => ({ label, count }))
+      .sort((a, b) => b.count - a.count)
   }, [cases])
 
   const filteredCases = useMemo(() => {
@@ -162,11 +184,23 @@ export default function App() {
     if (selectedAuthor !== 'all') {
       list = list.filter((c) => c.author === selectedAuthor)
     }
+    if (selectedIssueArea !== 'all') {
+      list = list.filter((c) => (c.issue_areas || []).includes(selectedIssueArea))
+    }
     if (onlyPdf) {
       list = list.filter((c) => c.pdf?.downloaded && c.pdf?.local_path)
     }
-    if (onlyZh) {
-      list = list.filter((c) => Boolean(c.summary_zh))
+    if (voteFilter === 'unanimous') {
+      list = list.filter((c) => {
+        const d = c.decision
+        if (!d) return false
+        return d.minority_vote === 0 && (d.majority_vote ?? 0) >= 8
+      })
+    } else if (voteFilter === 'split') {
+      list = list.filter((c) => {
+        const ratio = c.decision?.vote_ratio
+        return ratio === '6-3' || ratio === '5-4' || ratio === '5-3' || ratio === '4-4'
+      })
     }
 
     const effectiveSort = q && sortBy === 'relevance' ? 'relevance' : sortBy
@@ -187,7 +221,7 @@ export default function App() {
     }
 
     return list
-  }, [cases, fuse, searchQuery, selectedTerm, selectedStatus, selectedAuthor, onlyPdf, onlyZh, sortBy])
+  }, [cases, fuse, searchQuery, selectedTerm, selectedStatus, selectedAuthor, selectedIssueArea, onlyPdf, voteFilter, sortBy])
 
   const selectedCase = useMemo(() => {
     if (route.view !== 'detail' || !route.caseId) return null
@@ -199,18 +233,24 @@ export default function App() {
     selectedTerm !== 'all' ||
     selectedStatus !== 'all' ||
     selectedAuthor !== 'all' ||
+    selectedIssueArea !== 'all' ||
     onlyPdf ||
-    onlyZh
+    voteFilter !== 'all'
 
   const resetFilters = () => {
     setSearchQuery('')
     setSelectedTerm('all')
     setSelectedStatus('all')
     setSelectedAuthor('all')
+    setSelectedIssueArea('all')
     setOnlyPdf(false)
-    setOnlyZh(false)
+    setVoteFilter('all')
     setSortBy('date_desc')
   }
+
+  const decidedCount = meta.decided_count ?? cases.filter((c) => c.status === 'decided').length
+  const pendingCount = meta.pending_count ?? cases.filter((c) => c.status === 'pending').length
+  const dismissedCount = meta.dismissed_count ?? cases.filter((c) => c.status === 'dismissed').length
 
   const featuredMeritsCases = useMemo(() => {
     return cases
@@ -271,6 +311,7 @@ export default function App() {
                 <div className="mt-2 font-serif-legal text-2xl font-bold text-[#1c1f24]">{cases.length}</div>
                 <div className="mt-1 text-xs text-[#656b76]">
                   覆盖 {availableTerms.map((t) => `OT ${t}`).join(' · ')}
+                  {dismissedCount > 0 ? ` · 含 ${dismissedCount} 案已驳回/撤案` : ''}
                 </div>
               </button>
 
@@ -287,9 +328,7 @@ export default function App() {
                   <span>已宣判 Slip Opinions</span>
                   <FileText className="h-4 w-4 text-[#8c1d24]" />
                 </div>
-                <div className="mt-2 font-serif-legal text-2xl font-bold text-[#1c1f24]">
-                  {meta.decided_count ?? cases.filter((c) => c.status === 'decided').length}
-                </div>
+                <div className="mt-2 font-serif-legal text-2xl font-bold text-[#1c1f24]">{decidedCount}</div>
                 <div className="mt-1 text-xs text-[#2c5e3b]">
                   已本地缓存 {meta.pdf_cached_count ?? 0} 份官方判决书 PDF
                 </div>
@@ -308,10 +347,10 @@ export default function App() {
                   <span>本庭期已受理 / 审理中</span>
                   <BookMarked className="h-4 w-4 text-[#b48a3e]" />
                 </div>
-                <div className="mt-2 font-serif-legal text-2xl font-bold text-[#1c1f24]">
-                  {meta.pending_count ?? cases.filter((c) => c.status === 'pending').length}
+                <div className="mt-2 font-serif-legal text-2xl font-bold text-[#1c1f24]">{pendingCount}</div>
+                <div className="mt-1 text-xs text-[#656b76]">
+                  同步自 Granted &amp; Noted{dismissedCount > 0 ? `（另含 ${dismissedCount} 案已撤案）` : ' 清单'}
                 </div>
-                <div className="mt-1 text-xs text-[#656b76]">同步自 Granted &amp; Noted 清单</div>
               </button>
 
               <div className="rounded-xl border border-[#e2dcd0] bg-white p-4 shadow-2xs">
@@ -329,6 +368,7 @@ export default function App() {
               <div className="lg:col-span-8">
                 <UpdatesTimeline
                   updates={updates}
+                  casesById={casesById}
                   onSelectCase={navigateToCase}
                   onQuickPdf={setQuickPdf}
                 />
@@ -370,6 +410,9 @@ export default function App() {
                         <div className="mt-1 font-serif-legal text-sm font-bold text-[#1c1f24] group-hover:text-[#8c1d24]">
                           {c.name}
                         </div>
+                        {c.summary_zh?.title_zh && (
+                          <div className="mt-0.5 text-xs font-medium text-[#464c56]">{c.summary_zh.title_zh}</div>
+                        )}
                         <div className="mt-0.5 text-xs text-[#656b76]">
                           {c.author} · {formatDate(c.decided_date)}
                         </div>
@@ -466,18 +509,21 @@ export default function App() {
             <CaseFilters
               terms={availableTerms}
               authors={availableAuthors}
+              issueAreas={availableIssueAreas}
               selectedTerm={selectedTerm}
               onTermChange={setSelectedTerm}
               selectedStatus={selectedStatus}
               onStatusChange={setSelectedStatus}
               selectedAuthor={selectedAuthor}
               onAuthorChange={setSelectedAuthor}
+              selectedIssueArea={selectedIssueArea}
+              onIssueAreaChange={setSelectedIssueArea}
               sortBy={sortBy}
               onSortChange={setSortBy}
               onlyPdf={onlyPdf}
               onOnlyPdfChange={setOnlyPdf}
-              onlyZh={onlyZh}
-              onOnlyZhChange={setOnlyZh}
+              voteFilter={voteFilter}
+              onVoteFilterChange={setVoteFilter}
               hasActiveFilters={hasActiveFilters}
               onReset={resetFilters}
               resultCount={filteredCases.length}

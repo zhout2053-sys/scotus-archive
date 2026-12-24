@@ -11,7 +11,7 @@ import {
   Scale,
   Tag,
 } from 'lucide-react'
-import VoteBreakdown from './VoteBreakdown'
+import VoteBreakdown, { hasPartialDecision } from './VoteBreakdown'
 import PdfViewer from './PdfViewer'
 import { formatDate, getStatusMeta, splitParagraphs } from '../utils/formatters'
 import { formatAuthorLabel } from '../utils/justices'
@@ -63,6 +63,7 @@ export default function CaseDetail({ caseItem, onBack }) {
   const hasZh = Boolean(caseItem.summary_zh)
   const hasPdf = Boolean(caseItem.pdf?.downloaded && caseItem.pdf?.local_path)
   const showEnSections = !hasZh || langMode !== 'zh'
+  const isPartial = hasPartialDecision(caseItem.decision)
 
   return (
     <div className="mx-auto max-w-5xl space-y-6">
@@ -108,8 +109,17 @@ export default function CaseDetail({ caseItem, onBack }) {
           {caseItem.decision?.vote_ratio && (
             <span className="rounded-full bg-[#8c1d24]/10 px-2.5 py-0.5 font-mono-legal font-bold text-[#8c1d24]">
               Vote {caseItem.decision.vote_ratio}
+              {isPartial ? ' · 含部分异议' : ''}
             </span>
           )}
+          {(caseItem.issue_areas || []).map((area) => (
+            <span
+              key={area}
+              className="rounded-full border border-[#1c3557]/20 bg-[#1c3557]/5 px-2.5 py-0.5 text-[11px] font-medium text-[#1c3557]"
+            >
+              {area}
+            </span>
+          ))}
         </div>
 
         <h1 className="mt-4 font-serif-legal text-2xl leading-tight font-bold text-[#14171c] sm:text-3xl">
@@ -224,7 +234,7 @@ export default function CaseDetail({ caseItem, onBack }) {
             <div className="mt-4 grid gap-4 md:grid-cols-2">
               {caseItem.summary_zh.facts_zh && (
                 <div className="rounded-xl bg-white/85 p-4 ring-1 ring-[#ebe3ce]">
-                  <h3 className="text-xs font-bold tracking-wide text-[#1c3557] uppercase">案情简介</h3>
+                  <h3 className="text-xs font-bold tracking-wide text-[#1c3557] uppercase">中文案情概览</h3>
                   <p className="mt-2 text-sm leading-[1.8] text-[#262b33]">{caseItem.summary_zh.facts_zh}</p>
                 </div>
               )}
@@ -286,11 +296,11 @@ export default function CaseDetail({ caseItem, onBack }) {
       {/* Long-form English Reading Sections */}
       {showEnSections && (
         <div className="space-y-5">
-          <ReadingSection titleZh="争议焦点" titleEn="Question Presented" text={caseItem.question} accent="crimson" />
-          <ReadingSection titleZh="案情简介" titleEn="Facts of the Case" text={caseItem.facts} accent="navy" />
-          <ReadingSection titleZh="裁判结论与说理" titleEn="Conclusion" text={caseItem.conclusion} accent="gold" />
+          <ReadingSection titleZh="争议焦点原文" titleEn="Question Presented" text={caseItem.question} accent="crimson" />
+          <ReadingSection titleZh="案情原文" titleEn="Facts of the Case" text={caseItem.facts} accent="navy" />
+          <ReadingSection titleZh="裁判结论原文" titleEn="Conclusion" text={caseItem.conclusion} accent="gold" />
           {!caseItem.facts && !caseItem.question && !caseItem.conclusion && caseItem.description && (
-            <ReadingSection titleZh="案件概要" titleEn="Case Summary" text={caseItem.description} accent="navy" />
+            <ReadingSection titleZh="案件概要原文" titleEn="Case Summary" text={caseItem.description} accent="navy" />
           )}
         </div>
       )}

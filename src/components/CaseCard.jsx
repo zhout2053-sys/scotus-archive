@@ -2,10 +2,12 @@ import React from 'react'
 import { FileText, ArrowRight, Sparkles, Calendar, Landmark, Gavel } from 'lucide-react'
 import { formatDate, getStatusMeta } from '../utils/formatters'
 import { formatAuthorLabel } from '../utils/justices'
+import { hasPartialDecision } from './VoteBreakdown'
 
 export default function CaseCard({ caseItem, onSelectCase, onQuickPdf }) {
   const statusMeta = getStatusMeta(caseItem.status)
   const voteRatio = caseItem.decision?.vote_ratio
+  const isPartial = hasPartialDecision(caseItem.decision)
   const hasPdf = Boolean(caseItem.pdf?.downloaded && caseItem.pdf?.local_path)
   const hasZh = Boolean(caseItem.summary_zh)
 
@@ -44,6 +46,12 @@ export default function CaseCard({ caseItem, onSelectCase, onQuickPdf }) {
           {voteRatio && (
             <span className="rounded-full bg-[#8c1d24]/10 px-2 py-0.5 font-mono-legal text-[11px] font-bold text-[#8c1d24]">
               {voteRatio}
+              {isPartial ? ' · 含部分异议' : ''}
+            </span>
+          )}
+          {caseItem.issue_area && (
+            <span className="rounded-full border border-[#1c3557]/15 bg-[#1c3557]/[0.04] px-2 py-0.5 text-[11px] font-medium text-[#1c3557]">
+              {caseItem.issue_area}
             </span>
           )}
           {hasZh && (

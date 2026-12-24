@@ -88,6 +88,21 @@ def build_prompt(case: dict[str, Any]) -> str:
     )
 
 
+def normalize_zh_quotes(text: str) -> str:
+    """Replace straight ASCII double quotes with Chinese curly double quotes (“”)."""
+    if not text or '"' not in text:
+        return text
+    out = []
+    open_quote = True
+    for ch in text:
+        if ch == '"':
+            out.append("“" if open_quote else "”")
+            open_quote = not open_quote
+        else:
+            out.append(ch)
+    return "".join(out)
+
+
 def extract_json_object(text: str) -> dict[str, Any]:
     cleaned = text.strip()
     cleaned = re.sub(r"^```(?:json)?\s*", "", cleaned, flags=re.I)
@@ -122,13 +137,13 @@ def call_llm(base_url: str, api_key: str, model: str, prompt: str, timeout: int 
     content = data["choices"][0]["message"]["content"]
     parsed = extract_json_object(content)
     return {
-        "title_zh": str(parsed.get("title_zh") or "").strip(),
-        "facts_zh": str(parsed.get("facts_zh") or "").strip(),
-        "issue_zh": str(parsed.get("issue_zh") or "").strip(),
+        "title_zh": normalize_zh_quotes(str(parsed.get("title_zh") or "").strip()),
+        "facts_zh": normalize_zh_quotes(str(parsed.get("facts_zh") or "").strip()),
+        "issue_zh": normalize_zh_quotes(str(parsed.get("issue_zh") or "").strip()),
         "majority_points_zh": [
-            str(x).strip() for x in (parsed.get("majority_points_zh") or []) if str(x).strip()
+            normalize_zh_quotes(str(x).strip()) for x in (parsed.get("majority_points_zh") or []) if str(x).strip()
         ],
-        "significance_zh": str(parsed.get("significance_zh") or "").strip(),
+        "significance_zh": normalize_zh_quotes(str(parsed.get("significance_zh") or "").strip()),
         "model": model,
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     }

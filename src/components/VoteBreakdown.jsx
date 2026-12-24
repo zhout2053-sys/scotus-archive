@@ -69,6 +69,19 @@ function JusticeChip({ voteItem, side }) {
   )
 }
 
+export function hasPartialDecision(decision) {
+  if (!decision) return false
+  if (decision.has_partial_opinion) return true
+  const votes = decision.votes || []
+  const byVote = votes.some((v) => {
+    const t = (v.opinion_type || '').toLowerCase()
+    return t === 'concurrence/dissent' || (t.includes('concur') && t.includes('dissent'))
+  })
+  if (byVote) return true
+  const note = (decision.alignment_note || '').toLowerCase()
+  return note.includes('dissenting in part')
+}
+
 export default function VoteBreakdown({ decision }) {
   if (!decision) return null
 
@@ -82,6 +95,7 @@ export default function VoteBreakdown({ decision }) {
   const total = Math.max(1, majCount + minCount)
   const majPct = Math.round((majCount / total) * 100)
   const isUnanimous = minCount === 0 && majCount > 0
+  const isPartial = hasPartialDecision(decision)
 
   return (
     <section className="rounded-xl border border-[#e2dcd0] bg-white p-5 shadow-2xs sm:p-6">
@@ -98,7 +112,7 @@ export default function VoteBreakdown({ decision }) {
         </div>
 
         {decision.vote_ratio && (
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             <span
               className={`rounded-full px-3 py-1 font-mono-legal text-sm font-bold ${
                 isUnanimous
@@ -107,11 +121,18 @@ export default function VoteBreakdown({ decision }) {
               }`}
             >
               {decision.vote_ratio}
-              {isUnanimous ? ' 全票一致' : ''}
+              {isUnanimous ? ' 全票一致' : isPartial ? ' · 含部分异议' : ''}
             </span>
           </div>
         )}
       </div>
+
+      {isPartial && (
+        <div className="mt-3 rounded-lg border border-amber-200/80 bg-amber-50/70 px-3.5 py-2 text-xs leading-relaxed text-amber-950">
+          <span className="font-semibold">票数口径说明：</span>
+          上方票数按最终判决结果阵营统计；本案包含大法官「部分协同 / 部分异议」立场，因此多数意见书联署人数可能与判决结果票数存在口径差异，具体分部立场请结合下方大法官徽章与官方 Syllabus 原文查看。
+        </div>
+      )}
 
       {/* Visual proportional bar */}
       <div className="mt-4">

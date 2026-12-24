@@ -324,26 +324,39 @@ def extract_decision_from_opinion_pdf(pdf_path: Path) -> dict[str, Any] | None:
     if not m_start:
         return None
 
-    tail = text[m_start.start() : m_start.start() + 1500]
-    # Trim before counsel listing ('argued the cause') or page headers
-    end_cut = re.search(
-        r"(?:\b[A-Z][a-z]+(?:\s+[A-Z]\.?)?\s+[A-Z][a-z]+(?:,\s+[^.]{0,60})?\s+argued the cause\b|\bNOTE:\s+Where it is feasible\b|\bSUPREME COURT OF THE UNITED STATES\b|\bCite as:\s*\d+\s*U\.\s*S\.)",
+    tail = text[m_start.start() : m_start.start() + 2600]
+    # Hard cut before slip opinion horizontal rules, page headers, or editorial notes
+    hard_cut = re.search(
+        r"(?:_{3,}|\bNOTE:\s+Where it is feasible\b|\bSUPREME COURT OF THE UNITED STATES\b|\bCite as:\s*\d+\s*U\.\s*S\.)",
         tail,
     )
-    block = tail[: end_cut.start()].strip() if end_cut else tail[:900].strip()
+    raw_block = tail[: hard_cut.start()].strip() if hard_cut else tail.strip()
 
-    # Protect abbreviations like 'C. J.', 'JJ.', 'J.', 'p.', 'Pp.', 'No.' before splitting sentences
-    protected = block
-    for abbr, token in [
+    # Protect abbreviations before splitting sentences
+    abbr_pairs = [
         ("C. J.", "C_J_"),
         ("JJ.", "JJ_"),
         ("J.", "J_"),
         ("p.", "p_"),
         ("Pp.", "Pp_"),
         ("No.", "No_"),
-    ]:
+        ("Nos.", "Nos_"),
+        ("U. S.", "U_S_"),
+        ("et al.", "et_al_"),
+        ("Jr.", "Jr_"),
+        ("Sr.", "Sr_"),
+        ("St.", "St_"),
+    ]
+    protected = raw_block
+    for abbr, token in abbr_pairs:
         protected = protected.replace(abbr, token)
-    sentences = [s.strip() for s in re.split(r"\.\s+", protected) if s.strip()]
+    raw_sentences = [s.strip() for s in re.split(r"\.\s+", protected) if s.strip()]
+
+    def restore_abbr(s: str) -> str:
+        out = s
+        for abbr, token in abbr_pairs:
+            out = out.replace(token, abbr)
+        return out.strip()
 
     def find_justices(segment: str) -> list[str]:
         found = []
@@ -351,6 +364,37 @@ def extract_decision_from_opinion_pdf(pdf_path: Path) -> dict[str, Any] | None:
             if re.search(rf"\b{last}\b", segment, re.I):
                 found.append(last)
         return found
+
+    counsel_re = re.compile(
+        r"\b(?:argued the cause|on the briefs|for petitioner|for respondent|for appellant|for appellee|"
+        r"for the united states|amicus curiae|solicitor general|attorney general|counsel of record|"
+        r"deputy solicitor|assistant to the solicitor)\b",
+        re.I,
+    )
+    alignment_verb_re = re.compile(
+        r"\b(?:delivered|announced|joined|filed|concur|dissent|took no part|opinion|judgment)\b",
+        re.I,
+    )
+
+    # Keep only the contiguous prefix of sentences belonging to the Justice alignment block
+    sentences: list[str] = []
+    for idx, rs in enumerate(raw_sentences):
+        restored = restore_abbr(rs).rstrip(". ")
+        if not restored:
+            continue
+        if idx == 0:
+            sentences.append(restored)
+            continue
+        if counsel_re.search(restored):
+            break
+        if find_justices(restored) and alignment_verb_re.search(restored):
+            sentences.append(restored)
+        else:
+            break
+
+    clean_block = ". ".join(sentences).strip()
+    if clean_block and not clean_block.endswith("."):
+        clean_block += "."
 
     votes_map: dict[str, dict[str, Any]] = {}
 
@@ -368,7 +412,7 @@ def extract_decision_from_opinion_pdf(pdf_path: Path) -> dict[str, Any] | None:
                 "ideology": None,
             }
         else:
-            if overwrite_side:
+            if overwrite_side and cur["opinion_type"] != "majority":
                 cur["vote"] = side
             if opinion_type != "none" and cur["opinion_type"] == "none":
                 cur["opinion_type"] = opinion_type
@@ -377,8 +421,7 @@ def extract_decision_from_opinion_pdf(pdf_path: Path) -> dict[str, Any] | None:
                     cur["joining"].append(j)
 
     main_author = None
-    for idx, raw_sent in enumerate(sentences):
-        sent = raw_sent.replace("C_J_", "C. J.").replace("JJ_", "JJ.").replace("J_", "J.").replace("p_", "p.")
+    for idx, sent in enumerate(sentences):
         lower = sent.lower()
 
         if idx == 0:
@@ -448,6 +491,10 @@ def extract_decision_from_opinion_pdf(pdf_path: Path) -> dict[str, Any] | None:
     votes_list = sorted(votes_map.values(), key=lambda x: x["seniority"])
     maj_n = sum(1 for v in votes_list if v["vote"] == "majority")
     min_n = sum(1 for v in votes_list if v["vote"] == "minority")
+    block_low = clean_block.lower()
+    has_partial = any(
+        v["opinion_type"] == "concurrence/dissent" for v in votes_list
+    ) or ("dissenting in part" in block_low)
     return {
         "decision_type": "majority opinion" if maj_n > min_n else "opinion of the Court",
         "majority_vote": maj_n,
@@ -456,8 +503,79 @@ def extract_decision_from_opinion_pdf(pdf_path: Path) -> dict[str, Any] | None:
         "winning_party": "",
         "votes": votes_list,
         "source": "scotus_pdf_syllabus",
-        "alignment_note": block,
+        "has_partial_opinion": has_partial,
+        "alignment_note": clean_block,
     }
+
+
+ISSUE_AREA_RULES: list[tuple[str, str]] = [
+    (
+        "第一修正案 · 言论与宗教自由",
+        r"\b(?:first amendment|free speech|free exercise|establishment clause|religious|church|catholic|baptist|ministerial|defamation|obscenity|censorship|tiktok|age verification|parental opt-out)\b|第一修正案|言论自由|宗教自由",
+    ),
+    (
+        "刑事程序与宪法权利 (第4/5/6/8修正案)",
+        r"\b(?:fourth amendment|fifth amendment|sixth amendment|eighth amendment|habeas|aedpa|sentencing|miranda|double jeopardy|confrontation clause|cruel and unusual|death penalty|capital punishment|execution|geofence|warrant|indictment|criminal|felon|robbery|murder|prisoner|2255|2254|acca|armed career criminal|bivens|excessive force|use of force)\b|第四修正案|第五修正案|第六修正案|第八修正案|人身保护令|刑事程序|死刑",
+    ),
+    (
+        "第十四修正案 · 平等保护与公民权",
+        r"\b(?:fourteenth amendment|equal protection|citizenship clause|birthright citizenship|due process|title ix|title vii|civil rights|discrimination|transgender|sex-based|racial|ada|americans with disabilities|rehabilitation act|medicaid|section 1983|§\s*1983)\b|第十四修正案|平等保护|出生公民权|反歧视|民权",
+    ),
+    (
+        "权力分立与行政法",
+        r"\b(?:separation of powers|appointments clause|removal power|nondelegation|major questions|administrative procedure act|apa\b|executive power|presidential|universal injunction|agency|fcc\b|fda\b|nrc\b|ftc\b|sec\b|doge\b|federal reserve|tariff|ieepa|arbitrary and capricious)\b|权力分立|行政法|总统免职权|禁止授权|全国性禁令",
+    ),
+    (
+        "选举法、枪支与宪法第二修正案",
+        r"\b(?:second amendment|firearm|gun|rifle|pistol|ghost gun|handgun|election|voting|ballot|redistricting|gerrymandering|campaign finance|feca\b|congressional map|absentee ballot)\b|第二修正案|枪支|选举法|选区重划|竞选资金",
+    ),
+    (
+        "移民法与国家安全",
+        r"\b(?:immigration|ina\b|asylum|deportation|removal order|alien|border|homeland security|dhs\b|iirira|visa|noncitizen|unlawfully present)\b|移民法|庇护|驱逐出境|边境",
+    ),
+    (
+        "环境法、土地与自然资源",
+        r"\b(?:clean water act|clean air act|nepa\b|epa\b|environmental|emissions|climate|takings clause|eminent domain|property rights|water rights|forfeiture|land use|public lands)\b|环境法|清洁水法|清洁空气法|征收条款|土地",
+    ),
+    (
+        "联邦民事程序、管辖权与仲裁",
+        r"\b(?:jurisdiction|standing|arbitration|faa\b|rule 60|rule 12|rule 23|class action|remand|venue|sovereign immunity|fsia\b|forum|statute of limitations|attorney.?s fees|prevailing party|res judicata|preemption|mootness|diversity)\b|民事程序|管辖权|仲裁|主权豁免|诉讼时效|集体诉讼",
+    ),
+    (
+        "商事、税务、知识产权与劳工",
+        r"\b(?:trademark|lanham act|copyright|patent|antitrust|securities|bankruptcy|tax\b|irs\b|erisa\b|flsa\b|labor|employment|rico\b|false claims act|fca\b|patent|epic games|pepsico|copyright|wire fraud|mail fraud|tort|products liability|medicare|hospital)\b|知识产权|商标|版权|反垄断|证券|破产|税法|劳工|欺诈",
+    ),
+]
+
+
+def classify_issue_areas(case_obj: dict[str, Any]) -> list[str]:
+    """Deterministically assign 1-2 scholarly Supreme Court legal issue categories."""
+    zh = case_obj.get("summary_zh") or {}
+    corpus = " ".join(
+        str(x or "")
+        for x in (
+            case_obj.get("name"),
+            case_obj.get("holding_summary"),
+            case_obj.get("question"),
+            case_obj.get("description"),
+            (case_obj.get("facts") or "")[:900],
+            (case_obj.get("conclusion") or "")[:900],
+            zh.get("issue_zh"),
+            zh.get("facts_zh"),
+        )
+    )
+    scores: list[tuple[int, int, str]] = []
+    for idx, (label, pattern) in enumerate(ISSUE_AREA_RULES):
+        matches = re.findall(pattern, corpus, re.I)
+        if matches:
+            scores.append((len(matches), -idx, label))
+    if not scores:
+        nature = ((case_obj.get("case_code_labels") or {}).get("nature") or "").lower()
+        if "criminal" in nature or "habeas" in nature:
+            return ["刑事程序与宪法权利 (第4/5/6/8修正案)"]
+        return ["其他联邦制定法与程序争议"]
+    scores.sort(reverse=True)
+    return [label for _, _, label in scores[:2]]
 
 
 def discover_recent_terms(client: PoliteHttpClient, count: int = 3) -> list[str]:
@@ -1394,8 +1512,15 @@ def sync(args: argparse.Namespace) -> bool:
 
     decided_count = sum(1 for c in sorted_cases if c.get("status") == "decided")
     pending_count = sum(1 for c in sorted_cases if c.get("status") == "pending")
+    dismissed_count = sum(1 for c in sorted_cases if c.get("status") == "dismissed")
     pdf_cached_count = sum(1 for c in sorted_cases if (c.get("pdf") or {}).get("downloaded"))
     zh_count = sum(1 for c in sorted_cases if c.get("summary_zh"))
+
+    # Ensure every case carries canonical issue_areas tags
+    for c in sorted_cases:
+        areas = classify_issue_areas(c)
+        c["issue_areas"] = areas
+        c["issue_area"] = areas[0] if areas else None
 
     now_iso = utc_now_iso()
     cases_payload = {
@@ -1405,6 +1530,7 @@ def sync(args: argparse.Namespace) -> bool:
             "total_cases": len(sorted_cases),
             "decided_count": decided_count,
             "pending_count": pending_count,
+            "dismissed_count": dismissed_count,
             "pdf_cached_count": pdf_cached_count,
             "zh_summarized_count": zh_count,
             "granted_noted_pdfs": granted_pdfs_meta,

@@ -83,7 +83,7 @@ export default function Header({
               type="search"
               value={searchQuery}
               onChange={(e) => onSearchChange(e.target.value)}
-              placeholder="检索案名、案号 (如 25-112)、大法官、宪法条款或关键词..."
+              placeholder="搜索案名、案号、大法官或条款..."
               aria-label="全局检索案件"
               className="w-full rounded-lg border border-[#d9d2c5] bg-white py-2.5 pr-16 pl-10 text-sm text-[#1c1f24] placeholder-[#8c919b] shadow-2xs transition focus:border-[#1c3557] focus:ring-2 focus:ring-[#1c3557]/15 focus:outline-none"
             />

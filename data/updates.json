@@ -1,9 +1,56 @@
 {
   "meta": {
-    "generated_at": "2026-12-15T08:49:49Z",
-    "total_updates": 200
+    "generated_at": "2026-12-24T07:39:47Z",
+    "total_updates": 217
   },
   "updates": [
+    {
+      "id": "order-2026-121626zr_8n59",
+      "type": "misc_order",
+      "date": "2026-12-16",
+      "term": "2026",
+      "title": "Miscellaneous Order (2026-12-16)",
+      "subtitle": "特别/临时命令 (Miscellaneous Order)",
+      "summary": "ORDER IN PENDING CASE 161, ORIG. NEBRASKA V. COLORADO The Honorable Jeffrey Sutton, of Columbus, Ohio, is appointed Special Master in this case with authority to fix the",
+      "highlights": [
+        "26-96 ) DEPT. OF INTERIOR, ET AL. V. SHOSHONE-BANNOCK TRIBES, ET AL.",
+        "26-109 ) J.R. SIMPLOT COMPANY, LLC V. SHOSHONE-BANNOCK TRIBES, ET AL.",
+        "26-142 UNITED STATES V. CARROLL, E. JEAN, ET AL.",
+        "26-452 DAVENPORT, ATT’Y GEN. NJ, ET AL. V. ASSN. OF NJ RIFLE, ET AL."
+      ],
+      "docket_number": null,
+      "case_id": null,
+      "pdf_local_path": "pdfs/orders/2026_121626zr_8n59.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/orders/courtorders/121626zr_8n59.pdf"
+    },
+    {
+      "id": "grant-2026-26-452",
+      "type": "cert_granted",
+      "date": "2026-12-16",
+      "term": "2026",
+      "title": "Davenport v. Association of New Jersey Rifle & Pistol Clubs, Inc.",
+      "subtitle": "Certiorari Granted · No. 26-452 · United States Court of Appeals for the Third Circuit",
+      "summary": "Does the Constitution’s right to keep and bear arms bar a state from prohibiting people from owning ammunition magazines that hold more than 10 rounds?",
+      "highlights": [],
+      "docket_number": "26-452",
+      "case_id": "2026-26-452",
+      "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
+    },
+    {
+      "id": "grant-2026-26-12",
+      "type": "cert_granted",
+      "date": "2026-12-16",
+      "term": "2026",
+      "title": "Association for Education Fairness v. Montgomery County Board of Education",
+      "subtitle": "Certiorari Granted · No. 26-12 · United States Court of Appeals for the Fourth Circuit",
+      "summary": "Must parents who claim a school district designed its admissions rules to discriminate by race show that the targeted group’s share of admitted students fell below its share of applicants?",
+      "highlights": [],
+      "docket_number": "26-12",
+      "case_id": "2026-26-12",
+      "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
+    },
     {
       "id": "order-2026-121426zor_h3cj",
       "type": "order_list",
@@ -72,8 +119,8 @@
       "date": "2026-12-11",
       "term": "2026",
       "title": "United States v. Jackson",
-      "subtitle": "Certiorari Granted · No. 26-304 · 1USCA-9; 2USCA-2",
-      "summary": "",
+      "subtitle": "Certiorari Granted · No. 26-304 · United States Court of Appeals for the Ninth Circuit",
+      "summary": "Does federal vacancy law allow the Attorney General to lead a vacant U.S. Attorney’s office through someone named first assistant after the vacancy began, or through a delegation of all the office’s transferable powers?",
       "highlights": [],
       "docket_number": "26-304",
       "case_id": "2026-26-304",
@@ -81,16 +128,16 @@
       "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
     },
     {
-      "id": "grant-2026-26-104",
+      "id": "grant-2026-26-142",
       "type": "cert_granted",
       "date": "2026-12-11",
       "term": "2026",
-      "title": "Rhoney v. Barbosa da Cunha",
-      "subtitle": "Certiorari Granted · No. 26-104 · United States Court of Appeals for the Second Circuit",
-      "summary": "Does the federal law requiring mandatory detention for noncitizens “seeking admission” apply to people who entered the United States illegally years ago and have remained here without formal admission?",
+      "title": "United States v. Carroll",
+      "subtitle": "Certiorari Granted · No. 26-142 · United States Court of Appeals for the Second Circuit",
+      "summary": "Does the federal law that lets the government replace a federal employee as the defendant allow the Attorney General to seek that change after trial in Carroll’s defamation suit against President Trump?",
       "highlights": [],
-      "docket_number": "26-104",
-      "case_id": "2026-26-104",
+      "docket_number": "26-142",
+      "case_id": "2026-26-142",
       "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
       "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
     },
@@ -116,7 +163,7 @@
       "date": "2026-12-09",
       "term": "2026",
       "title": "Salazar v. Paramount Global",
-      "subtitle": "Slip Opinion · No. 25-459 · Neil M. Gorsuch · 610/1",
+      "subtitle": "Slip Opinion · No. 25-459 · Neil M. Gorsuch · 9-0 · 610/1",
       "summary": "An individual qualifies as a “consumer” under the Video Privacy Protection Act of 1988 if he rents, purchases, or subscribes to any good or service from a video tape service provider; the statute does not require that the good or service be a video good or service.",
       "highlights": [],
       "docket_number": "25-459",
@@ -191,6 +238,20 @@
       "case_id": null,
       "pdf_local_path": "pdfs/orders/2026_120426zr1_2dp3.pdf",
       "pdf_source_url": "https://www.supremecourt.gov/orders/courtorders/120426zr1_2dp3.pdf"
+    },
+    {
+      "id": "grant-2026-25-1236",
+      "type": "cert_granted",
+      "date": "2026-12-04",
+      "term": "2026",
+      "title": "Abrams v. United States",
+      "subtitle": "Certiorari Granted · No. 25-1236 · United States Court of Appeals for the Third Circuit",
+      "summary": "If a defendant asks the trial judge to acquit without explaining why the evidence is weak, can the defendant fully challenge the evidence on appeal?",
+      "highlights": [],
+      "docket_number": "25-1236",
+      "case_id": "2026-25-1236",
+      "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
     },
     {
       "id": "order-2026-120326zr_bqm1",
@@ -426,6 +487,20 @@
       "pdf_source_url": "https://www.supremecourt.gov/orders/courtorders/110626zr_q8l1.pdf"
     },
     {
+      "id": "grant-2026-25-1408",
+      "type": "cert_granted",
+      "date": "2026-11-06",
+      "term": "2026",
+      "title": "Goldman Sachs Bank USA v. Brown",
+      "subtitle": "Certiorari Granted · No. 25-1408 · United States Court of Appeals for the Fourth Circuit",
+      "summary": "Can a bankruptcy court refuse to enforce a valid arbitration agreement when a debtor sues a creditor for collecting debt in violation of the bankruptcy stay?",
+      "highlights": [],
+      "docket_number": "25-1408",
+      "case_id": "2026-25-1408",
+      "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
+    },
+    {
       "id": "order-2026-110526zr_4f14",
       "type": "misc_order",
       "date": "2026-11-05",
@@ -538,20 +613,6 @@
       "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
     },
     {
-      "id": "grant-2026-26-12",
-      "type": "cert_granted",
-      "date": "2026-10-19",
-      "term": "2026",
-      "title": "Association for Education Fairness v. Montgomery County Board of Education",
-      "subtitle": "Certiorari Granted · No. 26-12 · United States Court of Appeals for the Fourth Circuit",
-      "summary": "Must parents who claim a school district designed its admissions rules to discriminate by race show that the targeted group’s share of admitted students fell below its share of applicants?",
-      "highlights": [],
-      "docket_number": "26-12",
-      "case_id": "2026-26-12",
-      "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
-    },
-    {
       "id": "opinion-2026-26A476",
       "type": "opinion",
       "date": "2026-10-14",
@@ -594,16 +655,44 @@
       "pdf_source_url": "https://www.supremecourt.gov/orders/courtorders/101326zor_qol1.pdf"
     },
     {
-      "id": "grant-2026-25-966",
+      "id": "grant-2026-25-7026",
       "type": "cert_granted",
       "date": "2026-10-13",
       "term": "2026",
-      "title": "Department of Labor v. Sun Valley Orchards, LLC ",
-      "subtitle": "Certiorari Granted · No. 25-966 · United States Court of Appeals for the Third Circuit · Oral Argument 2027-01-13",
-      "summary": "May the Department of Labor legally use its own administrative proceedings to collect money from employers who violate worker contracts, or does the Constitution require such cases to be decided by a federal court?",
+      "title": "Berry v. United States",
+      "subtitle": "Certiorari Granted · No. 25-7026 · United States Court of Appeals for the Eleventh Circuit",
+      "summary": "When a federal appeals court’s own prior rulings foreclose a prisoner’s argument but courts in other circuits have sided with the prisoner on that same legal issue, must the appeals court grant the prisoner permission to appeal?",
       "highlights": [],
-      "docket_number": "25-966",
-      "case_id": "2026-25-966",
+      "docket_number": "25-7026",
+      "case_id": "2026-25-7026",
+      "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
+    },
+    {
+      "id": "grant-2026-25-1343",
+      "type": "cert_granted",
+      "date": "2026-10-13",
+      "term": "2026",
+      "title": "Blanche v. Ozurumba",
+      "subtitle": "Certiorari Granted · No. 25-1343 · United States Court of Appeals for the Fourth Circuit",
+      "summary": "Does cooking meals for the leaders of a terrorist organization constitute material support to that organization under federal immigration law’s bar on asylum eligibility?",
+      "highlights": [],
+      "docket_number": "25-1343",
+      "case_id": "2026-25-1343",
+      "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
+    },
+    {
+      "id": "grant-2026-25-1103",
+      "type": "cert_granted",
+      "date": "2026-10-13",
+      "term": "2026",
+      "title": "U.S. DOGE Service v. United States District Court for the District of Columbia",
+      "subtitle": "Certiorari Granted · No. 25-1103 · United States Court of Appeals for the District of Columbia Circuit",
+      "summary": "May a court order broad discovery against a presidential advisory body within the Executive Office of the President to decide whether that body is required to comply with the Freedom of Information Act?",
+      "highlights": [],
+      "docket_number": "25-1103",
+      "case_id": "2026-25-1103",
       "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
       "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
     },
@@ -620,6 +709,48 @@
       "case_id": null,
       "pdf_local_path": null,
       "pdf_source_url": "https://www.supremecourt.gov/orders/courtorders/100826zr_b97c.pdf"
+    },
+    {
+      "id": "grant-2026-26-104",
+      "type": "cert_granted",
+      "date": "2026-10-01",
+      "term": "2026",
+      "title": "Rhoney v. Barbosa da Cunha",
+      "subtitle": "Certiorari Granted · No. 26-104 · United States Court of Appeals for the Second Circuit",
+      "summary": "Does the federal law requiring mandatory detention for noncitizens “seeking admission” apply to people who entered the United States illegally years ago and have remained here without formal admission?",
+      "highlights": [],
+      "docket_number": "26-104",
+      "case_id": "2026-26-104",
+      "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
+    },
+    {
+      "id": "grant-2026-25-1349",
+      "type": "cert_granted",
+      "date": "2026-10-01",
+      "term": "2026",
+      "title": "Marschner v. Marschner ",
+      "subtitle": "Certiorari Granted · No. 25-1349 · North Dakota Supreme Court · Oral Argument 2027-01-19",
+      "summary": "Does federal law bar state courts from enforcing a divorce settlement in which a veteran agreed to compensate his ex-spouse when his later disability benefits reduce her share of his retirement pay?",
+      "highlights": [],
+      "docket_number": "25-1349",
+      "case_id": "2026-25-1349",
+      "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
+    },
+    {
+      "id": "grant-2026-25-1131",
+      "type": "cert_granted",
+      "date": "2026-10-01",
+      "term": "2026",
+      "title": "Missionaries of Saint John the Baptist, Inc. v. Frederic",
+      "subtitle": "Certiorari Granted · No. 25-1131 · Kentucky Supreme Court · Oral Argument 2027-01-20",
+      "summary": "Does a zoning ordinance that prevents a religious organization from building a religious shrine on its own chosen property impose a burden on religious practice significant enough to trigger federal land-use protections?",
+      "highlights": [],
+      "docket_number": "25-1131",
+      "case_id": "2026-25-1131",
+      "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
     },
     {
       "id": "grant-2026-26-426",
@@ -706,20 +837,6 @@
       "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/609us2r69_11o2.pdf"
     },
     {
-      "id": "grant-2026-25-566",
-      "type": "cert_granted",
-      "date": "2026-07-20",
-      "term": "2026",
-      "title": "Grant v. Higgins",
-      "subtitle": "Certiorari Granted · No. 25-566 · 1USCA-7; 2USCA-2 · Oral Argument 2026-12-01",
-      "summary": "",
-      "highlights": [],
-      "docket_number": "25-566",
-      "case_id": "2026-25-566",
-      "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
-    },
-    {
       "id": "grant-2026-25-246",
       "type": "cert_granted",
       "date": "2026-07-20",
@@ -730,20 +847,6 @@
       "highlights": [],
       "docket_number": "25-246",
       "case_id": "2026-25-246",
-      "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
-    },
-    {
-      "id": "grant-2026-25-238",
-      "type": "cert_granted",
-      "date": "2026-07-20",
-      "term": "2026",
-      "title": "Khaya v. Cook County",
-      "subtitle": "Certiorari Granted · No. 25-238 · 1USCA-7; 2USCA-2 · Oral Argument 2026-12-01",
-      "summary": "Does the Second Amendment protect an individual’s right to own AR-15-style and similar semiautomatic rifles?",
-      "highlights": [],
-      "docket_number": "25-238",
-      "case_id": "2026-25-238",
       "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
       "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
     },
@@ -800,6 +903,48 @@
       "highlights": [],
       "docket_number": "25-965",
       "case_id": "2026-25-965",
+      "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
+    },
+    {
+      "id": "grant-2026-25-566",
+      "type": "cert_granted",
+      "date": "2026-06-30",
+      "term": "2026",
+      "title": "Grant v. Higgins",
+      "subtitle": "Certiorari Granted · No. 25-566 · 1USCA-7; 2USCA-2 · Oral Argument 2026-12-02",
+      "summary": "",
+      "highlights": [],
+      "docket_number": "25-566",
+      "case_id": "2026-25-566",
+      "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
+    },
+    {
+      "id": "grant-2026-25-238",
+      "type": "cert_granted",
+      "date": "2026-06-30",
+      "term": "2026",
+      "title": "Khaya v. Cook County",
+      "subtitle": "Certiorari Granted · No. 25-238 · 1USCA-7; 2USCA-2 · Oral Argument 2026-12-02",
+      "summary": "Does the Second Amendment protect an individual’s right to own AR-15-style and similar semiautomatic rifles?",
+      "highlights": [],
+      "docket_number": "25-238",
+      "case_id": "2026-25-238",
+      "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
+    },
+    {
+      "id": "grant-2026-25-1311",
+      "type": "cert_granted",
+      "date": "2026-06-30",
+      "term": "2026",
+      "title": "Apple Inc. v. Epic Games, Inc.",
+      "subtitle": "Certiorari Granted · No. 25-1311 · United States Court of Appeals for the Ninth Circuit · Oral Argument 2027-01-11",
+      "summary": "May a court hold a party in civil contempt for violating the “spirit” of an injunction that does not explicitly address the conduct at issue, or must a contempt finding rest on an order that clearly and unambiguously prohibits the precise conduct in question?",
+      "highlights": [],
+      "docket_number": "25-1311",
+      "case_id": "2026-25-1311",
       "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
       "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
     },
@@ -884,6 +1029,48 @@
       "highlights": [],
       "docket_number": "25-840",
       "case_id": "2026-25-840",
+      "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
+    },
+    {
+      "id": "grant-2026-25-159",
+      "type": "cert_granted",
+      "date": "2026-06-29",
+      "term": "2026",
+      "title": "Hoffmann v. WBI Energy Transmission, Inc.",
+      "subtitle": "Certiorari Granted · No. 25-159 · USCA-8 · Oral Argument 2026-11-09",
+      "summary": "When a private company uses the Natural Gas Act to seize someone’s land for natural gas infrastructure, does state law determine how much compensation the landowner receives?",
+      "highlights": [],
+      "docket_number": "25-159",
+      "case_id": "2026-25-159",
+      "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
+    },
+    {
+      "id": "grant-2026-25-1223",
+      "type": "cert_granted",
+      "date": "2026-06-29",
+      "term": "2026",
+      "title": "Montoya Palacios v. Liggins",
+      "subtitle": "Certiorari Granted · No. 25-1223 · United States Court of Appeals for the Fourth Circuit · Oral Argument 2027-01-11",
+      "summary": "Before removing a noncitizen to a third country, must the government give that person a chance to raise fears of persecution or harm in that country?",
+      "highlights": [],
+      "docket_number": "25-1223",
+      "case_id": "2026-25-1223",
+      "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
+    },
+    {
+      "id": "grant-2026-25-1017",
+      "type": "cert_granted",
+      "date": "2026-06-29",
+      "term": "2026",
+      "title": "Republican National Committee v. Mi Familia Vota",
+      "subtitle": "Certiorari Granted · No. 25-1017 · United States Court of Appeals for the Ninth Circuit · Oral Argument 2026-12-08",
+      "summary": "Does the National Voter Registration Act or a federal consent decree prohibit Arizona from requiring voter-registration applicants to provide documentary proof of U.S. citizenship, and does the National Voter Registration Act prohibit Arizona from canceling the registrations of n",
+      "highlights": [],
+      "docket_number": "25-1017",
+      "case_id": "2026-25-1017",
       "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
       "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
     },
@@ -1052,8 +1239,8 @@
       "highlights": [],
       "docket_number": "25-197",
       "case_id": "2025-25-197",
-      "pdf_local_path": "pdfs/opinions/2025_25-197_new_4g15.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/25-197_new_4g15.pdf"
+      "pdf_local_path": "pdfs/opinions/2025_608us2r49_mlho.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r49_mlho.pdf"
     },
     {
       "id": "opinion-2025-24-1234",
@@ -1080,8 +1267,8 @@
       "highlights": [],
       "docket_number": "24-1063",
       "case_id": "2025-24-1063",
-      "pdf_local_path": "pdfs/opinions/2025_24-1063new_l5gm.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/24-1063new_l5gm.pdf"
+      "pdf_local_path": "pdfs/opinions/2025_608us2r50_lkgn.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r50_lkgn.pdf"
     },
     {
       "id": "grant-2026-25-886",
@@ -1098,6 +1285,34 @@
       "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
     },
     {
+      "id": "grant-2026-25-6623",
+      "type": "cert_granted",
+      "date": "2026-06-15",
+      "term": "2026",
+      "title": "Kian v. Florida",
+      "subtitle": "Certiorari Granted · No. 25-6623 · State appellate court · Oral Argument 2027-01-13",
+      "summary": "Do the Sixth and Fourteenth Amendments guarantee a defendant charged with a serious felony the right to a 12-person jury trial?",
+      "highlights": [],
+      "docket_number": "25-6623",
+      "case_id": "2026-25-6623",
+      "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
+    },
+    {
+      "id": "grant-2026-25-1003",
+      "type": "cert_granted",
+      "date": "2026-06-15",
+      "term": "2026",
+      "title": "Guerrero v. Johnson",
+      "subtitle": "Certiorari Granted · No. 25-1003 · United States Court of Appeals for the Fifth Circuit · Oral Argument 2026-11-04",
+      "summary": "Does a claim rely on a “previously unavailable” new rule of constitutional law, permitting a successive habeas petition, when the prisoner could have raised a claim based on that rule in an earlier petition?",
+      "highlights": [],
+      "docket_number": "25-1003",
+      "case_id": "2026-25-1003",
+      "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
+    },
+    {
       "id": "opinion-2025-25-6",
       "type": "opinion",
       "date": "2026-06-11",
@@ -1108,8 +1323,8 @@
       "highlights": [],
       "docket_number": "25-6",
       "case_id": "2025-25-6",
-      "pdf_local_path": "pdfs/opinions/2025_25-6_d1o2.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/25-6_d1o2.pdf"
+      "pdf_local_path": "pdfs/opinions/2025_608us2r48_k53m.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r48_k53m.pdf"
     },
     {
       "id": "opinion-2025-25-5146",
@@ -1122,8 +1337,8 @@
       "highlights": [],
       "docket_number": "25-5146",
       "case_id": "2025-25-5146",
-      "pdf_local_path": "pdfs/opinions/2025_25-5146_new_kifl.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/25-5146_new_kifl.pdf"
+      "pdf_local_path": "pdfs/opinions/2025_608us2r46_2c8f.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r46_2c8f.pdf"
     },
     {
       "id": "opinion-2025-24-345",
@@ -1136,8 +1351,8 @@
       "highlights": [],
       "docket_number": "24-345",
       "case_id": "2025-24-345",
-      "pdf_local_path": "pdfs/opinions/2025_24-345_i42k.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/24-345_i42k.pdf"
+      "pdf_local_path": "pdfs/opinions/2025_608us2r47_m64o.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r47_m64o.pdf"
     },
     {
       "id": "opinion-2025-25-466",
@@ -1150,8 +1365,8 @@
       "highlights": [],
       "docket_number": "25-466",
       "case_id": "2025-25-466",
-      "pdf_local_path": "pdfs/opinions/2025_25-466_5i26.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/25-466_5i26.pdf"
+      "pdf_local_path": "pdfs/opinions/2025_608us2r44_j42l.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r44_j42l.pdf"
     },
     {
       "id": "opinion-2025-25-406",
@@ -1164,8 +1379,8 @@
       "highlights": [],
       "docket_number": "25-406",
       "case_id": "2025-25-406",
-      "pdf_local_path": "pdfs/opinions/2025_25-406_nmip.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/25-406_nmip.pdf"
+      "pdf_local_path": "pdfs/opinions/2025_608us2r43_m648.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r43_m648.pdf"
     },
     {
       "id": "opinion-2025-24-889",
@@ -1178,8 +1393,8 @@
       "highlights": [],
       "docket_number": "24-889",
       "case_id": "2025-24-889",
-      "pdf_local_path": "pdfs/opinions/2025_24-889_5i36.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/24-889_5i36.pdf"
+      "pdf_local_path": "pdfs/opinions/2025_608us2r45_i4dk.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r45_i4dk.pdf"
     },
     {
       "id": "opinion-2025-25A1314",
@@ -1192,8 +1407,8 @@
       "highlights": [],
       "docket_number": "25A1314",
       "case_id": "2025-25A1314",
-      "pdf_local_path": "pdfs/opinions/2025_25a1314_7m58.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/25a1314_7m58.pdf"
+      "pdf_local_path": "pdfs/opinions/2025_608us2r42_q8l1.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r42_q8l1.pdf"
     },
     {
       "id": "opinion-2025-25-580",
@@ -1206,8 +1421,22 @@
       "highlights": [],
       "docket_number": "25-580",
       "case_id": "2025-25-580",
-      "pdf_local_path": "pdfs/opinions/2025_25-580_08m1.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/25-580_08m1.pdf"
+      "pdf_local_path": "pdfs/opinions/2025_608us2r41_4gc5.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r41_4gc5.pdf"
+    },
+    {
+      "id": "grant-2026-25-5930",
+      "type": "cert_granted",
+      "date": "2026-06-01",
+      "term": "2026",
+      "title": "Maxwell v. Dinis",
+      "subtitle": "Certiorari Granted · No. 25-5930 · United States Court of Appeals for the Fifth Circuit · Oral Argument 2026-11-02",
+      "summary": "Can a federal prisoner use a habeas corpus petition to challenge the government's calculation of First Step Act time credits in order to seek an earlier transfer to a halfway house or home confinement?",
+      "highlights": [],
+      "docket_number": "25-5930",
+      "case_id": "2026-25-5930",
+      "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
     },
     {
       "id": "opinion-2025-24-935",
@@ -1234,8 +1463,8 @@
       "highlights": [],
       "docket_number": "24-820",
       "case_id": "2025-24-820",
-      "pdf_local_path": "pdfs/opinions/2025_24-820_97be.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/24-820_97be.pdf"
+      "pdf_local_path": "pdfs/opinions/2025_608us2r40_o7kq.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r40_o7kq.pdf"
     },
     {
       "id": "opinion-2025-24-7351",
@@ -1262,8 +1491,8 @@
       "highlights": [],
       "docket_number": "24-556",
       "case_id": "2025-24-556",
-      "pdf_local_path": "pdfs/opinions/2025_24-556_8m58.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/24-556_8m58.pdf"
+      "pdf_local_path": "pdfs/opinions/2025_608us2r39_5iek.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/608us2r39_5iek.pdf"
     },
     {
       "id": "opinion-2025-25-767",
@@ -1406,6 +1635,20 @@
       "pdf_source_url": "https://www.supremecourt.gov/opinions/25pdf/608us1r29_n648.pdf"
     },
     {
+      "id": "grant-2026-25-966",
+      "type": "cert_granted",
+      "date": "2026-04-27",
+      "term": "2026",
+      "title": "Department of Labor v. Sun Valley Orchards, LLC ",
+      "subtitle": "Certiorari Granted · No. 25-966 · United States Court of Appeals for the Third Circuit · Oral Argument 2026-11-10",
+      "summary": "May the Department of Labor legally use its own administrative proceedings to collect money from employers who violate worker contracts, or does the Constitution require such cases to be decided by a federal court?",
+      "highlights": [],
+      "docket_number": "25-966",
+      "case_id": "2026-25-966",
+      "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
+    },
+    {
       "id": "opinion-2025-24-924",
       "type": "opinion",
       "date": "2026-04-22",
@@ -1458,6 +1701,20 @@
       "highlights": [],
       "docket_number": "25-581",
       "case_id": "2026-25-581",
+      "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
+    },
+    {
+      "id": "grant-2026-25-5343",
+      "type": "cert_granted",
+      "date": "2026-04-20",
+      "term": "2026",
+      "title": "Beaird v. United States",
+      "subtitle": "Certiorari Granted · No. 25-5343 · United States Court of Appeals for the Fifth Circuit · Oral Argument 2026-10-13",
+      "summary": "Does Stinson v. United States still correctly state the rule for deference that courts must give the Commentary of the Federal Sentencing Guidelines?",
+      "highlights": [],
+      "docket_number": "25-5343",
+      "case_id": "2026-25-5343",
       "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
       "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
     },
@@ -1700,20 +1957,6 @@
       "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
     },
     {
-      "id": "grant-2026-25-159",
-      "type": "cert_granted",
-      "date": "2026-02-23",
-      "term": "2026",
-      "title": "Hoffmann v. WBI Energy Transmission, Inc.",
-      "subtitle": "Certiorari Granted · No. 25-159 · USCA-8 · Oral Argument 2026-10-05",
-      "summary": "When a private company uses the Natural Gas Act to seize someone’s land for natural gas infrastructure, does state law determine how much compensation the landowner receives?",
-      "highlights": [],
-      "docket_number": "25-159",
-      "case_id": "2026-25-159",
-      "pdf_local_path": "pdfs/granted_noted/26grantednotedlist.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
-    },
-    {
       "id": "opinion-2025-24-1287",
       "type": "opinion",
       "date": "2026-02-20",
@@ -1920,8 +2163,8 @@
       "highlights": [],
       "docket_number": "24-809",
       "case_id": "2024-24-809",
-      "pdf_local_path": "pdfs/opinions/2024_24-809_9o6b.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/24-809_9o6b.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_606us2r67_8nka.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/606us2r67_8nka.pdf"
     },
     {
       "id": "opinion-2024-24A884",
@@ -1934,8 +2177,8 @@
       "highlights": [],
       "docket_number": "24A884",
       "case_id": "2024-24A884",
-      "pdf_local_path": "pdfs/opinions/2024_24a884_new2_0pl1.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/24a884_new2_0pl1.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_606us2r66_j426.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/606us2r66_j426.pdf"
     },
     {
       "id": "opinion-2024-24-354",
@@ -1948,8 +2191,8 @@
       "highlights": [],
       "docket_number": "24-354",
       "case_id": "2024-24-354",
-      "pdf_local_path": "pdfs/opinions/2024_24-354_0861.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/24-354_0861.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_606us2r64_8nj9.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/606us2r64_8nj9.pdf"
     },
     {
       "id": "opinion-2024-24-316",
@@ -1962,8 +2205,8 @@
       "highlights": [],
       "docket_number": "24-316",
       "case_id": "2024-24-316",
-      "pdf_local_path": "pdfs/opinions/2024_24-316_869d.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/24-316_869d.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_606us2r65_3314.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/606us2r65_3314.pdf"
     },
     {
       "id": "opinion-2024-24-297",
@@ -1976,8 +2219,8 @@
       "highlights": [],
       "docket_number": "24-297",
       "case_id": "2024-24-297",
-      "pdf_local_path": "pdfs/opinions/2024_24-297_4f14.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/24-297_4f14.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_606us2r63_n648.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/606us2r63_n648.pdf"
     },
     {
       "id": "opinion-2024-23-1122",
@@ -2004,8 +2247,8 @@
       "highlights": [],
       "docket_number": "23-7809",
       "case_id": "2024-23-7809",
-      "pdf_local_path": "pdfs/opinions/2024_23-7809_3e04.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-7809_3e04.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_606us1r59_g31h.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/606us1r59_g31h.pdf"
     },
     {
       "id": "opinion-2024-23-1275",
@@ -2018,8 +2261,8 @@
       "highlights": [],
       "docket_number": "23-1275",
       "case_id": "2024-23-1275",
-      "pdf_local_path": "pdfs/opinions/2024_23-1275_e2pg.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1275_e2pg.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_606us1r60_h3ci.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/606us1r60_h3ci.pdf"
     },
     {
       "id": "opinion-2024-23-1270",
@@ -2032,8 +2275,8 @@
       "highlights": [],
       "docket_number": "23-1270",
       "case_id": "2024-23-1270",
-      "pdf_local_path": "pdfs/opinions/2024_23-1270_new_3dq3.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1270_new_3dq3.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_606us1r58_5h25.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/606us1r58_5h25.pdf"
     },
     {
       "id": "opinion-2024-23-1002",
@@ -2046,8 +2289,8 @@
       "highlights": [],
       "docket_number": "23-1002",
       "case_id": "2024-23-1002",
-      "pdf_local_path": "pdfs/opinions/2024_23-1002_1p24.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1002_1p24.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_606us1r61_2dp3.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/606us1r61_2dp3.pdf"
     },
     {
       "id": "opinion-2024-24-7",
@@ -2060,8 +2303,8 @@
       "highlights": [],
       "docket_number": "24-7",
       "case_id": "2024-24-7",
-      "pdf_local_path": "pdfs/opinions/2024_24-7_8m58.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/24-7_8m58.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_606us1r54_j4ek.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/606us1r54_j4ek.pdf"
     },
     {
       "id": "opinion-2024-24-20",
@@ -2074,8 +2317,8 @@
       "highlights": [],
       "docket_number": "24-20",
       "case_id": "2024-24-20",
-      "pdf_local_path": "pdfs/opinions/2024_24-20_f2bh.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/24-20_f2bh.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_606us1r52_3eah.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/606us1r52_3eah.pdf"
     },
     {
       "id": "opinion-2024-23-997",
@@ -2088,8 +2331,8 @@
       "highlights": [],
       "docket_number": "23-997",
       "case_id": "2024-23-997",
-      "pdf_local_path": "pdfs/opinions/2024_23-997_6579.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-997_6579.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_606us1r53_5i36.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/606us1r53_5i36.pdf"
     },
     {
       "id": "opinion-2024-23-7483",
@@ -2102,8 +2345,8 @@
       "highlights": [],
       "docket_number": "23-7483",
       "case_id": "2024-23-7483",
-      "pdf_local_path": "pdfs/opinions/2024_23-7483_6k4c.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-7483_6k4c.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_606us1r56_bq7d.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/606us1r56_bq7d.pdf"
     },
     {
       "id": "opinion-2024-23-1226",
@@ -2116,8 +2359,8 @@
       "highlights": [],
       "docket_number": "23-1226",
       "case_id": "2024-23-1226",
-      "pdf_local_path": "pdfs/opinions/2024_23-1226_1a72.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1226_1a72.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_606us1r55_3d9g.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/606us1r55_3d9g.pdf"
     },
     {
       "id": "opinion-2024-23-1187",
@@ -2130,8 +2373,8 @@
       "highlights": [],
       "docket_number": "23-1187",
       "case_id": "2024-23-1187",
-      "pdf_local_path": "pdfs/opinions/2024_23-1187_olp1.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1187_olp1.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_606us1r57_n6io.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/606us1r57_n6io.pdf"
     },
     {
       "id": "opinion-2024-23-477",
@@ -2144,8 +2387,8 @@
       "highlights": [],
       "docket_number": "23-477",
       "case_id": "2024-23-477",
-      "pdf_local_path": "pdfs/opinions/2024_23-477_2cp3.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-477_2cp3.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_605us2r48_m648.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/605us2r48_m648.pdf"
     },
     {
       "id": "opinion-2024-23-1324",
@@ -2158,8 +2401,8 @@
       "highlights": [],
       "docket_number": "23-1324",
       "case_id": "2024-23-1324",
-      "pdf_local_path": "pdfs/opinions/2024_23-1324_2c83.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1324_2c83.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_605us2r47_bqm2.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/605us2r47_bqm2.pdf"
     },
     {
       "id": "opinion-2024-23-1300",
@@ -2172,8 +2415,8 @@
       "highlights": [],
       "docket_number": "23-1300",
       "case_id": "2024-23-1300",
-      "pdf_local_path": "pdfs/opinions/2024_23-1300_b97c.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1300_b97c.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_605us2r51_4f57.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/605us2r51_4f57.pdf"
     },
     {
       "id": "opinion-2024-23-1229",
@@ -2186,8 +2429,8 @@
       "highlights": [],
       "docket_number": "23-1229",
       "case_id": "2024-23-1229",
-      "pdf_local_path": "pdfs/opinions/2024_23-1229_c0ne.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1229_c0ne.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_605us2r50_g2hk.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/605us2r50_g2hk.pdf"
     },
     {
       "id": "opinion-2024-23-1067",
@@ -2200,8 +2443,8 @@
       "highlights": [],
       "docket_number": "23-1067",
       "case_id": "2024-23-1067",
-      "pdf_local_path": "pdfs/opinions/2024_23-1067_6j36.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1067_6j36.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_605us2r49_pok0.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/605us2r49_pok0.pdf"
     },
     {
       "id": "opinion-2024-24-416",
@@ -2214,8 +2457,8 @@
       "highlights": [],
       "docket_number": "24-416",
       "case_id": "2024-24-416",
-      "pdf_local_path": "pdfs/opinions/2024_24-416_l5gm.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/24-416_l5gm.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_605us2r45_3f14.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/605us2r45_3f14.pdf"
     },
     {
       "id": "opinion-2024-24-362",
@@ -2228,8 +2471,8 @@
       "highlights": [],
       "docket_number": "24-362",
       "case_id": "2024-24-362",
-      "pdf_local_path": "pdfs/opinions/2024_24-362_mjn0.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/24-362_mjn0.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_605us2r44_4f57.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/605us2r44_4f57.pdf"
     },
     {
       "id": "opinion-2024-24-320",
@@ -2242,8 +2485,8 @@
       "highlights": [],
       "docket_number": "24-320",
       "case_id": "2024-24-320",
-      "pdf_local_path": "pdfs/opinions/2024_24-320_m648.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/24-320_m648.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_605us2r42_k5fl.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/605us2r42_k5fl.pdf"
     },
     {
       "id": "opinion-2024-24-275",
@@ -2256,8 +2499,8 @@
       "highlights": [],
       "docket_number": "24-275",
       "case_id": "2024-24-275",
-      "pdf_local_path": "pdfs/opinions/2024_24-275_k6gc.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/24-275_k6gc.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_605us2r43_e29g.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/605us2r43_e29g.pdf"
     },
     {
       "id": "opinion-2024-24-249",
@@ -2270,8 +2513,8 @@
       "highlights": [],
       "docket_number": "24-249",
       "case_id": "2024-24-249",
-      "pdf_local_path": "pdfs/opinions/2024_24-249_a86c.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/24-249_a86c.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_605us2r41_bp7c.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/605us2r41_bp7c.pdf"
     },
     {
       "id": "opinion-2024-23-1345",
@@ -2284,8 +2527,8 @@
       "highlights": [],
       "docket_number": "23-1345",
       "case_id": "2024-23-1345",
-      "pdf_local_path": "pdfs/opinions/2024_23-1345_g3bh.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1345_g3bh.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_605us2r46_kjfm.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/605us2r46_kjfm.pdf"
     },
     {
       "id": "opinion-2024-24-304",
@@ -2298,8 +2541,8 @@
       "highlights": [],
       "docket_number": "24-304",
       "case_id": "2024-24-304",
-      "pdf_local_path": "pdfs/opinions/2024_24-304_3e04.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/24-304_3e04.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_605us1r40_el8d.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r40_el8d.pdf"
     },
     {
       "id": "opinion-2024-24-154",
@@ -2312,8 +2555,8 @@
       "highlights": [],
       "docket_number": "24-154",
       "case_id": "2024-24-154",
-      "pdf_local_path": "pdfs/opinions/2024_24-154new2_4gdj.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/24-154new2_4gdj.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_605us1r37_d29l.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r37_d29l.pdf"
     },
     {
       "id": "opinion-2024-23-1259",
@@ -2326,8 +2569,8 @@
       "highlights": [],
       "docket_number": "23-1259",
       "case_id": "2024-23-1259",
-      "pdf_local_path": "pdfs/opinions/2024_23-1259_9p6b.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1259_9p6b.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_605us1r35_m648.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r35_m648.pdf"
     },
     {
       "id": "opinion-2024-23-1201",
@@ -2340,8 +2583,8 @@
       "highlights": [],
       "docket_number": "23-1201",
       "case_id": "2024-23-1201",
-      "pdf_local_path": "pdfs/opinions/2024_23-1201_8759.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1201_8759.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_605us1r36_n2im.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r36_n2im.pdf"
     },
     {
       "id": "opinion-2024-23-1141",
@@ -2354,8 +2597,8 @@
       "highlights": [],
       "docket_number": "23-1141",
       "case_id": "2024-23-1141",
-      "pdf_local_path": "pdfs/opinions/2024_23-1141_lkgn.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1141_lkgn.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_605us1r38_7m4d.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r38_7m4d.pdf"
     },
     {
       "id": "opinion-2024-23-1039",
@@ -2368,8 +2611,8 @@
       "highlights": [],
       "docket_number": "23-1039",
       "case_id": "2024-23-1039",
-      "pdf_local_path": "pdfs/opinions/2024_23-1039_c0n2.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1039_c0n2.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_605us1r39_82o9.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r39_82o9.pdf"
     },
     {
       "id": "opinion-2024-23-975",
@@ -2382,8 +2625,8 @@
       "highlights": [],
       "docket_number": "23-975",
       "case_id": "2024-23-975",
-      "pdf_local_path": "pdfs/opinions/2024_23-975_m648.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-975_m648.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_605us1r34_b8cf.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r34_b8cf.pdf"
     },
     {
       "id": "opinion-2024-24-394",
@@ -2396,8 +2639,8 @@
       "highlights": [],
       "docket_number": "24-394",
       "case_id": "2024-24-394",
-      "pdf_local_path": "pdfs/opinions/2024_24-394_9p6b.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/24-394_9p6b.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_605us1r33_gnbf.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r33_gnbf.pdf"
     },
     {
       "id": "opinion-2024-23-909",
@@ -2410,8 +2653,8 @@
       "highlights": [],
       "docket_number": "23-909",
       "case_id": "2024-23-909",
-      "pdf_local_path": "pdfs/opinions/2024_23-909_f2q3.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-909_f2q3.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_605us1r32_21o3.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r32_21o3.pdf"
     },
     {
       "id": "opinion-2024-24A1007",
@@ -2424,8 +2667,8 @@
       "highlights": [],
       "docket_number": "24A1007",
       "case_id": "2024-24A1007",
-      "pdf_local_path": "pdfs/opinions/2024_24a1007_g2bh.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/24a1007_g2bh.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_605us1r31_3146.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r31_3146.pdf"
     },
     {
       "id": "opinion-2024-23-1239",
@@ -2438,8 +2681,8 @@
       "highlights": [],
       "docket_number": "23-1239",
       "case_id": "2024-23-1239",
-      "pdf_local_path": "pdfs/opinions/2024_23-1239_onjq.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1239_onjq.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_605us1r30_09m1.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r30_09m1.pdf"
     },
     {
       "id": "opinion-2024-23-861",
@@ -2452,8 +2695,8 @@
       "highlights": [],
       "docket_number": "23-861",
       "case_id": "2024-23-861",
-      "pdf_local_path": "pdfs/opinions/2024_23-861_7lh8.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-861_7lh8.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_605us1r29_1co5.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r29_1co5.pdf"
     },
     {
       "id": "opinion-2024-23-715",
@@ -2466,8 +2709,8 @@
       "highlights": [],
       "docket_number": "23-715",
       "case_id": "2024-23-715",
-      "pdf_local_path": "pdfs/opinions/2024_23-715_5426.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-715_5426.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_605us1r28_4256.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/605us1r28_4256.pdf"
     },
     {
       "id": "opinion-2024-23-929",
@@ -2480,8 +2723,8 @@
       "highlights": [],
       "docket_number": "23-929",
       "case_id": "2024-23-929",
-      "pdf_local_path": "pdfs/opinions/2024_23-929_h3ci.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-929_h3ci.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us2r27_7lho.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us2r27_7lho.pdf"
     },
     {
       "id": "opinion-2024-23-1007",
@@ -2494,8 +2737,8 @@
       "highlights": [],
       "docket_number": "23-1007",
       "case_id": "2024-23-1007",
-      "pdf_local_path": "pdfs/opinions/2024_23-1007_h3ci.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1007_h3ci.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us2r26_9p6h.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us2r26_9p6h.pdf"
     },
     {
       "id": "opinion-2024-24A931",
@@ -2508,8 +2751,8 @@
       "highlights": [],
       "docket_number": "24A931",
       "case_id": "2024-24A931",
-      "pdf_local_path": "pdfs/opinions/2024_24a931_2c83.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/24a931_2c83.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us2r25_e29g.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us2r25_e29g.pdf"
     },
     {
       "id": "opinion-2024-24A910",
@@ -2522,8 +2765,8 @@
       "highlights": [],
       "docket_number": "24A910",
       "case_id": "2024-24A910",
-      "pdf_local_path": "pdfs/opinions/2024_24a910_f2bh.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/24a910_f2bh.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us2r24_f2qg.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us2r24_f2qg.pdf"
     },
     {
       "id": "opinion-2024-23-365",
@@ -2536,8 +2779,8 @@
       "highlights": [],
       "docket_number": "23-365",
       "case_id": "2024-23-365",
-      "pdf_local_path": "pdfs/opinions/2024_23-365_6k47.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-365_6k47.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us2r23_6jgm.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us2r23_6jgm.pdf"
     },
     {
       "id": "opinion-2024-23-1038",
@@ -2550,8 +2793,8 @@
       "highlights": [],
       "docket_number": "23-1038",
       "case_id": "2024-23-1038",
-      "pdf_local_path": "pdfs/opinions/2024_23-1038_2d93.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1038_2d93.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us2r22_1bo2.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us2r22_1bo2.pdf"
     },
     {
       "id": "opinion-2024-23-852",
@@ -2564,8 +2807,8 @@
       "highlights": [],
       "docket_number": "23-852",
       "case_id": "2024-23-852",
-      "pdf_local_path": "pdfs/opinions/2024_23-852_o7jp.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-852_o7jp.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us2r20_21p3.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us2r20_21p3.pdf"
     },
     {
       "id": "opinion-2024-23-824",
@@ -2578,8 +2821,8 @@
       "highlights": [],
       "docket_number": "23-824",
       "case_id": "2024-23-824",
-      "pdf_local_path": "pdfs/opinions/2024_23-824_2d93.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-824_2d93.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us2r21_d1o2.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us2r21_d1o2.pdf"
     },
     {
       "id": "opinion-2024-23-825",
@@ -2592,8 +2835,8 @@
       "highlights": [],
       "docket_number": "23-825",
       "case_id": "2024-23-825",
-      "pdf_local_path": "pdfs/opinions/2024_23-825_q713.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-825_q713.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us2r19_7khn.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us2r19_7khn.pdf"
     },
     {
       "id": "opinion-2024-23-1095",
@@ -2606,8 +2849,8 @@
       "highlights": [],
       "docket_number": "23-1095",
       "case_id": "2024-23-1095",
-      "pdf_local_path": "pdfs/opinions/2024_23-1095_8mjp.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1095_8mjp.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us2r18_4425.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us2r18_4425.pdf"
     },
     {
       "id": "opinion-2024-23-713",
@@ -2620,8 +2863,8 @@
       "highlights": [],
       "docket_number": "23-713",
       "case_id": "2024-23-713",
-      "pdf_local_path": "pdfs/opinions/2024_23-713_jifl.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-713_jifl.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us1r17_1co6.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r17_1co6.pdf"
     },
     {
       "id": "opinion-2024-23-753",
@@ -2634,8 +2877,8 @@
       "highlights": [],
       "docket_number": "23-753",
       "case_id": "2024-23-753",
-      "pdf_local_path": "pdfs/opinions/2024_23-753_f2bh.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-753_f2bh.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us1r16_077k.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r16_077k.pdf"
     },
     {
       "id": "opinion-2024-23-971",
@@ -2648,8 +2891,8 @@
       "highlights": [],
       "docket_number": "23-971",
       "case_id": "2024-23-971",
-      "pdf_local_path": "pdfs/opinions/2024_23-971_l6gn.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-971_l6gn.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us1r14_jokl.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r14_jokl.pdf"
     },
     {
       "id": "opinion-2024-23-900",
@@ -2662,8 +2905,8 @@
       "highlights": [],
       "docket_number": "23-900",
       "case_id": "2024-23-900",
-      "pdf_local_path": "pdfs/opinions/2024_23-900_19m1.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-900_19m1.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us1r15_bimb.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r15_bimb.pdf"
     },
     {
       "id": "opinion-2024-23-621",
@@ -2676,8 +2919,8 @@
       "highlights": [],
       "docket_number": "23-621",
       "case_id": "2024-23-621",
-      "pdf_local_path": "pdfs/opinions/2024_23-621_5ifl.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-621_5ifl.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us1r12_ipdh.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r12_ipdh.pdf"
     },
     {
       "id": "opinion-2024-22-7466",
@@ -2690,8 +2933,8 @@
       "highlights": [],
       "docket_number": "22-7466",
       "case_id": "2024-22-7466",
-      "pdf_local_path": "pdfs/opinions/2024_22-7466new_6479.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/22-7466new_6479.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us1r13_869c.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r13_869c.pdf"
     },
     {
       "id": "opinion-2024-23-867",
@@ -2704,8 +2947,8 @@
       "highlights": [],
       "docket_number": "23-867",
       "case_id": "2024-23-867",
-      "pdf_local_path": "pdfs/opinions/2024_23-867_5h26.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-867_5h26.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us1r09_8o53.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r09_8o53.pdf"
     },
     {
       "id": "opinion-2024-23-191",
@@ -2718,8 +2961,8 @@
       "highlights": [],
       "docket_number": "23-191",
       "case_id": "2024-23-191",
-      "pdf_local_path": "pdfs/opinions/2024_23-191_q8l1.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-191_q8l1.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us1r11_ahl9.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r11_ahl9.pdf"
     },
     {
       "id": "opinion-2024-23-1127",
@@ -2732,8 +2975,8 @@
       "highlights": [],
       "docket_number": "23-1127",
       "case_id": "2024-23-1127",
-      "pdf_local_path": "pdfs/opinions/2024_23-1127_k53l.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-1127_k53l.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us1r10_cc8k.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r10_cc8k.pdf"
     },
     {
       "id": "opinion-2024-23-6573",
@@ -2746,8 +2989,8 @@
       "highlights": [],
       "docket_number": "23-6573",
       "case_id": "2024-23-6573",
-      "pdf_local_path": "pdfs/opinions/2024_23-6573new_e1p3.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-6573new_e1p3.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us1r08_a8cf.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r08_a8cf.pdf"
     },
     {
       "id": "opinion-2024-24-656",
@@ -2760,8 +3003,8 @@
       "highlights": [],
       "docket_number": "24-656",
       "case_id": "2024-24-656",
-      "pdf_local_path": "pdfs/opinions/2024_24-656_new_3dq3.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/24-656_new_3dq3.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us1r07_6jfm.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r07_6jfm.pdf"
     },
     {
       "id": "opinion-2024-23-677",
@@ -2774,8 +3017,8 @@
       "highlights": [],
       "docket_number": "23-677",
       "case_id": "2024-23-677",
-      "pdf_local_path": "pdfs/opinions/2024_23-677_6jgm.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-677_6jgm.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us1r05_2034.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r05_2034.pdf"
     },
     {
       "id": "opinion-2024-23-217",
@@ -2788,8 +3031,8 @@
       "highlights": [],
       "docket_number": "23-217",
       "case_id": "2024-23-217",
-      "pdf_local_path": "pdfs/opinions/2024_23-217_9o6b.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-217_9o6b.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us1r06_553b.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r06_553b.pdf"
     },
     {
       "id": "opinion-2024-23-970",
@@ -2802,8 +3045,8 @@
       "highlights": [],
       "docket_number": "23-970",
       "case_id": "2024-23-970",
-      "pdf_local_path": "pdfs/opinions/2024_23-970_2dq3.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-970_2dq3.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us1r04_k5fm.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r04_k5fm.pdf"
     },
     {
       "id": "opinion-2024-23-583",
@@ -2816,8 +3059,8 @@
       "highlights": [],
       "docket_number": "23-583",
       "case_id": "2024-23-583",
-      "pdf_local_path": "pdfs/opinions/2024_23-583_onjq.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-583_onjq.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us1r03_1qm2.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r03_1qm2.pdf"
     },
     {
       "id": "opinion-2024-23-980",
@@ -2830,8 +3073,8 @@
       "highlights": [],
       "docket_number": "23-980",
       "case_id": "2024-23-980",
-      "pdf_local_path": "pdfs/opinions/2024_23-980_4f14.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-980_4f14.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us1r02_o290.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r02_o290.pdf"
     },
     {
       "id": "opinion-2024-23-167",
@@ -2844,8 +3087,8 @@
       "highlights": [],
       "docket_number": "23-167",
       "case_id": "2024-23-167",
-      "pdf_local_path": "pdfs/opinions/2024_23-167_heim.pdf",
-      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/23-167_heim.pdf"
+      "pdf_local_path": "pdfs/opinions/2024_604us1r01_5436.pdf",
+      "pdf_source_url": "https://www.supremecourt.gov/opinions/24pdf/604us1r01_5436.pdf"
     }
   ]
 }

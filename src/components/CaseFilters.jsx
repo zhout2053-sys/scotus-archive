@@ -1,22 +1,25 @@
 import React from 'react'
-import { SlidersHorizontal, RotateCcw, FileText, Sparkles } from 'lucide-react'
+import { SlidersHorizontal, RotateCcw, FileText, Scale, CheckCircle2 } from 'lucide-react'
 import { formatAuthorLabel } from '../utils/justices'
 
 export default function CaseFilters({
   terms,
   authors,
+  issueAreas,
   selectedTerm,
   onTermChange,
   selectedStatus,
   onStatusChange,
   selectedAuthor,
   onAuthorChange,
+  selectedIssueArea,
+  onIssueAreaChange,
   sortBy,
   onSortChange,
   onlyPdf,
   onOnlyPdfChange,
-  onlyZh,
-  onOnlyZhChange,
+  voteFilter,
+  onVoteFilterChange,
   hasActiveFilters,
   onReset,
   resultCount,
@@ -25,7 +28,7 @@ export default function CaseFilters({
 }) {
   return (
     <div className="rounded-xl border border-[#e2dcd0] bg-white p-4 shadow-2xs sm:p-5">
-      <div className="flex flex-wrap items-center justify-between gap-2 pb-3.5 border-b border-[#efeae0]">
+      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#efeae0] pb-3.5">
         <div className="flex items-center gap-2 text-sm font-semibold text-[#1c1f24]">
           <SlidersHorizontal className="h-4 w-4 text-[#1c3557]" />
           <span>多维检索与筛选</span>
@@ -47,7 +50,7 @@ export default function CaseFilters({
       </div>
 
       {/* Facet selectors */}
-      <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
         <label className="block">
           <span className="mb-1 block text-xs font-medium text-[#545963]">开庭期 (Term)</span>
           <select
@@ -98,6 +101,23 @@ export default function CaseFilters({
         </label>
 
         <label className="block">
+          <span className="mb-1 block text-xs font-medium text-[#545963]">法律议题 / 宪法条款</span>
+          <select
+            value={selectedIssueArea}
+            onChange={(e) => onIssueAreaChange(e.target.value)}
+            aria-label="按法律议题筛选"
+            className="w-full rounded-lg border border-[#d9d2c5] bg-[#faf8f4] px-3 py-2 text-sm text-[#1c1f24] focus:border-[#1c3557] focus:bg-white focus:outline-none"
+          >
+            <option value="all">全部法律议题</option>
+            {issueAreas.map(({ label, count }) => (
+              <option key={label} value={label}>
+                {label} ({count})
+              </option>
+            ))}
+          </select>
+        </label>
+
+        <label className="block">
           <span className="mb-1 block text-xs font-medium text-[#545963]">排序方式 (Sort)</span>
           <select
             value={sortBy}
@@ -113,8 +133,34 @@ export default function CaseFilters({
         </label>
       </div>
 
-      {/* Quick toggle pills */}
+      {/* Research quick toggle pills */}
       <div className="mt-3.5 flex flex-wrap items-center gap-2">
+        <button
+          type="button"
+          onClick={() => onVoteFilterChange(voteFilter === 'unanimous' ? 'all' : 'unanimous')}
+          className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-medium transition ${
+            voteFilter === 'unanimous'
+              ? 'border-[#2c5e3b] bg-[#2c5e3b] text-white'
+              : 'border-[#ded8cc] bg-[#faf8f4] text-[#464c56] hover:border-[#2c5e3b]/50'
+          }`}
+        >
+          <CheckCircle2 className="h-3.5 w-3.5" />
+          <span>9-0 全票</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={() => onVoteFilterChange(voteFilter === 'split' ? 'all' : 'split')}
+          className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-medium transition ${
+            voteFilter === 'split'
+              ? 'border-[#8c1d24] bg-[#8c1d24] text-white'
+              : 'border-[#ded8cc] bg-[#faf8f4] text-[#464c56] hover:border-[#8c1d24]/50'
+          }`}
+        >
+          <Scale className="h-3.5 w-3.5" />
+          <span>6-3 / 5-4 分歧大案</span>
+        </button>
+
         <button
           type="button"
           onClick={() => onOnlyPdfChange(!onlyPdf)}
@@ -126,19 +172,6 @@ export default function CaseFilters({
         >
           <FileText className="h-3.5 w-3.5" />
           <span>仅看已缓存本地 PDF</span>
-        </button>
-
-        <button
-          type="button"
-          onClick={() => onOnlyZhChange(!onlyZh)}
-          className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-medium transition ${
-            onlyZh
-              ? 'border-[#8c1d24] bg-[#8c1d24] text-white'
-              : 'border-[#ded8cc] bg-[#faf8f4] text-[#464c56] hover:border-[#8c1d24]/50'
-          }`}
-        >
-          <Sparkles className="h-3.5 w-3.5" />
-          <span>仅看含中文 AI 摘要</span>
         </button>
       </div>
     </div>

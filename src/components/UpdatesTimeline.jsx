@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from 'react'
 import { FileText, ArrowRight, Download, Calendar, ChevronDown } from 'lucide-react'
 import { formatDate, getUpdateTypeMeta, resolveLocalAsset } from '../utils/formatters'
+import { hasPartialDecision } from './VoteBreakdown'
 
 const FILTER_TABS = [
   { id: 'all', label: '全部动态' },
@@ -9,7 +10,7 @@ const FILTER_TABS = [
   { id: 'cert_granted', label: '已受理案件' },
 ]
 
-export default function UpdatesTimeline({ updates, onSelectCase, onQuickPdf }) {
+export default function UpdatesTimeline({ updates, casesById, onSelectCase, onQuickPdf }) {
   const [filter, setFilter] = useState('all')
   const [visibleCount, setVisibleCount] = useState(14)
 
@@ -67,6 +68,15 @@ export default function UpdatesTimeline({ updates, onSelectCase, onQuickPdf }) {
           shown.map((item) => {
             const meta = getUpdateTypeMeta(item.type)
             const localPdf = resolveLocalAsset(item.pdf_local_path)
+            const linkedCase = item.case_id ? casesById?.get(item.case_id) : null
+            const zhSummary = linkedCase?.summary_zh || null
+            const voteRatio = linkedCase?.decision?.vote_ratio
+            const isPartial = hasPartialDecision(linkedCase?.decision)
+            const zhCoreExcerpt =
+              zhSummary?.issue_zh ||
+              zhSummary?.majority_points_zh?.[0] ||
+              zhSummary?.facts_zh ||
+              ''
 
             return (
               <div key={item.id} className="relative pl-9">
@@ -89,6 +99,12 @@ export default function UpdatesTimeline({ updates, onSelectCase, onQuickPdf }) {
                           No. {item.docket_number}
                         </span>
                       )}
+                      {voteRatio && (
+                        <span className="rounded-full bg-[#8c1d24]/10 px-2 py-0.5 font-mono-legal text-[11px] font-bold text-[#8c1d24]">
+                          {voteRatio}
+                          {isPartial ? ' · 含部分异议' : ''}
+                        </span>
+                      )}
                     </div>
                     <span className="inline-flex items-center gap-1 font-mono-legal text-xs text-[#656b76]">
                       <Calendar className="h-3.5 w-3.5 text-[#8c919b]" />
@@ -96,7 +112,7 @@ export default function UpdatesTimeline({ updates, onSelectCase, onQuickPdf }) {
                     </span>
                   </div>
 
-                  {/* Title */}
+                  {/* Title (English + Chinese translated title for case items) */}
                   {item.case_id ? (
                     <button
                       type="button"
@@ -106,6 +122,9 @@ export default function UpdatesTimeline({ updates, onSelectCase, onQuickPdf }) {
                       <h3 className="font-serif-legal text-base font-bold text-[#1c1f24] hover:text-[#8c1d24] sm:text-lg">
                         {item.title}
                       </h3>
+                      {zhSummary?.title_zh && (
+                        <p className="mt-0.5 text-sm font-medium text-[#3d424b]">{zhSummary.title_zh}</p>
+                      )}
                     </button>
                   ) : (
                     <h3 className="mt-2 font-serif-legal text-base font-bold text-[#1c1f24] sm:text-lg">
@@ -117,10 +136,16 @@ export default function UpdatesTimeline({ updates, onSelectCase, onQuickPdf }) {
                     <p className="mt-0.5 text-xs font-medium text-[#656b76]">{item.subtitle}</p>
                   )}
 
-                  {item.summary && (
-                    <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-[#464c56]">
-                      {item.summary}
+                  {zhCoreExcerpt ? (
+                    <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-[#363c46]">
+                      {zhCoreExcerpt}
                     </p>
+                  ) : (
+                    item.summary && (
+                      <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-[#464c56]">
+                        {item.summary}
+                      </p>
+                    )
                   )}
 
                   {/* Order list extracted highlights */}
