@@ -644,6 +644,16 @@ def fetch_slip_opinions(client: PoliteHttpClient, term_yy: str) -> list[dict[str
             holding_summary = html_lib.unescape(link.get("title", "") or "").strip()
             pdf_href = link["href"].strip()
             pdf_url = urljoin(SCOTUS_BASE, pdf_href)
+            decided_iso = parse_us_short_date(date_raw)
+
+            # Guard against supremecourt.gov embedding prior-term rows inside #list on young terms
+            m_pdf_yy = re.search(r"/opinions/(\d{2})pdf/", pdf_href, re.I)
+            if m_pdf_yy and m_pdf_yy.group(1) != term_yy:
+                continue
+            if decided_iso and term_full.isdigit():
+                t_yr = int(term_full)
+                if decided_iso < f"{t_yr}-10-01" or decided_iso > f"{t_yr + 1}-09-30":
+                    continue
 
             # Deduplicate in case a docket appears more than once (keep latest R-)
             dedupe_key = f"{term_full}:{docket}:{r_num}"
@@ -656,7 +666,7 @@ def fetch_slip_opinions(client: PoliteHttpClient, term_yy: str) -> list[dict[str
                     "term": term_full,
                     "term_yy": term_yy,
                     "release_number": r_num,
-                    "decided_date": parse_us_short_date(date_raw),
+                    "decided_date": decided_iso,
                     "decided_date_raw": date_raw,
                     "docket_number": docket,
                     "name": name,
