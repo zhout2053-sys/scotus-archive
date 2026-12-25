@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T17:11:41Z",
+    "generated_at": "2026-12-25T06:44:49Z",
     "terms": [
       "2026",
       "2025",
@@ -18881,7 +18881,13 @@
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-83_6j37.pdf",
         "audio_url": "https://www.supremecourt.gov/oral_arguments/audio/2025/25-83",
-        "oyez_audio": []
+        "oyez_audio": [
+          {
+            "title": "Oral Argument - March 30, 2026",
+            "oyez_url": "https://www.oyez.org/cases/2025/25-83",
+            "media_id": 25938
+          }
+        ]
       },
       "sources": {
         "scotus_slip_url": "https://www.supremecourt.gov/opinions/slipopinion/25",
@@ -19029,7 +19035,7 @@
       },
       "is_landmark": false,
       "landmark_note": null,
-      "oyez_checked_at": "2026-12-24T07:38:41Z",
+      "oyez_checked_at": "2026-12-25T06:44:32Z",
       "updated_at": "2026-12-15T08:48:29Z",
       "fingerprint": "90f16a6ac2360703",
       "issue_areas": [
@@ -26537,7 +26543,7 @@
       },
       "is_landmark": false,
       "landmark_note": null,
-      "oyez_checked_at": "2026-12-24T07:38:43Z",
+      "oyez_checked_at": "2026-12-25T06:44:33Z",
       "updated_at": "2026-12-15T08:48:42Z",
       "fingerprint": "c424e12950ff48ca",
       "issue_areas": [
@@ -29352,7 +29358,7 @@
       },
       "is_landmark": false,
       "landmark_note": null,
-      "oyez_checked_at": "2026-12-24T07:38:43Z",
+      "oyez_checked_at": "2026-12-25T06:44:33Z",
       "updated_at": "2026-12-15T08:48:48Z",
       "fingerprint": "b677b50d1b9e120f",
       "issue_areas": [
@@ -39133,7 +39139,13 @@
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-362_m7i2.pdf",
         "audio_url": "https://www.supremecourt.gov/oral_arguments/audio/2024/24-362",
-        "oyez_audio": []
+        "oyez_audio": [
+          {
+            "title": "Oral Argument - April 29, 2025",
+            "oyez_url": "https://www.oyez.org/cases/2024/24-362",
+            "media_id": 25793
+          }
+        ]
       },
       "sources": {
         "scotus_slip_url": "https://www.supremecourt.gov/opinions/slipopinion/24",
@@ -39354,7 +39366,7 @@
       },
       "is_landmark": false,
       "landmark_note": null,
-      "oyez_checked_at": "2026-12-24T07:39:03Z",
+      "oyez_checked_at": "2026-12-25T06:44:35Z",
       "updated_at": "2026-12-24T07:39:03Z",
       "fingerprint": "3247c12411b6842c",
       "issue_areas": [
@@ -39412,7 +39424,13 @@
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-320_50e5.pdf",
         "audio_url": "https://www.supremecourt.gov/oral_arguments/audio/2024/24-320",
-        "oyez_audio": []
+        "oyez_audio": [
+          {
+            "title": "Oral Argument - April 28, 2025",
+            "oyez_url": "https://www.oyez.org/cases/2024/24-320",
+            "media_id": 25794
+          }
+        ]
       },
       "sources": {
         "scotus_slip_url": "https://www.supremecourt.gov/opinions/slipopinion/24",
@@ -39566,7 +39584,7 @@
       },
       "is_landmark": false,
       "landmark_note": null,
-      "oyez_checked_at": "2026-12-24T07:39:04Z",
+      "oyez_checked_at": "2026-12-25T06:44:35Z",
       "updated_at": "2026-12-24T07:39:04Z",
       "fingerprint": "f5b82ae052b86ee4",
       "issue_areas": [
@@ -40008,7 +40026,13 @@
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-249_la7n.pdf",
         "audio_url": "https://www.supremecourt.gov/oral_arguments/audio/2024/24-249",
-        "oyez_audio": []
+        "oyez_audio": [
+          {
+            "title": "Oral Argument - April 28, 2025",
+            "oyez_url": "https://www.oyez.org/cases/2024/24-249",
+            "media_id": 25792
+          }
+        ]
       },
       "sources": {
         "scotus_slip_url": "https://www.supremecourt.gov/opinions/slipopinion/24",
@@ -40285,7 +40309,7 @@
       },
       "is_landmark": false,
       "landmark_note": null,
-      "oyez_checked_at": "2026-12-24T07:39:05Z",
+      "oyez_checked_at": "2026-12-25T06:44:36Z",
       "updated_at": "2026-12-24T07:39:05Z",
       "fingerprint": "ee925983764b2004",
       "issue_areas": [
@@ -40342,7 +40366,13 @@
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1345_pok0.pdf",
         "audio_url": "https://www.supremecourt.gov/oral_arguments/audio/2024/23-1345",
-        "oyez_audio": []
+        "oyez_audio": [
+          {
+            "title": "Oral Argument - March 31, 2025",
+            "oyez_url": "https://www.oyez.org/cases/2024/23-1345",
+            "media_id": 25780
+          }
+        ]
       },
       "sources": {
         "scotus_slip_url": "https://www.supremecourt.gov/opinions/slipopinion/24",
@@ -40522,7 +40552,7 @@
       },
       "is_landmark": false,
       "landmark_note": null,
-      "oyez_checked_at": "2026-12-24T07:39:01Z",
+      "oyez_checked_at": "2026-12-25T06:44:34Z",
       "updated_at": "2026-12-24T07:39:01Z",
       "fingerprint": "421629dd723c83d9",
       "issue_areas": [
@@ -40584,7 +40614,13 @@
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-304_4g15.pdf",
         "audio_url": "https://www.supremecourt.gov/oral_arguments/audio/2024/24-304",
-        "oyez_audio": []
+        "oyez_audio": [
+          {
+            "title": "Oral Argument - April 29, 2025",
+            "oyez_url": "https://www.oyez.org/cases/2024/24-304",
+            "media_id": 25796
+          }
+        ]
       },
       "sources": {
         "scotus_slip_url": "https://www.supremecourt.gov/opinions/slipopinion/24",
@@ -40665,7 +40701,7 @@
       },
       "is_landmark": false,
       "landmark_note": null,
-      "oyez_checked_at": "2026-12-24T07:39:06Z",
+      "oyez_checked_at": "2026-12-25T06:44:36Z",
       "updated_at": "2026-12-24T07:39:06Z",
       "fingerprint": "5dedf5804e322c80",
       "issue_areas": [
@@ -40737,7 +40773,13 @@
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-154_5f57.pdf",
         "audio_url": "https://www.supremecourt.gov/oral_arguments/audio/2024/24-154",
-        "oyez_audio": []
+        "oyez_audio": [
+          {
+            "title": "Oral Argument - March 31, 2025",
+            "oyez_url": "https://www.oyez.org/cases/2024/24-154",
+            "media_id": 25781
+          }
+        ]
       },
       "sources": {
         "scotus_slip_url": "https://www.supremecourt.gov/opinions/slipopinion/24",
@@ -40971,7 +41013,7 @@
       },
       "is_landmark": false,
       "landmark_note": null,
-      "oyez_checked_at": "2026-12-24T07:39:10Z",
+      "oyez_checked_at": "2026-12-25T06:44:38Z",
       "updated_at": "2026-12-24T07:39:10Z",
       "fingerprint": "d9b9ca9a915f4234",
       "issue_areas": [
@@ -41388,7 +41430,13 @@
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1201_5b35.pdf",
         "audio_url": "https://www.supremecourt.gov/oral_arguments/audio/2024/23-1201",
-        "oyez_audio": []
+        "oyez_audio": [
+          {
+            "title": "Oral Argument - March 03, 2025",
+            "oyez_url": "https://www.oyez.org/cases/2024/23-1201",
+            "media_id": 25763
+          }
+        ]
       },
       "sources": {
         "scotus_slip_url": "https://www.supremecourt.gov/opinions/slipopinion/24",
@@ -41607,7 +41655,7 @@
       },
       "is_landmark": false,
       "landmark_note": null,
-      "oyez_checked_at": "2026-12-24T07:39:10Z",
+      "oyez_checked_at": "2026-12-25T06:44:39Z",
       "updated_at": "2026-12-24T07:39:11Z",
       "fingerprint": "9c1a94186d38059f",
       "issue_areas": [
@@ -41679,7 +41727,13 @@
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1141_8o6g.pdf",
         "audio_url": "https://www.supremecourt.gov/oral_arguments/audio/2024/23-1141",
-        "oyez_audio": []
+        "oyez_audio": [
+          {
+            "title": "Oral Argument - March 04, 2025",
+            "oyez_url": "https://www.oyez.org/cases/2024/23-1141",
+            "media_id": 25768
+          }
+        ]
       },
       "sources": {
         "scotus_slip_url": "https://www.supremecourt.gov/opinions/slipopinion/24",
@@ -41846,7 +41900,7 @@
       },
       "is_landmark": false,
       "landmark_note": null,
-      "oyez_checked_at": "2026-12-24T07:39:08Z",
+      "oyez_checked_at": "2026-12-25T06:44:38Z",
       "updated_at": "2026-12-24T07:39:08Z",
       "fingerprint": "f9754fc8ab7c0a14",
       "issue_areas": [
@@ -41910,7 +41964,13 @@
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1039_k86m.pdf",
         "audio_url": "https://www.supremecourt.gov/oral_arguments/audio/2024/23-1039",
-        "oyez_audio": []
+        "oyez_audio": [
+          {
+            "title": "Oral Argument - February 26, 2025",
+            "oyez_url": "https://www.oyez.org/cases/2024/23-1039",
+            "media_id": 25762
+          }
+        ]
       },
       "sources": {
         "scotus_slip_url": "https://www.supremecourt.gov/opinions/slipopinion/24",
@@ -42105,7 +42165,7 @@
       },
       "is_landmark": false,
       "landmark_note": null,
-      "oyez_checked_at": "2026-12-24T07:39:07Z",
+      "oyez_checked_at": "2026-12-25T06:44:37Z",
       "updated_at": "2026-12-24T07:39:07Z",
       "fingerprint": "8aa9ecc517fde111",
       "issue_areas": [
@@ -42552,7 +42612,13 @@
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/24-394_3135.pdf",
         "audio_url": "https://www.supremecourt.gov/oral_arguments/audio/2024/24-394",
-        "oyez_audio": []
+        "oyez_audio": [
+          {
+            "title": "Oral Argument - April 30, 2025",
+            "oyez_url": "https://www.oyez.org/cases/2024/24-394",
+            "media_id": 25795
+          }
+        ]
       },
       "sources": {
         "scotus_slip_url": "https://www.supremecourt.gov/opinions/slipopinion/24",
@@ -42581,7 +42647,7 @@
       },
       "is_landmark": false,
       "landmark_note": null,
-      "oyez_checked_at": "2026-12-24T07:39:13Z",
+      "oyez_checked_at": "2026-12-25T06:44:39Z",
       "updated_at": "2026-12-24T07:39:13Z",
       "fingerprint": "5461e4267e56a3a7",
       "issue_areas": [
@@ -43340,7 +43406,13 @@
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1239_09m1.pdf",
         "audio_url": "https://www.supremecourt.gov/oral_arguments/audio/2024/23-1239",
-        "oyez_audio": []
+        "oyez_audio": [
+          {
+            "title": "Oral Argument - January 22, 2025",
+            "oyez_url": "https://www.oyez.org/cases/2024/23-1239",
+            "media_id": 25755
+          }
+        ]
       },
       "sources": {
         "scotus_slip_url": "https://www.supremecourt.gov/opinions/slipopinion/24",
@@ -43510,7 +43582,7 @@
       },
       "is_landmark": false,
       "landmark_note": null,
-      "oyez_checked_at": "2026-12-24T07:39:15Z",
+      "oyez_checked_at": "2026-12-25T06:44:40Z",
       "updated_at": "2026-12-24T07:39:15Z",
       "fingerprint": "0380d5dfb2790bcd",
       "issue_areas": [
@@ -44797,7 +44869,13 @@
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1007_8ok0.pdf",
         "audio_url": "https://www.supremecourt.gov/oral_arguments/audio/2024/23-1007",
-        "oyez_audio": []
+        "oyez_audio": [
+          {
+            "title": "Oral Argument - January 22, 2025",
+            "oyez_url": "https://www.oyez.org/cases/2024/23-1007",
+            "media_id": 25757
+          }
+        ]
       },
       "sources": {
         "scotus_slip_url": "https://www.supremecourt.gov/opinions/slipopinion/24",
@@ -45013,7 +45091,7 @@
       },
       "is_landmark": false,
       "landmark_note": null,
-      "oyez_checked_at": "2026-12-24T07:39:17Z",
+      "oyez_checked_at": "2026-12-25T06:44:41Z",
       "updated_at": "2026-12-24T07:39:18Z",
       "fingerprint": "e5295dbc7aade491",
       "issue_areas": [
@@ -46122,7 +46200,13 @@
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1038_l1gk.pdf",
         "audio_url": "https://www.supremecourt.gov/oral_arguments/audio/2024/23-1038",
-        "oyez_audio": []
+        "oyez_audio": [
+          {
+            "title": "Oral Argument - December 02, 2024",
+            "oyez_url": "https://www.oyez.org/cases/2024/23-1038",
+            "media_id": 25675
+          }
+        ]
       },
       "sources": {
         "scotus_slip_url": "https://www.supremecourt.gov/opinions/slipopinion/24",
@@ -46383,7 +46467,7 @@
       },
       "is_landmark": false,
       "landmark_note": null,
-      "oyez_checked_at": "2026-12-24T07:39:21Z",
+      "oyez_checked_at": "2026-12-25T06:44:42Z",
       "updated_at": "2026-12-24T07:39:22Z",
       "fingerprint": "2093d1c5f326bfef",
       "issue_areas": [
@@ -47686,7 +47770,13 @@
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-1095_1o8l.pdf",
         "audio_url": "https://www.supremecourt.gov/oral_arguments/audio/2024/23-1095",
-        "oyez_audio": []
+        "oyez_audio": [
+          {
+            "title": "Oral Argument - January 14, 2025",
+            "oyez_url": "https://www.oyez.org/cases/2024/23-1095",
+            "media_id": 25751
+          }
+        ]
       },
       "sources": {
         "scotus_slip_url": "https://www.supremecourt.gov/opinions/slipopinion/24",
@@ -47918,7 +48008,7 @@
       },
       "is_landmark": false,
       "landmark_note": null,
-      "oyez_checked_at": "2026-12-24T07:39:24Z",
+      "oyez_checked_at": "2026-12-25T06:44:43Z",
       "updated_at": "2026-12-24T07:39:24Z",
       "fingerprint": "caec6cabd210786a",
       "issue_areas": [
@@ -48847,7 +48937,13 @@
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-971_4mi5.pdf",
         "audio_url": "https://www.supremecourt.gov/oral_arguments/audio/2024/23-971",
-        "oyez_audio": []
+        "oyez_audio": [
+          {
+            "title": "Oral Argument - January 14, 2025",
+            "oyez_url": "https://www.oyez.org/cases/2024/23-971",
+            "media_id": 25752
+          }
+        ]
       },
       "sources": {
         "scotus_slip_url": "https://www.supremecourt.gov/opinions/slipopinion/24",
@@ -49045,7 +49141,7 @@
       },
       "is_landmark": false,
       "landmark_note": null,
-      "oyez_checked_at": "2026-12-24T07:39:27Z",
+      "oyez_checked_at": "2026-12-25T06:44:44Z",
       "updated_at": "2026-12-24T07:39:27Z",
       "fingerprint": "e74a9dd245ad69e5",
       "issue_areas": [
@@ -49110,7 +49206,13 @@
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-900_f2ah.pdf",
         "audio_url": "https://www.supremecourt.gov/oral_arguments/audio/2024/23-900",
-        "oyez_audio": []
+        "oyez_audio": [
+          {
+            "title": "Oral Argument - December 11, 2024",
+            "oyez_url": "https://www.oyez.org/cases/2024/23-900",
+            "media_id": 25679
+          }
+        ]
       },
       "sources": {
         "scotus_slip_url": "https://www.supremecourt.gov/opinions/slipopinion/24",
@@ -49224,7 +49326,7 @@
       },
       "is_landmark": false,
       "landmark_note": null,
-      "oyez_checked_at": "2026-12-24T07:39:26Z",
+      "oyez_checked_at": "2026-12-25T06:44:43Z",
       "updated_at": "2026-12-24T07:39:26Z",
       "fingerprint": "17f8b460f5fa7c7f",
       "issue_areas": [
@@ -52707,7 +52809,13 @@
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-970_1b82.pdf",
         "audio_url": "https://www.supremecourt.gov/oral_arguments/audio/2024/23-970",
-        "oyez_audio": []
+        "oyez_audio": [
+          {
+            "title": "Oral Argument - November 13, 2024",
+            "oyez_url": "https://www.oyez.org/cases/2024/23-970",
+            "media_id": 25671
+          }
+        ]
       },
       "sources": {
         "scotus_slip_url": "https://www.supremecourt.gov/opinions/slipopinion/24",
@@ -52736,7 +52844,7 @@
       },
       "is_landmark": false,
       "landmark_note": null,
-      "oyez_checked_at": "2026-12-24T07:39:33Z",
+      "oyez_checked_at": "2026-12-25T06:44:45Z",
       "updated_at": "2026-12-24T07:39:33Z",
       "fingerprint": "d721fe31be5f7663",
       "issue_areas": [
@@ -53075,7 +53183,13 @@
       "oral_arguments": {
         "transcript_url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2024/23-980_p702.pdf",
         "audio_url": "https://www.supremecourt.gov/oral_arguments/audio/2024/23-980",
-        "oyez_audio": []
+        "oyez_audio": [
+          {
+            "title": "Oral Argument - November 06, 2024",
+            "oyez_url": "https://www.oyez.org/cases/2024/23-980",
+            "media_id": 25664
+          }
+        ]
       },
       "sources": {
         "scotus_slip_url": "https://www.supremecourt.gov/opinions/slipopinion/24",
@@ -53104,7 +53218,7 @@
       },
       "is_landmark": false,
       "landmark_note": null,
-      "oyez_checked_at": "2026-12-24T07:39:34Z",
+      "oyez_checked_at": "2026-12-25T06:44:45Z",
       "updated_at": "2026-12-24T07:39:35Z",
       "fingerprint": "34d1d7174f0d5bc2",
       "issue_areas": [
