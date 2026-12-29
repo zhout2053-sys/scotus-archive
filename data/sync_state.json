@@ -1,5 +1,5 @@
 {
-  "last_sync_at": "2026-12-28T17:15:54Z",
+  "last_sync_at": "2026-12-29T06:59:50Z",
   "terms_synced": [
     "2026",
     "2025",
@@ -11,7 +11,7 @@
     "granted_synced": 42,
     "orders_synced": 30,
     "pdfs_downloaded": 0,
-    "oyez_enriched": 0,
+    "oyez_enriched": 21,
     "cases_changed": 0
   }
 }
